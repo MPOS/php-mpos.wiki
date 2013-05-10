@@ -1,1 +1,3 @@
-Welcome to the php-mmcfe-ng wiki!
+### Documentation
+
+[Cronjobs](Cronjobs)
