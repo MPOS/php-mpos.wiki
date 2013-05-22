@@ -3,6 +3,17 @@
 This guide will help you get your mmcfe-ng interface setup including all dependencies and software required.
 Please use this as a guide on how get things to work but keep in mind that things change and maybe this Wiki page is outdated and things do not work anymore as expected.
 
+If you intend to follow this quick start guide please ensure you know what you are doing. Basic concepts in Linux like compiling and installing software, configuring Apache and other services should be a no-brainer to you.
+
+This guide is **NOT** taking care of security or any special setups to make this installation secure. You should consider:
+
+* adding a special DB user just for `mmcfe-ng`
+ * ensures you are not using root which could break things
+* create a new virtual host and point the DocumentRoot towards the public folder
+ * This way the cronjobs folder can be locked down and not be available to the website itself
+* run all 3rd party services as non-root
+ * if one of them has a flaw your root account is not compromised
+
 # OS Setup
 
 My base system used in this guide is **Ubuntu Server 12.04 LTS**. During setup I kept most defaults and installed the OpenSSH (for easier access) and LAMP Server groups during software selection. Other software and tools required will be mentioned in this guide.
