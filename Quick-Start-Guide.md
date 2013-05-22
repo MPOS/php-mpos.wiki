@@ -299,8 +299,10 @@ Now everything is setup and we should be able to test things.
 Lets start up a `pushpoold` service using the previously described `server.json` file:
 
 ```
-pushpoold -c /path/to/server.json
+pushpoold -D 2 -E -F -c /path/to/server.json
 ```
+
+This runs `pushpoold` in debug mode without forking into the background. If this works fine you can try running it without the `-D 2 -E -F` options so it runs as a service.
 
 ## mmcfe-ng
 
