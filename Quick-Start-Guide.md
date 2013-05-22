@@ -1,0 +1,373 @@
+# Description
+
+This guide will help you get your mmcfe-ng interface setup including all dependencies and software required.
+Please use this as a guide on how get things to work but keep in mind that things change and maybe this Wiki page is outdated and things do not work anymore as expected.
+
+# OS Setup
+
+My base system used in this guide is **Ubuntu Server 12.04 LTS**. During setup I kept most defaults and installed the OpenSSH (for easier access) and LAMP Server groups during software selection. Other software and tools required will be mentioned in this guide.
+
+# Required Tools
+
+In order to get started install some basic tools. Other tools will be installed when needed.
+
+```
+apt-get install git
+```
+
+# Litecoind
+
+## Requirements
+
+We need to install the dependencies required before we try to compile `litecoind`:
+
+```
+apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev
+```
+
+## Download
+
+You can grab the latest version from [Litecoin @ Github](https://github.com/litecoin-project/litecoin):
+
+```
+cd ~
+git clone git://github.com/litecoin-project/litecoin.git
+```
+
+## Compile
+
+With the source downloaded and all dependencies installed we can now try to compile `litecoind`:
+```
+# Change to src folder
+cd ~
+cd litecoin/src
+# Compile litecoind
+make -f makefile.unix USE_UPNP=-
+# Copy to system path
+cp litecoind /usr/bin
+```
+
+## Test Network
+
+Now that we have a working executable we can fetch the testnet for Litecoin from Github:
+
+```
+cd ~
+git clone git://github.com/xrobau/litecoin-testnet-box.git
+cd litecoin-testnet-box
+make start
+```
+
+If everything went well you should now get some information from the RPCs:
+
+```
+root@ubuntu-server:~/litecoin-testnet-box# make getinfo
+litecoind -datadir=1  getinfo
+{
+    "version" : 60300,
+    "protocolversion" : 60001,
+    "walletversion" : 60000,
+    "balance" : 0.00000000,
+    "blocks" : 0,
+    "connections" : 1,
+    "proxy" : "",
+    "difficulty" : 0.00024414,
+    "testnet" : true,
+    "keypoololdest" : 1369211361,
+    "keypoolsize" : 101,
+    "paytxfee" : 0.00000000,
+    "mininput" : 0.00010000,
+    "errors" : ""
+}
+litecoind -datadir=2  getinfo
+{
+    "version" : 60300,
+    "protocolversion" : 60001,
+    "walletversion" : 60000,
+    "balance" : 0.00000000,
+    "blocks" : 0,
+    "connections" : 1,
+    "proxy" : "",
+    "difficulty" : 0.00024414,
+    "testnet" : true,
+    "keypoololdest" : 1369211361,
+    "keypoolsize" : 101,
+    "paytxfee" : 0.00000000,
+    "mininput" : 0.00010000,
+    "errors" : ""
+}
+```
+
+Success! Litecoin is now setup and working properly running on a test network. No actual blocks are calculated here but this is enough for testing purposes later.
+
+# Pushpoold
+
+## Requirements
+
+Install all depending packages so we are able to compile pushpoold:
+
+```
+apt-get install automake libevent-dev libmemcached-dev libjansson-dev libmysqlclient-dev
+```
+
+## Download
+
+We need a very specific version of pushpoold to work properly:
+
+``` 
+cd ~
+git clone git://github.com/ArtForz/pushpool.git
+cd pushpool
+git checkout tenebrix
+```
+
+## Compile
+
+Now with the proper checkout and all dependencies installed we can compile `pushpoold`:
+
+```
+cd ~
+cd pushpool
+./autgen.sh
+./configure
+make -j2
+cp pushpoold /usr/bin
+```
+
+## Configure
+
+We will need a proper configuration for `pushpoold` to work with mmcfe-ng and our litecoin testnet. Please use the following file as your `server.json`:
+
+```
+{
+  # network ports
+  "listen" : [
+    # HTTP JSON-RPC protocol, port 8337
+    { "port" : 8337, "protocol" : "http-json" }
+  ],
+
+  # database settings
+  "database" : {
+    "engine" : "mysql",
+    "port" : "3306",
+    "name" : "mmcfe_ng_db",
+    "username" : "root",
+    "password" : "root",
+    "sharelog" : true,
+    "stmt.pwdb":"SELECT `password` FROM `workers` WHERE `username` = ?",
+    "stmt.sharelog":"INSERT INTO shares (rem_host, username, our_result, upstream_result, reason, solution) VALUES (?, ?, ?, ?, ?, ?)"
+  },
+
+  # cache settings
+  "memcached" : {
+    "servers" : [
+      { "host" : "127.0.0.1", "port" : 11211 }
+    ]
+  },
+
+  "pid" : "pushpoold.pid",
+
+  # overrides local hostname detection
+  "forcehost" : "localhost",
+
+  "log.requests" : "request.log",
+  "log.shares" : "shares.log",
+
+  # the server assumes longpolling (w/ SIGUSR1 called for each blk)
+  "longpoll.disable" : false,
+
+  # length of time to cache username/password credentials, in seconds
+  "auth.cred_cache.expire" : 75,
+
+  # RPC settings
+  "rpc.url" : "http://127.0.0.1:19334",
+  "rpc.user" : "testnet",
+  "rpc.pass" : "testnet",
+
+  "rpc.target.bits" : 21,
+
+  # allow clients to update the ntime field of their work
+  "roll.ntime.disable" : false
+}
+```
+
+Since we have not imported the database yet pushpoold will silently fail. We will configure the database in the next step and check that everything works at the end.
+
+# mmcfe-ng
+
+## Requirements
+
+We need to install some additional software to ensure `mmcfe-ng` will work as expected:
+
+```
+apt-get install memcached php5-memcached php5-mysqlnd
+apachectl stop; sleep 2; apachectl start
+```
+
+## Download
+
+Fetch the latest version of `mmcfe-ng`:
+
+```
+# We move into the default webroot of Ubuntu
+cd /var/www
+git clone git://github.com/TheSerapher/php-mmcfe-ng.git mmcfe-ng
+cd mmcfe-ng
+git checkout next
+```
+
+## Database Setup
+
+During server installation MySQL was installed by using the `LAMP Server` group. This also setup a password for your `root` user. Use this password now to create the database and import the structure:
+
+```
+cd /var/www/mmcfe-ng
+# Create database
+mysql -p -e "create database mmcfe_ng_db"
+# Import strcuture
+mysql -p mmcfe_ng_db < sql/mmcfe_ng_structure.sql
+```
+
+## Configuration
+
+### Folder Permissions
+First, give proper permissions to our compiled templates and caching folder:
+
+```
+cd /var/www/mmcfe-ng
+chown www-data public/templates/compile public/templates/cache
+```
+
+### Main Configuration
+We need to configure the project to work on our newly installed server:
+
+```
+cd /var/www/mmcfe-ng
+cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
+```
+
+Now edit the configuration file and adjust the settings to match your database and litecoin RPC Client. Here a sample config array. Please note that some configuration settings have been left out! Just edit the config array as needed.
+
+```
+$config = array(
+  'website' => array(
+    'name' => 'The Pool',
+    'slogan' => 'Resistance is futile',
+  ),
+  'fees' => 0,
+  'difficulty' => '21',         // Target difficulty for this pool as set in pushpoold json
+  'reward' => '50',             // Reward for finding blocks, fixed value but changes someday
+  'confirmations' => '120',     // Confirmations per block needed to credit transactions
+  'memcache' => array(
+    'enabled'   => true,
+    'host'      => 'localhost', // Memcache Host
+    'port'      => 11211,       // Memcache Port
+    'keyprefix' => 'mmcfe_ng_', // Prefix for all keys
+    'expiration'=> '90',        // Cache time
+    'splay'     => '15'         // Splay time
+  ),
+  'wallet' => array(
+    'type' => 'http',            // http or https are supported
+    'host' => 'localhost:19334', // Port 19334 for testnet used in this guide
+    'username' => 'testnet',
+    'password' => 'testnet'
+  ),
+  'cashout' => array(
+    'min_balance' => 0.0                // Minimal balance to cash out
+  ),
+  'cookie' => array(
+    'path' => '/',
+    'name' => 'POOLERCOOKIE',
+    'domain' => ''
+  ),
+  'cache' => 0,    // 1 to enable smarty cache in templates/cache
+  'db' => array(
+    'host' => 'localhost',
+    'user' => 'someuser',
+    'pass' => 'somepass',
+    'port' => '3306',
+    'name' => 'mmcfe_ng_db',
+  ),
+);
+```
+
+Now everything is setup and we should be able to test things.
+
+# Testing
+
+## Pushpoold
+Lets start up a `pushpoold` service using the previously described `server.json` file:
+
+```
+pushpoold -c /path/to/server.json
+```
+
+## mmcfe-ng
+
+Open your browser and head over to `mmcfe-ng` on your server `http://<yourserverIP>/mmcfe-ng/
+
+You should be greeted with the homepage. Create a new account on the registration page and add a new worker!
+
+## Test the Pool
+
+Now with everything in place and running you can fire up a miner of your choice and test if shares are committed:
+
+```
+minerd -o http://<yourserverIP>:8337 -O YourAccount.worker:WorkerPassword -t 1
+```
+
+If all went well you should see this:
+
+```
+minerd -o http://localhost:8336 -O DummyUser.test:test -t 1
+[2013-05-22 11:01:20] 1 miner threads started, using 'scrypt' algorithm.
+[2013-05-22 11:01:20] Long-polling activated for http://localhost:8336/LP
+[2013-05-22 11:01:21] thread 0: 4104 hashes, 6.38 khash/s
+[2013-05-22 11:01:34] thread 0: 137208 hashes, 10.85 khash/s
+[2013-05-22 11:01:34] accepted: 1/1 (100.00%), 10.85 khash/s (yay!!!)
+[2013-05-22 11:01:34] LONGPOLL detected new block
+[2013-05-22 11:01:34] thread 0: 288 hashes, 10.66 khash/s
+```
+
+Now with shares being committed and new blocks being generated in our test network head to the webinterface and your stats should be updated!
+
+# Cronjobs
+
+`mmcfe-ng` comes with a few cronjobs that are part of the backend. Please set the up according to regular cron guides. You will need the following scripts to run periodically. The order should not matter:
+
+```
+findblock.php
+pps_payout.php
+blockupdate.php
+auto_payout.php
+```
+
+For testing purposes you can also run them from command line:
+
+```
+cd /var/www/mmcfe-ng/cronjobs
+./findblock.php -v ; ./pps_payout.php -v ; ./blockupdate.php -v; ./auto_payout.php -v
+```
+
+If working properly you should see something like this:
+
+```
+Blockhash		Height	Amount	Confirmations	Diff		Time			Status
+125ab050db047bd...	1	50	1		0.00024414	2013-05-22 11:01:34	Added
+
+ID	Height	Time		Shares	Finder		Share ID	Prev Share		Status
+1	1	1369213294	1	DummyUser	1		0		OK
+
+ID	Username	Valid	Invalid	Percentage	Payout		Donation	Fee		Status
+1	DummyUser	1	0	100.00000000	50.00000000	0.00000000	0		OK
+------------------------------------------------------------------------
+
+ID	Blockhash	Confirmations	
+1	125ab050db047bdb550fd085cfa57e77824cb4070eaac7a377f09c5a24b6e0e0	1 -> 1	SKIPPED
+
+No user has configured their AP > 0
+```
+
+# Conclusion
+
+Congratulations! You have now a running instance of `mmcfe-ng` to test with! Please consider donating if you like my work and find this guide helpful!
