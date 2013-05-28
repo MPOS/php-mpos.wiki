@@ -10,6 +10,10 @@ A quick installation guide for `mmcfe-ng`. Please keep in mind that security is 
 
 [Quick Start Guide](https://github.com/TheSerapher/php-mmcfe-ng/wiki/Quick-Start-Guide)
 
+## API Reference
+
+You can find a detailed overview of the available API methods here: [API Reference](https://github.com/TheSerapher/php-mmcfe-ng/wiki/API-Reference)
+
 ## Cronjob Overview
 
 You can find some descriptions of the crons used in this project here:
