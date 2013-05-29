@@ -20,6 +20,14 @@ This cron takes care of persisting generated blocks from `litecoind` to the data
 
 For each persisted block in our database we check if it has been accounted for already and, if not, start counting the shares.
 
+## blockupdate
+
+Runs through all blocks not matching minimum required confirmations and updates their status.
+
+## ticketupdate
+
+Updates the setting table with a new price entry. Configured URL via `global.inc.php`.
+
 # Conclusion
 
 We have some crons running already and others are still missing. This is an ongoing project and new crons will be added or existing ones improved as need be. If you read through our code and have ideas how to improve it or even add your own please let us know.
