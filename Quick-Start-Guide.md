@@ -211,7 +211,7 @@ Since we have not imported the database yet pushpoold will silently fail. We wil
 We need to install some additional software to ensure `mmcfe-ng` will work as expected:
 
 ```
-apt-get install memcached php5-memcached php5-mysqlnd
+apt-get install memcached php5-memcached php5-mysqlnd php5-curl
 apachectl stop; sleep 2; apachectl start
 ```
 
