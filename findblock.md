@@ -14,6 +14,9 @@ This is the basic workflow of this Cron:
  * Transaction of type `generate` or `immature` indicates a block
  * Query `litecoind` for block details via `getblock`
 * Persist all relevant information to Database
+* Parse added blocks
+ * Find blocks upstream accepted share
+* Persist shares and finders to DB
 
 # Execution
 
