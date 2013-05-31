@@ -16,9 +16,9 @@ We are currently aiming for these cron to run independently of each other with n
 
 This cron takes care of persisting generated blocks from `litecoind` to the database. Those will be used later to properly account shares to a block and reward the users.
 
-## pps_payout
+## proportional_payout
 
-For each persisted block in our database we check if it has been accounted for already and, if not, start counting the shares.
+For each persisted block in our database we check if it has been accounted for already and, if not, start counting the shares and run a proportional payout.
 
 ## blockupdate
 
