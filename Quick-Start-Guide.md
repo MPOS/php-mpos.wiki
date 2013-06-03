@@ -165,7 +165,7 @@ We will need a proper configuration for `pushpoold` to work with mmcfe-ng and ou
     "username" : "root",
     "password" : "root",
     "sharelog" : true,
-    "stmt.pwdb":"SELECT `password` FROM `workers` WHERE `username` = ?",
+    "stmt.pwdb":"SELECT `password` FROM `pool_worker` WHERE `username` = ?",
     "stmt.sharelog":"INSERT INTO shares (rem_host, username, our_result, upstream_result, reason, solution) VALUES (?, ?, ?, ?, ?, ?)"
   },
 
