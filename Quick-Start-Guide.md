@@ -204,6 +204,91 @@ We will need a proper configuration for `pushpoold` to work with mmcfe-ng and ou
 
 Since we have not imported the database yet pushpoold will silently fail. We will configure the database in the next step and check that everything works at the end.
 
+# Stratum Mining
+
+Recently I have been pointed at stratum-mining for Litecoin. This is rather easy to implement so here a quick start guide if you wish to try it out. `mmcfe-ng` does support stratum, only requirement so far is setting difficulty to 20 in the configuration (which it is by default now).
+
+## Requirements
+
+First we need to install some packages required to run `stratum-mining`:
+
+```
+apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson
+easy_install -U distribute
+easy_install stratum
+```
+
+## Downloading
+
+We need to fetch `stratum-mining` and some additional code for `stratum` implementation in LTC:
+
+```
+git clone https://github.com/Tydus/litecoin_scrypt.git
+git clone git://github.com/viperaus/stratum-mining.git
+
+```
+
+That covers the download. Lets go ahead and prepare the software!
+
+## Installation
+
+We need to install `litecoin_scrypt`:
+
+```
+cd litecoin_scrypt
+python setup.py install
+```
+
+This will compile and install a small library that is required to run `stratum-mining`.
+
+## Configuration
+
+Now that we have everything installed we can configure `startum-mining` to run with our testnet:
+
+```
+cd stratum-mining
+cp conf/config_sample.py conf/config.py
+vi conf/config.py
+```
+
+You will need to adjust some settings for this to work:
+
+```
+LITECOIN_TRUSTED_HOST = 'localhost'
+LITECOIN_TRUSTED_PORT = 19334
+LITECOIN_TRUSTED_USER = 'testnet'
+LITECOIN_TRUSTED_PASSWORD = 'testnet'
+[...]
+DATABASE_HOST = 'localhost'
+DATABASE_DBNAME = 'mmcfe_ng_db'
+DATABASE_USER = 'root'
+DATABASE_PASSWORD = 'root'
+[...]
+CENTRAL_WALLET = 'Your_Valid_Bitcoin_or_Litecoin_Address'
+```
+
+You can fetch your wallet address via litecoind inside your testnet checkout:
+
+```
+litecoind -datadir=1 getaccountaddress ""
+```
+
+Add the resulting address to `CENTRAL_WALLET` and you are good to go.
+
+## Starting stratum-mining
+
+This is the easy part. Change to the `stratum-mining` folder and fire up the service:
+
+```
+twistd -ny launcher_demo.tac
+```
+
+If you want to run it in the background you can remove the `-ny` and replace it with `-y`:
+
+```
+twistd -y launcher_demo.tac
+```
+
 # mmcfe-ng
 
 ## Requirements
