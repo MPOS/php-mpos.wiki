@@ -427,24 +427,19 @@ minerd -o http://localhost:8336 -O DummyUser.test:test -t 1
 [2013-05-22 11:01:34] thread 0: 288 hashes, 10.66 khash/s
 ```
 
+Please test the same with `cgminer` or a similar tool supporting stratum on port `3333`, the default port opened by the configuration in `stratum-mining`.
+
 Now with shares being committed and new blocks being generated in our test network head to the webinterface and your stats should be updated!
 
 # Cronjobs
 
-`mmcfe-ng` comes with a few cronjobs that are part of the backend. Please set the up according to regular cron guides. You will need the following scripts to run periodically. The order should not matter:
-
-```
-findblock.php
-pps_payout.php
-blockupdate.php
-auto_payout.php
-```
+`mmcfe-ng` comes with a few cronjobs that are part of the backend. Please set the up according to regular cron guides. `mmcfe-ng` comes with a wrapper script that will run all crons for you. It is called `run-cron.sh` and can be found in the cronjobs folder. Adjust this script to suit your needs, then add it to your cron service.
 
 For testing purposes you can also run them from command line:
 
 ```
 cd /var/www/mmcfe-ng/cronjobs
-./findblock.php -v ; ./pps_payout.php -v ; ./blockupdate.php -v; ./auto_payout.php -v
+./run-crons.sh
 ```
 
 If working properly you should see something like this:
@@ -464,6 +459,7 @@ ID	Blockhash	Confirmations
 1	125ab050db047bdb550fd085cfa57e77824cb4070eaac7a377f09c5a24b6e0e0	1 -> 1	SKIPPED
 
 No user has configured their AP > 0
+Running updates
 ```
 
 # Conclusion
