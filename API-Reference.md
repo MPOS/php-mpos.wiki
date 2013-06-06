@@ -4,14 +4,17 @@
 
 This table lists all methods and their arguments available.
 
-| API Action | Arguments | Desctipion |
-| ------------- |:-------------:| :-----|
-| `getblockcount` | none | Get current block height in blockchain |
-| `getblocksfound` | `limit` | Get last `limit` blocks found |
-| `getcurrentworkers` | none | Get amount of current active workers |
-| `getdifficulty` | none | Get current difficulty in blockchain |
-| `getestimatedtime` | none | Get estimated time to next block based on pool hashrate (seconds) |
-| `getpoolhashrate` | none | Get current pool hashrate |
-| `getpoolsharerate` | none | Get current pool share rate (shares/s) |
-| `gettimesincelastblock` | none | Get time since last block found (seconds) |
-| `public` | none | Fetch public pool statistics, no authentication required |
+`Token`: Requires a valid API Key (`api_key` in the URL); `Admin`: Requires to be a site admin
+
+| API Action | Arguments | Desctipion | Token | Admin |
+| ------------- |:-------------:| :-----|:-------------:|:-------------:|
+| `getblockcount` | none | Get current block height in blockchain | Y | N |
+| `getblocksfound` | `limit` | Get last `limit` blocks found | Y | N |
+| `getcurrentworkers` | none | Get amount of current active workers | Y | N |
+| `getdifficulty` | none | Get current difficulty in blockchain | Y | N |
+| `getestimatedtime` | none | Get estimated time to next block based on pool hashrate (seconds) | Y | N |
+| `getpoolhashrate` | none | Get current pool hashrate | Y | N |
+| `getpoolsharerate` | none | Get current pool share rate (shares/s) | Y | N |
+| `gettimesincelastblock` | none | Get time since last block found (seconds) | Y | N |
+| `public` | none | Fetch public pool statistics, no authentication required | N | N |
+| `getuserworkers` | `id` | Fetch a users worker status, both id and username work for `id` | Y | Y |
