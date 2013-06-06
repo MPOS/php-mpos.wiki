@@ -1,7 +1,9 @@
 A quick FAQ of things we have encountered so far.
 
-Q) Why does stratum seem to be off when using mmcfe-ng?
-A) Long Answer, sorry for that! @pooler was nice enough to explain it to me in detail:
+### Q) Why does stratum seem to be off when using mmcfe-ng?
+### A) This is a rather complex answer so please read along.
+
+@pooler was nice enough to explain it to me in detail:
 
 `pushpoold` uses a target bits terminology and stratum a difficulty setting. These are different. When running `pushpoold` at a target bit of 20 you will match the default setting of 16 in `startum-mining`. This will ensure that hashrates on `mmcfe-ng` match up! If you'd think you could set `pushpoold` to 16 and match it with stratum you will be off.
 
