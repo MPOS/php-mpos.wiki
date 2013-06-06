@@ -14,3 +14,4 @@ This table lists all methods and their arguments available.
 | `getpoolhashrate` | none | Get current pool hashrate |
 | `getpoolsharerate` | none | Get current pool share rate (shares/s) |
 | `gettimesincelastblock` | none | Get time since last block found (seconds) |
+| `public` | none | Fetch public pool statistics, no authentication required |
