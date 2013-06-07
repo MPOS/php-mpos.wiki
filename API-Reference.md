@@ -18,4 +18,4 @@ This table lists all methods and their arguments available.
 | `gettimesincelastblock` | none | Get time since last block found (seconds) | Y | N |
 | `public` | none | Fetch public pool statistics, no authentication required | N | N |
 | `getuserworkers` | `id` | Fetch a users worker status, both id and username work for `id` | Y | Y |
-| `getuserworkers` | `id` | Fetch a users overall status, both id and username work for `id` | Y | Y |
+| `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id` | Y | Y |
