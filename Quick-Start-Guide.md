@@ -139,7 +139,7 @@ Now with the proper checkout and all dependencies installed we can compile `push
 ```
 cd ~
 cd pushpool
-./autgen.sh
+./autogen.sh
 ./configure
 make -j2
 cp pushpoold /usr/bin
