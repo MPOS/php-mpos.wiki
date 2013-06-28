@@ -4,7 +4,7 @@
 
 This table lists all methods and their arguments available.
 
-`Token`: Requires a valid API Key (`api_key` in the URL); `Admin`: Requires to be a site admin
+`Token`: Requires a valid API Key (`api_key` in the URL); `Admin`: `Y`, requires admin, `B`, with or without admin, `N`, no admin required
 
 | API Action | Arguments | Desctipion | Token | Admin |
 | ------------- |:-------------:| :-----|:-------------:|:-------------:|
@@ -17,5 +17,5 @@ This table lists all methods and their arguments available.
 | `getpoolsharerate` | none | Get current pool share rate (shares/s) | Y | N |
 | `gettimesincelastblock` | none | Get time since last block found (seconds) | Y | N |
 | `public` | none | Fetch public pool statistics, no authentication required | N | N |
-| `getuserworkers` | `id` | Fetch a users worker status, both id and username work for `id` | Y | Y |
-| `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id` | Y | Y |
+| `getuserworkers` | `id` | Fetch a users worker status, both id and username work for `id`. If not admin, will fetch current users workers. | Y | B |
+| `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id`. If not admin, will fetch current users status. | Y | B |
