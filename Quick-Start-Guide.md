@@ -224,7 +224,10 @@ We need to fetch `stratum-mining` and some additional code for `stratum` impleme
 
 ```
 git clone https://github.com/Tydus/litecoin_scrypt.git
-git clone git://github.com/viperaus/stratum-mining.git
+# Do not clone this! It is missing security fix!
+# git clone git://github.com/viperaus/stratum-mining.git
+# Clone this one instead that has the fix enabled
+git clone https://github.com/pooler/stratum-mining.git
 
 ```
 
