@@ -195,7 +195,7 @@ We will need a proper configuration for `pushpoold` to work with mmcfe-ng and ou
   "rpc.user" : "testnet",
   "rpc.pass" : "testnet",
 
-  "rpc.target.bits" : 21,
+  "rpc.target.bits" : 20,
 
   # allow clients to update the ntime field of their work
   "roll.ntime.disable" : false
@@ -376,7 +376,7 @@ $config = array(
     'slogan' => 'Resistance is futile',
   ),
   'fees' => 0,
-  'difficulty' => '21',         // Target difficulty for this pool as set in pushpoold json
+  'difficulty' => '20',         // Target difficulty for this pool as set in pushpoold json
   'reward' => '50',             // Reward for finding blocks, fixed value but changes someday
   'confirmations' => '120',     // Confirmations per block needed to credit transactions
   'memcache' => array(
