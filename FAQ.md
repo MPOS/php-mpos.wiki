@@ -1,7 +1,18 @@
-A quick FAQ of things we have encountered so far.
+A quick FAQ of things we have encountered so far. If you have a question that you'd like answered and that is not listed here, please create an issue and we will see if it is a generic question valid for anyone. Then it shall be added to this document.
 
-### Q) Why does stratum seem to be off when using mmcfe-ng?
-### A) This is a rather complex answer so please read along.
+**Q) What coins are supported?**
+
+**A)** Please check the README and POOLS file in this project. You will get a general idea which coins have been tested with mmcfe-ng.
+
+**Q) Can I run multiple payout systems at the same time or per worker?**
+**A)** No, this is not supported by `mmcfe-ng`. You define one payout process which is applied to everyone in the pool. You may change the code as you see fit to make it work for yourself.
+
+**Q) The website sometimes takes a long time to load, why is that?
+**A)** You are probably not running the statistics cron. It fetches data and pre-caches it for the website. If the website is not able to fetch cached data, it will run queries by itself. On long rounds this will be very noticeable on the frontend. Enable the cron to fix that.
+
+**Q) Why does stratum seem to be off when using mmcfe-ng?**
+
+**A)** This is a rather complex answer so please read along.
 
 @pooler was nice enough to explain it to me in detail:
 
