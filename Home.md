@@ -1,5 +1,9 @@
 ### Documentation
 
+## FAQ
+
+Please head over to our Wiki [FAQ](https://github.com/TheSerapher/php-mmcfe-ng/wiki/FAQ) page.
+
 ## Quick Start
 A quick installation guide for `mmcfe-ng`. Please keep in mind that security is not very tight in this guide and you should consider to:
 
