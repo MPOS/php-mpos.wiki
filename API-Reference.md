@@ -19,3 +19,4 @@ This table lists all methods and their arguments available.
 | `public` | none | Fetch public pool statistics, no authentication required | N | N |
 | `getuserworkers` | `id` | Fetch a users worker status, both id and username work for `id`. If not admin, will fetch current users workers. | Y | B |
 | `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id`. If not admin, will fetch current users status. | Y | B |
+| `getpoolstatus` | none | Fetch overall pool status, only user token is required | Y | N |
