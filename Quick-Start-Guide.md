@@ -352,7 +352,7 @@ mysql -p mmcfe_ng_db < sql/mmcfe_ng_structure.sql
 ## Configuration
 
 ### Folder Permissions
-First, give proper permissions to our compiled templates and caching folder:
+First, give proper permissions to our compiled templates and caching folder. This example shows the procedure in *Ubuntu*, other distributions may vary (*apache* in *CentOS*, *httpd* in others). Ensure to give the service user access that will be executing the scripts!
 
 ```
 cd /var/www/mmcfe-ng
