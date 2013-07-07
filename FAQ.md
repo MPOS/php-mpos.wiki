@@ -1,5 +1,7 @@
 A quick FAQ of things we have encountered so far. If you have a question that you'd like answered and that is not listed here, please create an issue and we will see if it is a generic question valid for anyone. Then it shall be added to this document.
 
+**Q) Blocks are showing with **unknown** finder**
+**A)** There is an issue with upstream software on low difficulties. Shares are not properly marked as `upstream_result` = `Y` and hence blocks are not able to be associated with a share. Once this happens, all future blocks and payouts are aborted until this is fixed by the pool operator. Fixing this is easy, one just need to mark a share as `upstream_result` = `Y` and crons should continue as usual. Until a proper way to deal with this is found, we have to ask operators to check once in a while if crons are still running as expected.
 
 **Q) What coins are supported?**
 
