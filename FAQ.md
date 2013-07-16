@@ -2,7 +2,7 @@ A quick FAQ of things we have encountered so far. If you have a question that yo
 
 **Q) Blocks are showing with *unknown* finder**
 
-**A)** There is an issue with upstream software on low difficulties. Shares are not properly marked as `upstream_result` = `Y` and hence blocks are not able to be associated with a share. Once this happens, all future blocks and payouts are aborted until this is fixed by the pool operator. Fixing this is easy, one just need to mark a share as `upstream_result` = `Y` and crons should continue as usual. Until a proper way to deal with this is found, we have to ask operators to check once in a while if crons are still running as expected.
+**A)** Please ensure you are running the latest version of `mmcfe-ng`. It has a 5-way system of assigning blocks to a winning share, hence this is not an issue with the current cron implementation.
 
 **Q) What coins are supported?**
 
