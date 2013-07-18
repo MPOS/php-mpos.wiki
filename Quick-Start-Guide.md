@@ -113,6 +113,8 @@ Success! Litecoin is now setup and working properly running on a test network. N
 
 # Pushpoold
 
+**NOTE**: Since commonly used mining software now supports stratum, you should consider to *not* run pushpoold. Straum should be your main software running the pool.
+
 ## Requirements
 
 Install all depending packages so we are able to compile pushpoold:
@@ -220,14 +222,11 @@ easy_install stratum
 
 ## Downloading
 
-We need to fetch `stratum-mining` and some additional code for `stratum` implementation in LTC:
+We need to fetch `stratum-mining-litecoin` and some additional code for `stratum` implementation in LTC:
 
 ```
 git clone https://github.com/Tydus/litecoin_scrypt.git
-# Do not clone this! It is missing security fix!
-# git clone git://github.com/viperaus/stratum-mining.git
-# Clone this one instead that has the fix enabled
-git clone https://github.com/pooler/stratum-mining.git
+git clone https://github.com/moopless/stratum-mining-litecoin.git
 
 ```
 
@@ -235,14 +234,15 @@ That covers the download. Lets go ahead and prepare the software!
 
 ## Installation
 
-We need to install `litecoin_scrypt`:
+We need to install `litecoin_scrypt` and `stratum`:
 
 ```
 cd litecoin_scrypt
 python setup.py install
+easy_install stratum
 ```
 
-This will compile and install a small library that is required to run `stratum-mining`.
+This will compile and install two librarie that are required to run `stratum-mining-litecoin`.
 
 ## Configuration
 
@@ -257,17 +257,19 @@ vi conf/config.py
 You will need to adjust some settings for this to work:
 
 ```
+CENTRAL_WALLET = 'Your_Valid_Bitcoin_or_Litecoin_Address'
+[...]
 LITECOIN_TRUSTED_HOST = 'localhost'
 LITECOIN_TRUSTED_PORT = 19334
 LITECOIN_TRUSTED_USER = 'testnet'
 LITECOIN_TRUSTED_PASSWORD = 'testnet'
 [...]
-DATABASE_HOST = 'localhost'
-DATABASE_DBNAME = 'mmcfe_ng_db'
-DATABASE_USER = 'root'
-DATABASE_PASSWORD = 'root'
+DB_MYSQL_HOST = 'localhost'
+DB_MYSQL_DBNAME = 'mmcfe_ng'
+DB_MYSQL_USER = 'root'
+DB_MYSQL_PASS = 'root'
 [...]
-CENTRAL_WALLET = 'Your_Valid_Bitcoin_or_Litecoin_Address'
+POOL_TARGET = 0.0625
 ```
 
 You can fetch your wallet address via litecoind inside your testnet checkout:
@@ -314,6 +316,8 @@ Example, you are running `mmcfe-ng` and `pushpoold` with a setting of `20`:
 
 `16 ~= 2^(20 - 16)`
 
+Add the resulting `16` as the `POOL_TARGET` in the stratum configuration.
+
 # mmcfe-ng
 
 ## Requirements
@@ -346,7 +350,7 @@ cd /var/www/mmcfe-ng
 # Create database
 mysql -p -e "create database mmcfe_ng_db"
 # Import strcuture
-mysql -p mmcfe_ng_db < sql/mmcfe_ng_structure.sql
+mysql -p mmcfe_ng_db
 ```
 
 ## Configuration
@@ -367,49 +371,19 @@ cd /var/www/mmcfe-ng
 cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
 ```
 
-Now edit the configuration file and adjust the settings to match your database and litecoin RPC Client. Here a sample config array. Please note that some configuration settings have been left out! Just edit the config array as needed.
+Now edit the configuration file and adjust the settings to match your database and litecoin RPC Client:
 
 ```
-$config = array(
-  'website' => array(
-    'name' => 'The Pool',
-    'slogan' => 'Resistance is futile',
-  ),
-  'fees' => 0,
-  'difficulty' => '20',         // Target difficulty for this pool as set in pushpoold json
-  'reward' => '50',             // Reward for finding blocks, fixed value but changes someday
-  'confirmations' => '120',     // Confirmations per block needed to credit transactions
-  'memcache' => array(
-    'enabled'   => true,
-    'host'      => 'localhost', // Memcache Host
-    'port'      => 11211,       // Memcache Port
-    'keyprefix' => 'mmcfe_ng_', // Prefix for all keys
-    'expiration'=> '90',        // Cache time
-    'splay'     => '15'         // Splay time
-  ),
-  'wallet' => array(
-    'type' => 'http',            // http or https are supported
-    'host' => 'localhost:19334', // Port 19334 for testnet used in this guide
-    'username' => 'testnet',
-    'password' => 'testnet'
-  ),
-  'cashout' => array(
-    'min_balance' => 0.0                // Minimal balance to cash out
-  ),
-  'cookie' => array(
-    'path' => '/',
-    'name' => 'POOLERCOOKIE',
-    'domain' => ''
-  ),
-  'cache' => 0,    // 1 to enable smarty cache in templates/cache
-  'db' => array(
-    'host' => 'localhost',
-    'user' => 'someuser',
-    'pass' => 'somepass',
-    'port' => '3306',
-    'name' => 'mmcfe_ng_db',
-  ),
-);
+$config['db']['host'] = 'localhost';
+$config['db']['user'] = 'root';
+$config['db']['pass'] = 'root';
+$config['db']['port'] = 3306;
+$config['db']['name'] = 'mmcfe_ng';
+[...]
+$config['wallet']['type'] = 'http';
+$config['wallet']['host'] = 'localhost:19334';
+$config['wallet']['username'] = 'testnet';
+$config['wallet']['password'] = 'testnet';
 ```
 
 Now everything is setup and we should be able to test things.
