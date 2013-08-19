@@ -38,3 +38,26 @@ He devised a formula that can be used to change `startum` difficulty and match `
 Example, you are running `mmcfe-ng` and `pushpoold` with a setting of `20`:
 
 `16 ~= 2^(20 - 16)`
+
+`Cheat sheet Stratum Difficulty -> Push Pool Target Bits`
+* 16	20
+* 32	21
+* 64	22
+* 128	23
+* 256	24
+* 512	25
+* 1024	26
+* 2048	27
+* 4096	28
+* 8192	29
+* 16384	30
+* 32768	31
+* 65536	32
+* 131072	33
+* 262144	34
+* 524288	35
+* 1048576	36
+* 2097152	37
+* 4194304	38
+* 8388608	39
+* 16777216	40
