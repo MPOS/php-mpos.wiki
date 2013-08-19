@@ -39,7 +39,9 @@ Example, you are running `mmcfe-ng` and `pushpoold` with a setting of `20`:
 
 `16 ~= 2^(20 - 16)`
 
-Stratum | Target Bits
+
+| Stratum | Target Bits |
+| ------------- |:-------------:|
 16 | 20
 32 | 21
 64 | 22
