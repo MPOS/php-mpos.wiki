@@ -350,7 +350,7 @@ cd /var/www/mmcfe-ng
 # Create database
 mysql -p -e "create database mmcfe_ng_db"
 # Import strcuture
-mysql -p mmcfe_ng_db
+cat sql/*.sql | mysql -p mmcfe_ng_db
 ```
 
 ## Configuration
