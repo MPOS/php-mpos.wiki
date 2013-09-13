@@ -14,6 +14,10 @@ This guide is **NOT** taking care of security or any special setups to make this
 * run all 3rd party services as non-root
  * if one of them has a flaw your root account is not compromised
 
+# Website Footer
+
+When you decide to use `mmcfe-ng` please be so kind and leave the footer intact. You are not the author of the software and should honor those that have worked on it. I don't mind changing the LTC donation address at the bottom, but keep in mind who really wrote this software and would deserve those ;-).
+
 # OS Setup
 
 My base system used in this guide is **Ubuntu Server 12.04 LTS**. During setup I kept most defaults and installed the OpenSSH (for easier access) and LAMP Server groups during software selection. Other software and tools required will be mentioned in this guide.
