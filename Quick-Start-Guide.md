@@ -382,7 +382,7 @@ $config['db']['host'] = 'localhost';
 $config['db']['user'] = 'root';
 $config['db']['pass'] = 'root';
 $config['db']['port'] = 3306;
-$config['db']['name'] = 'mmcfe_ng';
+$config['db']['name'] = 'mmcfe_ng_db';
 [...]
 $config['wallet']['type'] = 'http';
 $config['wallet']['host'] = 'localhost:19334';
