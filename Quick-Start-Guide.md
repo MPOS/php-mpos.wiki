@@ -445,25 +445,7 @@ cd /var/www/mmcfe-ng/cronjobs
 ./run-crons.sh
 ```
 
-If working properly you should see something like this:
-
-```
-Blockhash		Height	Amount	Confirmations	Diff		Time			Status
-125ab050db047bd...	1	50	1		0.00024414	2013-05-22 11:01:34	Added
-
-ID	Height	Time		Shares	Finder		Share ID	Prev Share		Status
-1	1	1369213294	1	DummyUser	1		0		OK
-
-ID	Username	Valid	Invalid	Percentage	Payout		Donation	Fee		Status
-1	DummyUser	1	0	100.00000000	50.00000000	0.00000000	0		OK
-------------------------------------------------------------------------
-
-ID	Blockhash	Confirmations	
-1	125ab050db047bdb550fd085cfa57e77824cb4070eaac7a377f09c5a24b6e0e0	1 -> 1	SKIPPED
-
-No user has configured their AP > 0
-Running updates
-```
+You will not receive any output. Please check in `cronjobs/logs` for the appropriate logfiles. For more detailed logs you can turn on debugging in the `cronjobs/shared.inc.php` file.
 
 # Conclusion
 
