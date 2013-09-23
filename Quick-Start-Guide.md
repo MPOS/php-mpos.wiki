@@ -253,7 +253,7 @@ This will compile and install two librarie that are required to run `stratum-min
 Now that we have everything installed we can configure `startum-mining` to run with our testnet:
 
 ```
-cd stratum-mining
+cd stratum-mining-litecoin
 cp conf/config_sample.py conf/config.py
 vi conf/config.py
 ```
