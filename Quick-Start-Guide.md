@@ -1,13 +1,13 @@
 # Description
 
-This guide will help you get your mmcfe-ng interface setup including all dependencies and software required.
+This guide will help you get your MPOS interface setup including all dependencies and software required.
 Please use this as a guide on how get things to work but keep in mind that things change and maybe this Wiki page is outdated and things do not work anymore as expected.
 
 If you intend to follow this quick start guide please ensure you know what you are doing. Basic concepts in Linux like compiling and installing software, configuring Apache and other services should be a no-brainer to you.
 
 This guide is **NOT** taking care of security or any special setups to make this installation secure. You should consider:
 
-* adding a special DB user just for `mmcfe-ng`
+* adding a special DB user just for `MPOS`
  * ensures you are not using root which could break things
 * create a new virtual host and point the DocumentRoot towards the public folder
  * This way the cronjobs folder can be locked down and not be available to the website itself
@@ -16,7 +16,7 @@ This guide is **NOT** taking care of security or any special setups to make this
 
 # Website Footer
 
-When you decide to use `mmcfe-ng` please be so kind and leave the footer intact. You are not the author of the software and should honor those that have worked on it. I don't mind changing the LTC donation address at the bottom, but keep in mind who really wrote this software and would deserve those ;-).
+When you decide to use `MPOS` please be so kind and leave the footer intact. You are not the author of the software and should honor those that have worked on it. I don't mind changing the LTC donation address at the bottom, but keep in mind who really wrote this software and would deserve those ;-).
 
 # OS Setup
 
@@ -153,7 +153,7 @@ cp pushpoold /usr/bin
 
 ## Configure
 
-We will need a proper configuration for `pushpoold` to work with mmcfe-ng and our litecoin testnet. Please use the following file as your `server.json`:
+We will need a proper configuration for `pushpoold` to work with MPOS and our litecoin testnet. Please use the following file as your `server.json`:
 
 ```
 {
@@ -167,7 +167,7 @@ We will need a proper configuration for `pushpoold` to work with mmcfe-ng and ou
   "database" : {
     "engine" : "mysql",
     "port" : "3306",
-    "name" : "mmcfe_ng_db",
+    "name" : "mpos",
     "username" : "root",
     "password" : "root",
     "sharelog" : true,
@@ -212,7 +212,7 @@ Since we have not imported the database yet pushpoold will silently fail. We wil
 
 # Stratum Mining
 
-Recently I have been pointed at stratum-mining for Litecoin. This is rather easy to implement so here a quick start guide if you wish to try it out. `mmcfe-ng` does support stratum, only requirement so far is setting difficulty to 20 in the configuration (which it is by default now).
+Recently I have been pointed at stratum-mining for Litecoin. This is rather easy to implement so here a quick start guide if you wish to try it out. `MPOS` does support stratum, only requirement so far is setting difficulty to 20 in the configuration (which it is by default now).
 
 ## Requirements
 
@@ -269,7 +269,7 @@ LITECOIN_TRUSTED_USER = 'testnet'
 LITECOIN_TRUSTED_PASSWORD = 'testnet'
 [...]
 DB_MYSQL_HOST = 'localhost'
-DB_MYSQL_DBNAME = 'mmcfe_ng'
+DB_MYSQL_DBNAME = 'mpos'
 DB_MYSQL_USER = 'root'
 DB_MYSQL_PASS = 'root'
 [...]
@@ -302,31 +302,31 @@ twistd -y launcher_demo.tac
 
 When running stratum-mining I noticed that stratum and pushpoold use different settings. @pooler was nice enough to explain it to me in detail:
 
-`pushpoold` uses a target bits terminology and stratum a difficulty setting. These are different. When running `pushpoold` at a target bit of 20 you will match the default setting of 16 in `startum-mining`. This will ensure that hashrates on `mmcfe-ng` match up! If you'd think you could set `pushpoold` to 16 and match it with stratum you will be off.
+`pushpoold` uses a target bits terminology and stratum a difficulty setting. These are different. When running `pushpoold` at a target bit of 20 you will match the default setting of 16 in `startum-mining`. This will ensure that hashrates on `MPOS` match up! If you'd think you could set `pushpoold` to 16 and match it with stratum you will be off.
 
-He devised a formula that can be used to change `startum` difficulty and match `pushpoold` and `mmcfe-ng` to it:
+He devised a formula that can be used to change `startum` difficulty and match `pushpoold` and `MPOS` to it:
 
 `(stratum diff) ~= 2^((target bits in pushpool) - 16)`
 
 So if you change your stratum dWhen running stratum-mining I noticed that stratum and pushpoold use different settings. @pooler was nice enough to explain it to me in detail:
 
-pushpoold uses a target bits terminology and stratum a difficulty setting. These are different. When running pushpoold at a target bit of 20 you will match the default setting of 16 in startum-mining. This will ensure that hashrates on mmcfe-ng match up! If you'd think you could set pushpoold to 16 and match it with stratum you will be off.
+pushpoold uses a target bits terminology and stratum a difficulty setting. These are different. When running pushpoold at a target bit of 20 you will match the default setting of 16 in startum-mining. This will ensure that hashrates on MPOS match up! If you'd think you could set pushpoold to 16 and match it with stratum you will be off.
 
-He devised a formula that can be used to adjust `stratum` to match the difficulty used in `mmcfe-ng` (and `pushpoold`:
+He devised a formula that can be used to adjust `stratum` to match the difficulty used in `MPOS` (and `pushpoold`:
 
 (stratum diff) ~= 2^((target bits in pushpool) - 16)
 
-Example, you are running `mmcfe-ng` and `pushpoold` with a setting of `20`:
+Example, you are running `MPOS` and `pushpoold` with a setting of `20`:
 
 `16 ~= 2^(20 - 16)`
 
 Add the resulting `16` as the `POOL_TARGET` in the stratum configuration.
 
-# mmcfe-ng
+# MPOS
 
 ## Requirements
 
-We need to install some additional software to ensure `mmcfe-ng` will work as expected:
+We need to install some additional software to ensure `MPOS` will work as expected:
 
 ```
 apt-get install memcached php5-memcached php5-mysqlnd php5-curl
@@ -335,13 +335,13 @@ apachectl stop; sleep 2; apachectl start
 
 ## Download
 
-Fetch the latest version of `mmcfe-ng`:
+Fetch the latest version of `MPOS`:
 
 ```
 # We move into the default webroot of Ubuntu
 cd /var/www
-git clone git://github.com/TheSerapher/php-mmcfe-ng.git mmcfe-ng
-cd mmcfe-ng
+git clone git://github.com/TheSerapher/php-MPOS.git MPOS
+cd MPOS
 git checkout next
 ```
 
@@ -350,11 +350,11 @@ git checkout next
 During server installation MySQL was installed by using the `LAMP Server` group. This also setup a password for your `root` user. Use this password now to create the database and import the structure:
 
 ```
-cd /var/www/mmcfe-ng
+cd /var/www/MPOS
 # Create database
-mysql -p -e "create database mmcfe_ng_db"
+mysql -p -e "create database mpos"
 # Import strcuture
-cat sql/*.sql | mysql -p mmcfe_ng_db
+cat sql/*.sql | mysql -p mpos 
 ```
 
 ## Configuration
@@ -363,7 +363,7 @@ cat sql/*.sql | mysql -p mmcfe_ng_db
 First, give proper permissions to our compiled templates and caching folder. This example shows the procedure in *Ubuntu*, other distributions may vary (*apache* in *CentOS*, *httpd* in others). Ensure to give the service user access that will be executing the scripts!
 
 ```
-cd /var/www/mmcfe-ng
+cd /var/www/MPOS
 chown www-data public/templates/compile public/templates/cache
 ```
 
@@ -371,7 +371,7 @@ chown www-data public/templates/compile public/templates/cache
 We need to configure the project to work on our newly installed server:
 
 ```
-cd /var/www/mmcfe-ng
+cd /var/www/MPOS
 cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
 ```
 
@@ -382,7 +382,7 @@ $config['db']['host'] = 'localhost';
 $config['db']['user'] = 'root';
 $config['db']['pass'] = 'root';
 $config['db']['port'] = 3306;
-$config['db']['name'] = 'mmcfe_ng_db';
+$config['db']['name'] = 'mpos';
 [...]
 $config['wallet']['type'] = 'http';
 $config['wallet']['host'] = 'localhost:19334';
@@ -403,9 +403,9 @@ pushpoold -D 2 -E -F -c /path/to/server.json
 
 This runs `pushpoold` in debug mode without forking into the background. If this works fine you can try running it without the `-D 2 -E -F` options so it runs as a service.
 
-## mmcfe-ng
+## MPOS
 
-Open your browser and head over to `mmcfe-ng` on your server `http://<yourserverIP>/mmcfe-ng/
+Open your browser and head over to `MPOS` on your server `http://<yourserverIP>/MPOS/
 
 You should be greeted with the homepage. Create a new account on the registration page and add a new worker!
 
@@ -436,12 +436,12 @@ Now with shares being committed and new blocks being generated in our test netwo
 
 # Cronjobs
 
-`mmcfe-ng` comes with a few cronjobs that are part of the backend. Please set the up according to regular cron guides. `mmcfe-ng` comes with a wrapper script that will run all crons for you. It is called `run-cron.sh` and can be found in the cronjobs folder. Adjust this script to suit your needs, then add it to your cron service.
+`MPOS` comes with a few cronjobs that are part of the backend. Please set the up according to regular cron guides. `MPOS` comes with a wrapper script that will run all crons for you. It is called `run-cron.sh` and can be found in the cronjobs folder. Adjust this script to suit your needs, then add it to your cron service.
 
 For testing purposes you can also run them from command line:
 
 ```
-cd /var/www/mmcfe-ng/cronjobs
+cd /var/www/MPOS/cronjobs
 ./run-crons.sh
 ```
 
@@ -449,4 +449,4 @@ You will not receive any output. Please check in `cronjobs/logs` for the appropr
 
 # Conclusion
 
-Congratulations! You have now a running instance of `mmcfe-ng` to test with! Please consider donating if you like my work and find this guide helpful!
+Congratulations! You have now a running instance of `MPOS` to test with! Please consider donating if you like my work and find this guide helpful!

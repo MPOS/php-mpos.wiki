@@ -1,4 +1,4 @@
-**mmcfe-ng** support some API methods to fetch information in JSON format. This list should reflect the current state of the API. All methods used are called via:
+**MPOS** supports some API methods to fetch information in JSON format. This list should reflect the current state of the API. All methods used are called via:
 
 `http://<serverURL>/index.php?page=api&action=<method>&api_key=<user_api_key>[&<argument>=<value>]`
 
