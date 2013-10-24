@@ -62,7 +62,7 @@ None
 
 ```
 Failed to reset block in database: <n>
-````
+```
 
 ### Explanation
 
@@ -81,4 +81,8 @@ E0005: Unable to fetch blocks upstream share, aborted: <error>
 
 ### Explanation
 
-None of the available shares were matched for this block. This should never happen due to the fallbacks implemented to match a block against a share. If you do have an issue, try assigning your own shares (see `E0002`).
+None of the available shares were matched for this block. This should never happen due to the fallbacks implemented to match a block against a share. If you do have an issue, try assigning your own shares.
+
+### Fix
+
+See `E0002`
