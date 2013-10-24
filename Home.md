@@ -1,5 +1,8 @@
 ### Documentation
 
+## Error Codes
+
+Sometimes crons are not working right. Then you can check their logs for errors. Here is a list of all errors, it will be expanded as needed: [Error Codes](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes)
 ## FAQ
 
 Please head over to our Wiki [FAQ](https://github.com/TheSerapher/php-mpos/wiki/FAQ) page.
