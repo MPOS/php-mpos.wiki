@@ -43,6 +43,10 @@ Example, you are running `MPOS` and `pushpoold` with a setting of `20`:
 
 `16 ~= 2^(20 - 16)`
 
+And vice-versa, here an example to go from a custom difficulty in stratum back to the proper difficulty setting in MPOS (useful if you wish to migrate somehow and keep your diff):
+
+`(log(16)/log(2)) + 16 = 20;`
+
 
 | Stratum | Target Bits |
 | ------------- |:-------------:|
