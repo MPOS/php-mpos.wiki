@@ -9,7 +9,7 @@ This table lists all methods and their arguments available.
 | API Action | Arguments | Desctipion | Token | Admin |
 | ------------- |:-------------:| :-----|:-------------:|:-------------:|
 | `getblockcount` | none | Get current block height in blockchain | Y | N |
-| `getblocksfound` | `limit` | Get last `limit` blocks found | Y | N |
+| `getblocksfound` | none | Get last `N` blocks found as configured in admin panel | Y | N |
 | `getcurrentworkers` | none | Get amount of current active workers | Y | N |
 | `getdifficulty` | none | Get current difficulty in blockchain | Y | N |
 | `getestimatedtime` | none | Get estimated time to next block based on pool hashrate (seconds) | Y | N |
