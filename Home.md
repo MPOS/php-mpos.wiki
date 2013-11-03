@@ -3,6 +3,7 @@
 ## Error Codes
 
 Sometimes crons are not working right. Then you can check their logs for errors. Here is a list of all errors, it will be expanded as needed: [Error Codes](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes)
+
 ## FAQ
 
 Please head over to our Wiki [FAQ](https://github.com/TheSerapher/php-mpos/wiki/FAQ) page.
@@ -16,6 +17,10 @@ A quick installation guide for `MPOS`. Please keep in mind that security is not 
 * Not include all cronjobs in the web root of the default vhost! Use symlinks or change the DocumentRoot
 
 [Quick Start Guide](https://github.com/TheSerapher/php-mpos/wiki/Quick-Start-Guide)
+
+## Uptime Robot Seutp
+
+Please read the setup guide here: [Uptime Robot Setup](https://github.com/TheSerapher/php-mpos/wiki/Uptime-Robot-Setup)
 
 ## API Reference
 
