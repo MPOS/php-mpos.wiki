@@ -55,7 +55,7 @@ E0003: Failed to change shares order!
 
 ### Fix
 
-None
+Nothing automated can be done here. You will have to go into the shares table, check for the available shares that are NOT related to a block (`upstream_result = N` shares) and assign one, not the lowest or highest ID, to the block causing the error.
 
 ## `E0004` Failed to reset block
 ###  Meessage
