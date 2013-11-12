@@ -1,33 +1,68 @@
-**THIS IS A WORK IN PROGRESS AND WILL BE EXPANDED AS NEEDED**
 # Description
 
-While going through the existing mmcfe projects crons I noticed that I had absolutely no idea what was going on in the backend. Since we ran into some issues with crons failing and having to do payouts by hand I decided to re-write the crons. The resulting structure shall be documented here (and reference to in the README).
+**MPOS** is using various cronjobs to do backend processing. This includes
 
-# Basic Crons
+* Finding new blocks created by the pool
+* Updating block confirmations in the pool
+* Counting round boundaries
+* Processing user round/share payouts and debit transactions (manual and automatic)
+* Processing worker notifications
+* Updating statistical data used by the frontend
+* Cleanup of archived shares
+* Other smaller tasks that needs to be handled by the backend
 
-This project consists of the following basic crons working together to run all required tasks in the Backend:
+# Logging
 
-* findblock
-* pps_payout
+All crons have logging to console disabled. Instead, a logfile is created for each cron under the `cronjobs/logs` directory in **MPOS**. If you are having issues with crons (you can see their status on the Admin Panel -> Monitoring page), this is the best place to check for additional information. If you wish to enabled debug mode, modify `shared.inc.php` and replace `KLogger::INFO` with `KLogger::DEBUG`. Ensure to disable this option again when you are done, logfile will grow rather large with it enabled!
 
-We are currently aiming for these cron to run independently of each other with no specific runtime order or update frequency. This might change in the future.
+# Log Rotation
 
-## findblock
+A logrotate example file is included in the repository at `cronjobs/etc/logrotate.conf` and can be triggered with the `cronjobs/logrotate.sh` script. It will cycle the files at a daily interval keeping up to 7 days as an archive.
 
-This cron takes care of persisting generated blocks from `litecoind` to the database. Those will be used later to properly account shares to a block and reward the users.
+# Error Handling
 
-## proportional_payout
+Without any issues, cronjobs should always exit with a non-error code and log in the monitoring tables. If a cronjob encounters a fatal error that could impact the pools payouts or could be a risk to the pool operator, it will exit processing, log a fatal error and disable itself. Once you have been able to check the logs, fix any issues pointed out by the error messages and are sure to run the cron again, simply add the `-f` command line option to the cron.
 
-For each persisted block in our database we check if it has been accounted for already and, if not, start counting the shares and run a proportional payout.
+# Cronjobs
 
-## blockupdate
+A brief description of all cronjobs included in this project, sorted alphabetically.
 
-Runs through all blocks not matching minimum required confirmations and updates their status.
+## archive_cleanup.php
 
-## ticketupdate
+Scans the shares_archive table for old shares that can be deleted according to the configuration. You can modify the cleanup behavior in the global config.
 
-Updates the setting table with a new price entry. Configured URL via `global.inc.php`.
+## auto_payout.php
 
-# Conclusion
+Runs all scheduled auto-payouts setup by users. Each user will be processed independently so even if a user has setup a wrong LTC address (even though **MPOS** will try to ensure it's valid), other users are not affected by that. Disabling this payout via Admin Panel will allow for some maintenance work without payouts being processed.
 
-We have some crons running already and others are still missing. This is an ongoing project and new crons will be added or existing ones improved as need be. If you read through our code and have ideas how to improve it or even add your own please let us know.
+## blockupdate.php
+
+Checks our RPC service for updated confirmation records for our found blocks and transfers them to the DB. Without this, no transactions would be confirmed and converted to confirmed credits.
+
+## findblock.php
+
+As the name suggest, it will look into the RPC service for newly found blocks and add them to the database. Once all blocks are found, it will check each blocks upstream accepted share and calculate the round shares. No further processing is done, but this information will be used by the payout crons later.
+
+## manual_payout.php
+
+Just as auto_payout.php this script will process any manual payouts triggered by users. Running this as a backend job will ensure users can not inject double payouts.
+
+## notifications.php
+
+As the name suggestes, notifications related to backend jobs like IDLE workers will be sent with this cronjob. It will also ensure that notifications are reset once a worker becomes active again so new notifications can be send out. You can globally disable notifications but each user also has the ability to setup their notifications. Globally disabled notifications override all user setting.
+
+## pplns_payout.php & proportional_payout.php & pps_payout.php
+
+These crons, depending on which one is enabled in the global configuration, will handle payouts to users. PPLNS and Prop both are round based while PPS will payout per share. Round ends are still processed for statistical purposes. Only unaccounted new blocks with a valid share ID will be processed!
+
+## run-crons.sh
+
+A simple bash script combining all required crons into a single command. You can also call each cron by itself, but running this via Crontab should make things a lot easier. If you run multiple pools, create one `run-crons.sh` per pool, e.g. `run-crons-ftc.sh`!
+
+## statistics.php
+
+Updates various cache keys in memcache to allow the frontend to respond fast to requests. Most notably it is checking for all users shares and increments them each run so this information is available to the frontend without checking the database.
+
+## tickerupdate.php
+
+Runs API calls against external sites. Since we can't cross-call APIs due to XSS protection in browsers, this cron will check them instead. Results are added to the database and made available to the frontend.
