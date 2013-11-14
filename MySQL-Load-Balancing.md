@@ -72,7 +72,7 @@ Nothing serious, but you **must** restart/reload Apache each time you change the
 
 # Check Setup
 
-You can confirm it works as inteded by creating a PHP page and display the `phpinfo()` content:
+You can confirm it works as intended by creating a PHP page and display the `phpinfo()` content:
 
 ![MySQLnd Status](http://i.imgur.com/Iz0CJqh.png)
 
