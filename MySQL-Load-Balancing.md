@@ -68,7 +68,11 @@ You can keep the username and password as is, they are used on both the master a
 
 ## Apache
 
-Nothing serious, but you **must** restart/reload Apache each time you change the configuration in mysqlnd_ms! So now do a `apachectl restart` and you should have it loaded. You can confirm it works as inteded by creating a PHP page and display the `phpinfo()` content:
+Nothing serious, but you **must** restart/reload Apache each time you change the configuration in mysqlnd_ms! So now do a `apachectl restart` and you should have it loaded.
+
+# Check Setup
+
+You can confirm it works as inteded by creating a PHP page and display the `phpinfo()` content:
 
 ![MySQLnd Status](http://i.imgur.com/Iz0CJqh.png)
 
