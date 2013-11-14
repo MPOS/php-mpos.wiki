@@ -42,13 +42,13 @@ Now with the extension installed and configured in PHP we have to create the con
     "mpos-loadbalancing": {
         "master": {
             "master_0": {
-                "host": "localhost",
+                "host": "127.0.0.1",
                 "port": "3306"
             }
         },
         "slave": {
             "slave_0": {
-                "host": "localhost",
+                "host": "127.0.0.1",
                 "port": "3306"
             }
         }
