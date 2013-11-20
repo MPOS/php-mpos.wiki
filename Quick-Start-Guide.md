@@ -259,7 +259,7 @@ cd /var/www/MPOS
 # Create database
 mysql -p -e "create database mpos"
 # Import strcuture
-cat sql/*.sql | mysql -p mpos 
+mysql -p mpos < sql/000_base_structure.sql
 ```
 
 ## Configuration
