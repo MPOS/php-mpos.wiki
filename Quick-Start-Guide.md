@@ -319,13 +319,13 @@ You should be greeted with the homepage. Create a new account on the registratio
 Now with everything in place and running you can fire up a miner of your choice and test if shares are committed:
 
 ```
-minerd -o http://<yourserverIP>:8337 -O YourAccount.worker:WorkerPassword -t 1
+minerd -o stratum+tcp://<yourserverIP>:3333 -O YourAccount.worker:WorkerPassword -t 1
 ```
 
 If all went well you should see this:
 
 ```
-minerd -o http://localhost:8336 -O DummyUser.test:test -t 1
+minerd -o stratum+tcp://localhost:3333 -O DummyUser.test:test -t 1
 [2013-05-22 11:01:20] 1 miner threads started, using 'scrypt' algorithm.
 [2013-05-22 11:01:20] Long-polling activated for http://localhost:8336/LP
 [2013-05-22 11:01:21] thread 0: 4104 hashes, 6.38 khash/s
