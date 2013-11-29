@@ -299,15 +299,6 @@ Now everything is setup and we should be able to test things.
 
 # Testing
 
-## Pushpoold
-Lets start up a `pushpoold` service using the previously described `server.json` file:
-
-```
-pushpoold -D 2 -E -F -c /path/to/server.json
-```
-
-This runs `pushpoold` in debug mode without forking into the background. If this works fine you can try running it without the `-D 2 -E -F` options so it runs as a service.
-
 ## MPOS
 
 Open your browser and head over to `MPOS` on your server `http://<yourserverIP>/MPOS/
@@ -327,11 +318,10 @@ If all went well you should see this:
 ```
 minerd -o stratum+tcp://localhost:3333 -O DummyUser.test:test -t 1
 [2013-05-22 11:01:20] 1 miner threads started, using 'scrypt' algorithm.
-[2013-05-22 11:01:20] Long-polling activated for http://localhost:8336/LP
+[...]
 [2013-05-22 11:01:21] thread 0: 4104 hashes, 6.38 khash/s
 [2013-05-22 11:01:34] thread 0: 137208 hashes, 10.85 khash/s
 [2013-05-22 11:01:34] accepted: 1/1 (100.00%), 10.85 khash/s (yay!!!)
-[2013-05-22 11:01:34] LONGPOLL detected new block
 [2013-05-22 11:01:34] thread 0: 288 hashes, 10.66 khash/s
 ```
 
