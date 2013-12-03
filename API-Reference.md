@@ -21,3 +21,4 @@ This table lists all methods and their arguments available.
 | `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id`. If not admin, will fetch current users status. | Y | B |
 | `getpoolstatus` | none | Fetch overall pool status, only user token is required | Y | N |
 | `getdashboarddata` | `id` | Fetch all dashboard related information | Y | N |
+| `gettopcontributors` | `id` | Fetch top contributors data | Y | N |
