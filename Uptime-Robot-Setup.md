@@ -12,7 +12,7 @@ All their data is available via API and is leveraged by MPOS to create a statist
 ## Naming Convention
 Head over to [Uptime Robot](http://uptimerobot.com/) and sign up for a new account (or use your existing one). Once logged in create a new monitor. Please ensure that the monitor name must match the following notation to be properly recognized by MPOS: `<country-code>.<service-name>[.<other-text>]`
 
-As you can see the field separator used is the regular `.`.
+As you can see the field separator used is the regular `.`. This name, also referred to as friendly name, will be the `<MONTIOR ID>` later when setting up MPOS!
 
 ### Country Code
 
