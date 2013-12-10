@@ -194,7 +194,7 @@ Add the resulting address to `CENTRAL_WALLET` and you are good to go.
 This is the easy part. Change to the `stratum-mining` folder and fire up the service:
 
 ```
-twistd -ny launcher_demo.tac
+twistd -ny launcher.tac
 ```
 
 If you want to run it in the background you can remove the `-ny` and replace it with `-y`:
