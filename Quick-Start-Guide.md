@@ -200,7 +200,7 @@ twistd -ny launcher.tac
 If you want to run it in the background you can remove the `-ny` and replace it with `-y`:
 
 ```
-twistd -y launcher_demo.tac
+twistd -y launcher.tac
 ```
 
 ## Special Notes
