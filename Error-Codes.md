@@ -86,3 +86,20 @@ None of the available shares were matched for this block. This should never happ
 ### Fix
 
 See `E0002`
+
+## `E0015` Potential Double Payout detected
+### Message
+
+```
+E0015: Potential Double Payout detected
+```
+
+### Explanation
+
+For each block that is going to be paid out, a new value is stored in the settings table: `last_accounted_block_id`. Note that we store the ID of the previously paid out block, not the height. Usually this procedure is pretty solid, but occasionally users run into this error. Most of the time, it was caused by an orphaned block not marked as orphaned at the time the payouts started to run. This is not something MPOS can catch, we do run blockupdate prior to doing a payout, but with some coins blocks are not marked as orphaned in the upstream RPC so MPOS wouldn't know about it. Rare occasions showed that crons did not run through, then manual intervention is required.
+
+### Fix
+
+If a payout failed in mid-run, first check for previous errors. If the block has not been confirmed yet, you could simply delete all transactions related to this block and try to re-run it. If the block did confirm and you have already paid out users, all you can do is mark it as accounted. If users did not get paid out, the cron will not be able to recover.
+
+In case of an orphan block not marked properly, just re-run the cron with the force option.
