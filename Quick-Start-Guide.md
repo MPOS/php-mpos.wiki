@@ -178,7 +178,7 @@ DB_MYSQL_DBNAME = 'mpos'
 DB_MYSQL_USER = 'root'
 DB_MYSQL_PASS = 'root'
 [...]
-POOL_TARGET = 0.0625
+POOL_TARGET = 16
 ```
 
 You can fetch your wallet address via litecoind inside your testnet checkout:
