@@ -57,7 +57,7 @@ These crons, depending on which one is enabled in the global configuration, will
 
 ## run-crons.sh
 
-A simple bash script combining all required crons into a single command. You can also call each cron by itself, but running this via Crontab should make things a lot easier. If you run multiple pools, create one `run-crons.sh` per pool, e.g. `run-crons-ftc.sh`!
+A simple bash script combining all required crons into a single command. You can also call each cron by itself, but running this via Crontab should make things a lot easier. If you run multiple pools you have to ensure each script will create its own folder for PID tracking via the `-d` command line option: `run-crons.sh -d FTC`.
 
 ## statistics.php
 
@@ -66,3 +66,30 @@ Updates various cache keys in memcache to allow the frontend to respond fast to 
 ## tickerupdate.php
 
 Runs API calls against external sites. Since we can't cross-call APIs due to XSS protection in browsers, this cron will check them instead. Results are added to the database and made available to the frontend.
+
+# Advanced Setup
+
+Instead of running a single cronjob it is recommended to use a split setup to ensure some crons are always running at set intervals, specifically our `statistics.php`. For long rounds or coins with a lot of shares, it is a requirement to run the statistics cron as often as possible to ensure a responsive site after a round ends.
+
+## run-statistics.sh
+
+This cron will ONLY update the statistics cache. You can add it to your crontab at a minutely interval.
+
+## run-payout.sh
+
+Manages the round ends, finding blocks and everything related to internal and external payouts. Can run as often as you need, for PPS pools I'd recommend once per 60 minutes or once per hour to keep the amount of transactions created as low as possible.
+
+## run-maintenance.sh
+
+Clears up your tables, sends IDLE worker notifications and updates the coin price and uptime robot status. Can run as often as you need, once every minute should be fine.
+
+## Sample configuration
+
+This is a sample configuration for a LTC pool of mine. It will disable mailing events through cron and ensure that we are not running into cron-conflicts by adding the subfolder parameter `-d LTC`. Other coins can be called the same way by adding another subfolder where to store the PID files (usually `/tmp/<FOLDER>/*.pid`).
+
+```
+MAILTO=""
+* * * * * /home/pool-ltc/cronjobs/run-statistics.sh -d LTC
+* * * * * /home/pool-ltc/cronjobs/run-payouts.sh -d LTC
+* * * * * /home/pool-ltc/cronjobs/run-maintenance.sh -d LTC
+```
