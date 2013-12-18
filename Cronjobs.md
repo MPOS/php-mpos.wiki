@@ -90,6 +90,6 @@ This is a sample configuration for a LTC pool of mine. It will disable mailing e
 ```
 MAILTO=""
 * * * * * /home/pool-ltc/cronjobs/run-statistics.sh -d LTC
-* * * * * /home/pool-ltc/cronjobs/run-payouts.sh -d LTC
+* * * * * /home/pool-ltc/cronjobs/run-payout.sh -d LTC
 * * * * * /home/pool-ltc/cronjobs/run-maintenance.sh -d LTC
 ```
