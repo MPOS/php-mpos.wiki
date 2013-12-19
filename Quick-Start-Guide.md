@@ -117,7 +117,7 @@ Success! Litecoin is now setup and working properly running on a test network. N
 
 # Stratum Mining
 
-Recently I have been pointed at stratum-mining for Litecoin. This is rather easy to implement so here a quick start guide if you wish to try it out. `MPOS` does support stratum, only requirement so far is setting difficulty to 20 in the configuration (which it is by default now).
+Stratum Mining is a software which supports all PoW and PoS coins including Litecoin, Bitcoin, PPcoin and Novacoin.This is rather easy to implement so here a quick start guide if you wish to try it out. `MPOS` does support stratum, only requirement so far is setting difficulty to 20 in the configuration (which it is by default now).
 
 ## Requirements
 
@@ -131,11 +131,11 @@ easy_install stratum
 
 ## Downloading
 
-We need to fetch `stratum-mining-litecoin` and some additional code for `stratum` implementation in LTC:
+We need to fetch `stratum-mining` and some additional code for a `stratum` implementation:
 
 ```
 git clone https://github.com/Tydus/litecoin_scrypt.git
-git clone https://github.com/moopless/stratum-mining-litecoin.git
+git clone https://github.com/ahmedbodi/stratum-mining.git
 
 ```
 
@@ -146,19 +146,21 @@ That covers the download. Lets go ahead and prepare the software!
 We need to install `litecoin_scrypt` and `stratum`:
 
 ```
-cd litecoin_scrypt
+git submodule init
+git submodule update
+cd externals/litecoin_scrypt
 python setup.py install
 easy_install stratum
 ```
 
-This will compile and install two librarie that are required to run `stratum-mining-litecoin`.
+This will compile and install two libraries that are required to run `stratum-mining`.
 
 ## Configuration
 
 Now that we have everything installed we can configure `startum-mining` to run with our testnet:
 
 ```
-cd stratum-mining-litecoin
+cd stratum-mining
 cp conf/config_sample.py conf/config.py
 vi conf/config.py
 ```
@@ -168,17 +170,23 @@ You will need to adjust some settings for this to work:
 ```
 CENTRAL_WALLET = 'Your_Valid_Bitcoin_or_Litecoin_Address'
 [...]
-LITECOIN_TRUSTED_HOST = 'localhost'
-LITECOIN_TRUSTED_PORT = 19334
-LITECOIN_TRUSTED_USER = 'testnet'
-LITECOIN_TRUSTED_PASSWORD = 'testnet'
+COINDAEMON_TRUSTED_HOST = 'localhost'
+COINDAEMON_TRUSTED_PORT = 19334
+COINDAEMON_TRUSTED_USER = 'testnet'
+COINDAEMON_TRUSTED_PASSWORD = 'testnet'
+COINDAEMON_ALGO = 'scrypt'
+COINDAEMON_Reward = 'POW'
+COINDAEMON_SHA256_TX = 'no
 [...]
+DATABASE_DRIVER = 'mysql'
 DB_MYSQL_HOST = 'localhost'
 DB_MYSQL_DBNAME = 'mpos'
 DB_MYSQL_USER = 'root'
 DB_MYSQL_PASS = 'root'
 [...]
 POOL_TARGET = 16
+[...]
+SOLUTION_BLOCK_HASH = True
 ```
 
 You can fetch your wallet address via litecoind inside your testnet checkout:
@@ -209,23 +217,11 @@ When running stratum-mining I noticed that stratum and pushpoold use different s
 
 `pushpoold` uses a target bits terminology and stratum a difficulty setting. These are different. When running `pushpoold` at a target bit of 20 you will match the default setting of 16 in `startum-mining`. This will ensure that hashrates on `MPOS` match up! If you'd think you could set `pushpoold` to 16 and match it with stratum you will be off.
 
-He devised a formula that can be used to change `startum` difficulty and match `pushpoold` and `MPOS` to it:
+He devised a formula that can be used to change `stratum` difficulty and match `pushpoold` and `MPOS` to it:
 
 `(stratum diff) ~= 2^((target bits in pushpool) - 16)`
 
-So if you change your stratum dWhen running stratum-mining I noticed that stratum and pushpoold use different settings. @pooler was nice enough to explain it to me in detail:
-
-pushpoold uses a target bits terminology and stratum a difficulty setting. These are different. When running pushpoold at a target bit of 20 you will match the default setting of 16 in startum-mining. This will ensure that hashrates on MPOS match up! If you'd think you could set pushpoold to 16 and match it with stratum you will be off.
-
-He devised a formula that can be used to adjust `stratum` to match the difficulty used in `MPOS` (and `pushpoold`:
-
-(stratum diff) ~= 2^((target bits in pushpool) - 16)
-
-Example, you are running `MPOS` and `pushpoold` with a setting of `20`:
-
-`16 ~= 2^(20 - 16)`
-
-Add the resulting `16` as the `POOL_TARGET` in the stratum configuration.
+Add The Result To The Stratum Pool_Target
 
 # MPOS
 
