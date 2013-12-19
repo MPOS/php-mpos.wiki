@@ -1,5 +1,6 @@
-# Description
+**Before following this guide this warning is given as advice and a word of warning. Running a live pool is a job which requires in depth knowledge of pool code aswell as the ability to debug and fix the pool. By NO means is this guide an indepth guide to running a pool and as such should only be used for private/testnet pools! **
 
+# Description
 This guide will help you get your MPOS interface setup including all dependencies and software required.
 Please use this as a guide on how get things to work but keep in mind that things change and maybe this Wiki page is outdated and things do not work anymore as expected.
 
