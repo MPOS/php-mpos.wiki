@@ -100,6 +100,8 @@ For each block that is going to be paid out, a new value is stored in the settin
 
 ### Fix
 
-If a payout failed in mid-run, first check for previous errors. If the block has not been confirmed yet, you could simply delete all transactions related to this block and try to re-run it. If the block did confirm and you have already paid out users, all you can do is mark it as accounted. If users did not get paid out, the cron will not be able to recover.
+If a payout failed in mid-run, first check for previous errors. If the block has not been confirmed yet, you could simply delete all transactions related to this block and try to re-run it. If the block did confirm and you have already paid out users, all you can do is mark it as accounted. The last block being paid out can be found in the settings table under `last_accounted_block_id`. That block is probably not marked as accounted. Change the flag.
+
+If users did not get paid out, the cron will not be able to recover if shares have been deleted already.
 
 In case of an orphan block not marked properly, just re-run the cron with the force option.
