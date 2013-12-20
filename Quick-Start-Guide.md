@@ -243,7 +243,7 @@ Fetch the latest version of `MPOS`:
 ```
 # We move into the default webroot of Ubuntu
 cd /var/www
-git clone git://github.com/TheSerapher/php-MPOS.git MPOS
+git clone git://github.com/TheSerapher/php-mpos.git MPOS
 cd MPOS
 git checkout next
 ```
