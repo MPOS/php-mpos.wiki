@@ -1,6 +1,6 @@
 A quick FAQ of things we have encountered so far. If you have a question that you'd like answered and that is not listed here, please create an issue and we will see if it is a generic question valid for anyone. Then it shall be added to this document.
 
-## WHat does MPOS even stand for
+## What does MPOS even stand for
 
 Mining Portal Open Source
 
@@ -11,6 +11,10 @@ You can edit the `templates/mmcFE/global/header.tpl` file to add your own custom
 ## What coins are supported?
 
 Please check the README and POOLS file in this project. You will get a general idea which coins have been tested with `MPOS`.
+
+## Coin XZY uses a different reward per block, can I change that?
+
+Please check your configuration file. You have to set the block reward to your coins reward value. It defaults to 50 for LTC.
 
 ## Can I run multiple payout systems at the same time or per worker?
 
