@@ -13,3 +13,4 @@ Since this is a complex project, I have added some documentation on various topi
 * [Quick Start Guide](https://github.com/TheSerapher/php-mpos/wiki/Quick-Start-Guide)
 * [Uptime Robot Setup](https://github.com/TheSerapher/php-mpos/wiki/Uptime-Robot-Setup)
 * [MySQL Load Balancing](https://github.com/TheSerapher/php-mpos/wiki/MySQL-Load-Balancing)
+* [Custom Templates](https://github.com/TheSerapher/php-mpos/wiki/Custom-Templates)
