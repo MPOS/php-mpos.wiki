@@ -1,7 +1,7 @@
 Here is an overview of the most common error codes and possible fixes.
 
 ## `E0001` Out of Order Share detection
-###  Meessage
+###  Message
 
 ```
 The block with height <i> found share <x> which is < than <y> of block <j> | Sometimes stratum inserts
