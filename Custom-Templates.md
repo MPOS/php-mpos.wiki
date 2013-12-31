@@ -5,7 +5,6 @@ When I started developing MPOS I wanted to make sure that pool operators have co
 Adding your own custom templates to MPOS is pretty easy and can be done in two ways: file based templates or SQL based templates.
 
 # File based templates
-
 Creating your own template, or just copying the original one and customize it, is pretty straight forward:
 
 1. Create folders for your template in `site_assets` and `templates`
@@ -15,6 +14,29 @@ Creating your own template, or just copying the original one and customize it, i
 You can always use the existing template as a reference. If you don't want to use certain data on them, just leave it out from the `tpl` version you are creating.
 
 I highly recommend turning on PHP errors to the browser. This will allow for easier error spotting than having top check a logfile!
+
+#Basics
+To create a file based template its recommended to use a premade template of some kind and split the code into various sections including:
+
+* Navbar
+* Breadcrumb
+* Header
+* Footer
+* Alert
+* Main
+
+# Getting Started
+To create a theme file first run mkdir public/templates/<new template name> and mkdir public/site_assets/<new template name> 
+To proceed from here copy all the files from the MPOS theme folders into the new theme folder and copy all css, js and img files into the appropriate dir under site_assets.  Edit the master.tpl in the public/templates/<new template name> and begin to create or paste the code for the main layout including setting the names for all the areas as done already in the mpos theme files. 
+
+# Globals
+When creating the globals it is essential for them to be global as they will be used on every page as an exact copy. This includes the header, footer, nav bars, breadcrumbs and other files. It is essential that all possible content is escaped to reduce the likelihood of XSS attacks.  
+
+# Individual pages
+It is now time to add the theme and make any required modifications to each page in order to make it fit the whole site
+
+# Finish
+You can visit the site and switch to the new theme using the theme dropdown in the admin settings panel. To view any errors it is recommended to enable PHP errors or view the apache2 or nginx error logs
 
 # SQL based templates
 
