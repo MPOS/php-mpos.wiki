@@ -339,7 +339,7 @@ Now with shares being committed and new blocks being generated in our test netwo
 
 # Cronjobs
 
-`MPOS` comes with a few cronjobs that are part of the backend. Please set the up according to regular cron guides. `MPOS` comes with a wrapper script that will run all crons for you. It is called `run-cron.sh` and can be found in the cronjobs folder. Adjust this script to suit your needs, then add it to your cron service.
+`MPOS` comes with a few cronjobs that are part of the backend. Please set the up according to regular cron guides. `MPOS` comes with a wrapper script that will run all crons for you. It is called `run-crons.sh` and can be found in the cronjobs folder. Adjust this script to suit your needs, then add it to your cron service.
 
 For testing purposes you can also run them from command line:
 
