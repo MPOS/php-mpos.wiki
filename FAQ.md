@@ -70,3 +70,18 @@ And vice-versa, here an example to go from a custom difficulty in stratum back t
 4194304 | 38
 8388608 | 39
 16777216 | 40
+
+## How do I change my POOL_TARGET properly?
+
+* Stop stratum (we have to update the shares table!)
+* Stop Webserver (so we don’t deal with live queries)
+* Stop crons (so they don’t update)
+* Flush Memcache (so we drop old stats)
+ * e.g. `telnet localhost 11211` then `flush_all<enter>`
+* Increase POOL_TARGET (went 16 => 64)
+* Increase MPOS difficulty (went 20 => 22)
+* Update Tables
+ * `UPDATE shares SET difficulty = 16`
+ * `UPDATE blocks SET shares = shares / 4`
+ * `UPDATE statistics_shares SET valid = valid / 4, invalid = invalid / 4, pplns_valid = pplns_valid / 4, pplns_invalid = pplns_invalid / 4
+Start stratum, webserver, crons`
