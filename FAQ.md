@@ -85,3 +85,10 @@ And vice-versa, here an example to go from a custom difficulty in stratum back t
  * `UPDATE blocks SET shares = shares / 4`
  * `UPDATE statistics_shares SET valid = valid / 4, invalid = invalid / 4, pplns_valid = pplns_valid / 4, pplns_invalid = pplns_invalid / 4
 Start stratum, webserver, crons`
+
+## "Configuration file version and/or Database version mismatch" after `git pull`
+
+This means you have pulled some recent updates from git that included some configuration update or newly added SQL update file:
+
+* Ensure you have imported those outstanding files in the `sql` folder. They will update the database schema version for you too, so that error will disappear.
+* Compare your local MPOS configuration with the supplied `global.inc.dist.php` file. Recently added configuration options should be merged into your local `global.inc.php` configuration. Then you can increment the `$config['version']` to the expected value. Do that **after** you have confirmed all changes were migrated (`diff file1 file2` is your friend).
