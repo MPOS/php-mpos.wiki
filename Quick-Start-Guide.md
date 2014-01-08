@@ -126,9 +126,21 @@ Stratum Mining is a software which supports all PoW and PoS coins including Lite
 First we need to install some packages required to run `stratum-mining`:
 
 ```
+cd ~
 apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson
 easy_install -U distribute
 easy_install stratum
+```
+
+If easy_install doesn't work (which is the case with a fresh install of Ubuntu Server 12.04LTS) then run these additional lines first.
+
+```
+cd ~
+sudo rm /usr/bin/easy_install*
+sudo rm /usr/local/bin/easy_install*
+curl -O http://python-distribute.org/distribute_setup.py
+sudo python distribute_setup.py
+sudo rm distribute_setup.py
 ```
 
 ## Downloading
