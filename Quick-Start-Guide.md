@@ -48,7 +48,7 @@ sudo apt-get install git
 We need to install the dependencies required before we try to compile `litecoind`:
 
 ```
-apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev
+sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev
 ```
 
 ## Download
