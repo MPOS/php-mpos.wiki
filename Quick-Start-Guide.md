@@ -140,7 +140,6 @@ First we need to install some packages required to run `stratum-mining`:
 cd ~
 apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson
 easy_install -U distribute
-easy_install stratum
 ```
 
 If easy_install doesn't work (which is the case with a fresh install of Ubuntu Server 12.04LTS) then run these additional lines first.
@@ -161,6 +160,7 @@ We need to fetch `stratum-mining` and some additional code for a `stratum` imple
 ```
 git clone https://github.com/Tydus/litecoin_scrypt.git
 git clone https://github.com/ahmedbodi/stratum-mining.git
+git clone https://github.com/ahmedbodi/stratum.git
 
 ```
 
@@ -175,7 +175,8 @@ git submodule init
 git submodule update
 cd externals/litecoin_scrypt
 python setup.py install
-easy_install stratum
+cd externals/stratum
+python setup.py install
 ```
 
 This will compile and install two libraries that are required to run `stratum-mining`.
