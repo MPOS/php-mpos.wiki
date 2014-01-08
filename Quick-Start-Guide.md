@@ -24,6 +24,13 @@ When you decide to use `MPOS` please be so kind and leave the footer intact. You
 
 My base system used in this guide is **Ubuntu Server 12.04 LTS**. During setup I kept most defaults and installed the OpenSSH (for easier access) and LAMP Server groups during software selection. Other software and tools required will be mentioned in this guide.
 
+Update your server by this command set.
+
+```
+sudo apt-get update
+sudo apt-get dist-upgrade
+```
+
 # Required Tools
 
 In order to get started install some basic tools. Other tools will be installed when needed.
