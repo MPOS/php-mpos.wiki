@@ -31,12 +31,14 @@ sudo apt-get update
 sudo apt-get dist-upgrade
 ```
 
+After setting up your virtual machine, remember to change the network adapter to Bridged Adapter in VMWare network settings so your local machine can access the virtual machine.
+
 # Required Tools
 
 In order to get started install some basic tools. Other tools will be installed when needed.
 
 ```
-apt-get install git
+sudo apt-get install git
 ```
 
 # Litecoind
