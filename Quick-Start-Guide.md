@@ -33,6 +33,8 @@ sudo apt-get dist-upgrade
 
 After setting up your virtual machine, remember to change the network adapter to Bridged Adapter in VMWare network settings so your local machine can access the virtual machine.
 
+Also make sure you allow 2 Gb of RAM in memory settings, if you leave it at the default 512 Mb some compiling commands won't be able to execute.
+
 # Required Tools
 
 In order to get started install some basic tools. Other tools will be installed when needed.
