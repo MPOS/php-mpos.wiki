@@ -141,6 +141,30 @@ litecoind -datadir=2  getinfo
 
 Success! Litecoin is now setup and working properly running on a test network. No actual blocks are calculated here but this is enough for testing purposes later.
 
+To mine on this server with a remote graphic card on your network you need to determine your machines IP.
+
+```
+ifconfig
+```
+
+This command will bring up your network address so you can identify your machine. Now return to the litecoin config file:
+
+```
+cd 1
+vi litecoin.conf
+```
+
+Here you need to uncomment the rpcconnect line and add in your machines address. After saving and closing return to the testnet folder and make sure the previous instance of the server is closed, then restart the server and point your miner at it.
+
+```
+cd ..
+killall litecoind
+make start
+```
+
+You should now be mining!
+
+
 # Stratum Mining
 
 Stratum Mining is a software which supports all PoW and PoS coins including Litecoin, Bitcoin, PPcoin and Novacoin.This is rather easy to implement so here a quick start guide if you wish to try it out. `MPOS` does support stratum, For VARDIFF support MPOS must be set to match the initial pool target in the `stratum-mining` config file. 
