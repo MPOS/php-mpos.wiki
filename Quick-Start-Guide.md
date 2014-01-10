@@ -226,8 +226,9 @@ This will compile and install two libraries that are required to run `stratum-mi
 Now that we have everything installed we can configure `startum-mining` to run with our testnet:
 
 ```
-cp conf/config_sample.py conf/config.py
-vi conf/config.py
+cd ~
+cp stratum-mining/conf/config_sample.py conf/config.py
+vi stratum-mining/conf/config.py
 ```
 
 You will need to adjust some settings for this to work:
