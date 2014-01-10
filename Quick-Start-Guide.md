@@ -255,7 +255,7 @@ POOL_TARGET = 16
 SOLUTION_BLOCK_HASH = True
 ```
 
-You can fetch your wallet address via litecoind inside your testnet checkout:
+You can fetch your wallet address via litecoind inside your testnet checkout from the testnet folder:
 
 ```
 litecoind -datadir=1 getaccountaddress ""
