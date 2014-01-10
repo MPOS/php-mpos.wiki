@@ -374,6 +374,8 @@ cd /var/www/MPOS/cronjobs
 
 You will not receive any output. Please check in `cronjobs/logs` for the appropriate logfiles. For more detailed logs you can turn on debugging in the `cronjobs/shared.inc.php` file.
 
+For a small pool, this will work fine. If you are planning to run a medium sized pool in the future or expect a lot of shares, please read: [cronjob advanced setup](https://github.com/TheSerapher/php-mpos/wiki/Cronjobs#advanced-setup).
+
 # Conclusion
 
 Congratulations! You have now a running instance of `MPOS` to test with! Please consider donating if you like my work and find this guide helpful!
