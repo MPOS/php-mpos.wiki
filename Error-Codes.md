@@ -117,6 +117,8 @@ If users did not get paid out, the cron will not be able to recover if shares ha
 
 In case of an orphan block not marked properly, just re-run the cron with the force option.
 
+## `E0062` Block has no share_id, not running payouts
+### Message
 ```
 E0062: Block has no share_id, not running payouts
 ```
