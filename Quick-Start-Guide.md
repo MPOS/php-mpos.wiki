@@ -210,8 +210,10 @@ We need to install `litecoin_scrypt` and `stratum`:
 cd stratum-mining
 git submodule init
 git submodule update
+
 cd externals/litecoin_scrypt
 sudo python setup.py install
+
 cd ~
 cd stratum-mining/externals/stratum
 sudo python setup.py install
@@ -224,17 +226,6 @@ This will compile and install two libraries that are required to run `stratum-mi
 Now that we have everything installed we can configure `startum-mining` to run with our testnet:
 
 ```
-cd stratum-mining
-git submodule init
-git submodule update
-
-cd externals/litecoin_scrypt
-python setup.py install
-
-cd externals/stratum
-python setup.py install
-
-cd stratum-mining
 cp conf/config_sample.py conf/config.py
 vi conf/config.py
 ```
