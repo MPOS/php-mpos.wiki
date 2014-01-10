@@ -3,6 +3,8 @@
 Since this is a complex project, I have added some documentation on various topics. Please find details in the following pages.
 
 ## General Documentation
+
+* [Upgrading MPOS](https://github.com/TheSerapher/php-mpos/wiki/Upgrading-MPOS)
 * [Error Codes](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes)
 * [FAQ](https://github.com/TheSerapher/php-mpos/wiki/FAQ)
 * [API Reference](https://github.com/TheSerapher/php-mpos/wiki/API-Reference)
