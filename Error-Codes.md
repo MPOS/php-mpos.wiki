@@ -116,3 +116,15 @@ If a payout failed in mid-run, first check for previous errors. If the block has
 If users did not get paid out, the cron will not be able to recover if shares have been deleted already.
 
 In case of an orphan block not marked properly, just re-run the cron with the force option.
+
+```
+E0062: Block has no share_id, not running payouts
+```
+
+### Explanation
+
+This is usually a follow up error caused by findblocks not running properly. Check the findblocks logfile and fix those errors, then payouts should continue once you force the run. If not, the same error message will appear.
+
+### Fix
+
+See above errors for a fix in findblocks cron.
