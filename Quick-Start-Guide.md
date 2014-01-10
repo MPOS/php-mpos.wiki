@@ -72,7 +72,7 @@ cd litecoin/src
 # Compile litecoind
 make -f makefile.unix USE_UPNP=-
 # Copy to system path
-cp litecoind /usr/bin
+sudo cp litecoind /usr/bin
 ```
 
 ## Test Network
@@ -83,10 +83,23 @@ Now that we have a working executable we can fetch the testnet for Litecoin from
 cd ~
 git clone git://github.com/xrobau/litecoin-testnet-box.git
 cd litecoin-testnet-box
+```
+
+The included .conf in the /1 folder will not function properly if the username and password remain the same, so you will have to edit the file so that one of them does not match the other. (No idea why, will not recognize that the username/password settings exist if this is not done, devs please take note)
+
+```
+cd 1
+vi litecoin.conf
+```
+
+Now you can start your server.
+
+```
+cd ..
 make start
 ```
 
-If everything went well you should now get some information from the RPCs:
+If everything went well you should now get some information from the RPCs, this data can vary depending on version numbers used and changes to the net since the first access:
 
 ```
 root@ubuntu-server:~/litecoin-testnet-box# make getinfo
