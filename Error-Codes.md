@@ -15,11 +15,15 @@ The block with height <i> found share <x> which is < than <y> of block <j> | Som
 
 ### Explanation
 
-The `findblocks` cron has found a block which has a share ID lower than a previous block found. This can happen with fast block finding coins.
+The `findblocks` cron has found a block which has a share ID lower than a previous block found. This can happen with fast block finding coins or if you shares tables ID column had a roll over (starting at ID of `1` again).
 
 ### Fix
 
-This is not a fatal error yet. `findblocks` will try to autofix the issue by changing the shares. It will re-order the shares so a following run should not fail.
+This is not a fatal error yet unless your shares ID column rolled over. `findblocks` will try to autofix the issue by changing the shares. It will re-order the shares so a following run should not fail.
+
+If you indeed hat a rollover, the fix is as simple as running an update on the blocks table to mark all blocks with valid `share_id` fields to a `share_id` of `1`. That way the cron will skip the `E0001` detection and continue to run with your rolled over share_ids. The round boundaries might be wrong, so you could assign a share yourself with the highest non-rolled over share_id. That way the round should be calculated properly.
+
+There is no way for MPOS to auto-fix rolled over shares table since it would remove the ability for this and other error detection systems.
 
 ## `E0002` Upstream shares not found
 ###  Meessage
