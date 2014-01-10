@@ -1,5 +1,12 @@
 Here is an overview of the most common error codes and possible fixes.
 
+* [E0001](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0001-out-of-order-share-detection)
+* [E0002](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0002-upstream-shares-not-found)
+* [E0003](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0003-failed-share-update)
+* [E0004](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0004-failed-to-reset-block)
+* [E0005](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0005-unable-to-fetch-blocks-upstream-share)
+* [E0015](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0015-potential-double-payout-detected)
+
 ## `E0001` Out of Order Share detection
 ###  Message
 
