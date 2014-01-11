@@ -297,7 +297,7 @@ We need to install some additional software to ensure `MPOS` will work as expect
 
 ```
 apt-get install memcached php5-memcached php5-mysqlnd php5-curl
-apachectl stop; sleep 2; apachectl start
+sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
 
 ## Download
