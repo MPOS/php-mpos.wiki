@@ -10,8 +10,7 @@ apt-get install php5-fpm
 
 
 Create file [your servername]:
-`
-upstream php {
+`upstream php {
    server unix:/var/run/php5-fpm.sock;
 }
 
