@@ -1,8 +1,9 @@
 PHP is most efficient when used in Fast CGI Mode.
 
-# apt-get install php5-fpm
+apt-get install php5-fpm
 
 
+* create a CSR and either self-sign or get a legit ssl certificate
 * create a file in /etc/nginx/sites-avaiable/[your servername]
 * create a symbolic link in /etc/nginx/sites/enabled
 * restart nginx
