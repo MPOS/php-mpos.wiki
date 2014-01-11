@@ -1,6 +1,7 @@
 PHP is most efficient when used in Fast CGI Mode.
 
 Install php5 process manager 
+
 #apt-get install php5-fpm
 
 
