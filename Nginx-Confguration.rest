@@ -4,6 +4,7 @@ Install php5 process manager
 
 #apt-get install php5-fpm
 
+Next Steps:
 
 * create a CSR and either self-sign or get a legit ssl certificate
 * create a file in /etc/nginx/sites-avaiable/[your servername]
