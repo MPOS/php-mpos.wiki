@@ -17,7 +17,7 @@ You are looking at the **commit 93dd7c92a644d27dcf74f42aa641e1d628b5e6e7** line.
 
 https://github.com/TheSerapher/php-mpos/compare/93dd7c92a644d27dcf74f42aa641e1d628b5e6e7...next
 
-This will show all changes between your locally installed version and what's available in my current `next`. You will have to keep a close eye on any SQL files added there! You will need to import them later.
+This will show all changes between your locally installed version and what's available in my current `next`. You will have to keep a close eye on any SQL files added there! You will need to import them later. You can see a summary of all file changes by clicking on `Show Diff Stats`.
 
 ## Maintenance Mode
 
