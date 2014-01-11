@@ -2,6 +2,23 @@
 
 This guide will help you to upgrade your existing MPOS instance to the latest version. Keep in mind that MPOS is heavily relying on `git` so make sure you cloned properly.
 
+## Checking for Changes
+
+This, luckily, is pretty easy to do! Please check your local checkout for the most recent commit version:
+
+```
+git log
+git log -1
+commit 93dd7c92a644d27dcf74f42aa641e1d628b5e6e7
+[...]
+```
+
+You are looking at the **commit 93dd7c92a644d27dcf74f42aa641e1d628b5e6e7** line. Copy that string. Now you can go to Github and compare your version against my latest one:
+
+https://github.com/TheSerapher/php-mpos/compare/93dd7c92a644d27dcf74f42aa641e1d628b5e6e7...next
+
+This will show all changes between your locally installed version and what's available in my current `next`. You will have to keep a close eye on any SQL files added there! You will need to import them later.
+
 ## Maintenance Mode
 
 Enable the maintenance mode in `MPOS`. This will at least notify the users you are working on an update. If you wish you can also disable the cronjobs. In general not a bad idea, though during the upgrade crons will be disabled anyway if any manual steps are required.
