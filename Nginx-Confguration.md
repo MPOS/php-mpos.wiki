@@ -54,23 +54,22 @@ Create file [your servername]:
 	    deny all;
       }
 
-      location ~ /templates(/|$) {
+      location ~ /(templates|include)(/|$) {
 	    deny all;
-      }
-      location ~ /include(/|$) {
-  	   deny all;
       }
 
      # Directives to send expires headers and turn off 404 error logging.
       location ~* ^.+\.     (ogg|ogv|svg|svgz|eot|otf|woff|mp4|ttf|rss|atom|jpg|jpeg|gif|png|ico|zip|tgz|gz|rar|bz2|doc|xls|exe|ppt|tar|mid|midi|wav|bmp|rtf)$ {
-           access_log off; log_not_found off; expires max;
+           access_log off; 
+           log_not_found off; 
+           expires max;
       }
 
       location / {
 	    try_files $uri uri/ /index.php?$args;
       }
 
-      location ~ .php$ {
+      location ~ \.php$ {
             try_files $uri =404;
             fastcgi_split_path_info ^(.+\.php)(/.+)$;
             include fastcgi_params;
