@@ -24,34 +24,23 @@ When you decide to use `MPOS` please be so kind and leave the footer intact. You
 
 My base system used in this guide is **Ubuntu Server 12.04 LTS**. During setup I kept most defaults and installed the OpenSSH (for easier access) and LAMP Server groups during software selection. Other software and tools required will be mentioned in this guide.
 
-Update your server by this command set.
+Update your server:
 
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade
 ```
 
-After setting up your virtual machine, remember to change the network adapter to Bridged Adapter in VMWare network settings so your local machine can access the virtual machine.
-
-Also make sure you allow 2 Gb of RAM in memory settings, if you leave it at the default 512 Mb some compiling commands won't be able to execute.
-
-# Required Tools
+Run these two commands till there are no more updates. Remember to run these commands again any time you install dependencies to make sure you have the latest versions.
 
 In order to get started install some basic tools. Other tools will be installed when needed.
 
 ```
 sudo apt-get install git
+sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev
 ```
 
 # Litecoind
-
-## Requirements
-
-We need to install the dependencies required before we try to compile `litecoind`:
-
-```
-sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev
-```
 
 ## Download
 
@@ -456,3 +445,8 @@ mysql -u -p mpos < sql/000_base_structure.sql
 sudo chown www-data public/templates/compile public/templates/cache
 sudo cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
 ```
+# Helpful Hints
+
+Make sure you allow for 2 Gb of RAM in memory settings, if you leave it at the default 512 Mb some compiling commands won't be able to execute properly when done faster than memory can be freed.
+
+Remember to set VMware to bridge your adapter so that your server will show up on the local network.
