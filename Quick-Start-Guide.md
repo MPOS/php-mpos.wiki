@@ -64,7 +64,7 @@ make -f makefile.unix USE_UPNP=-
 sudo cp litecoind /usr/bin
 ```
 
-## Test Network
+# Test Network
 
 Now that we have a working executable we can fetch the testnet for Litecoin from Github:
 
@@ -74,17 +74,15 @@ git clone git://github.com/xrobau/litecoin-testnet-box.git
 cd litecoin-testnet-box
 ```
 
-The included .conf in the /1 folder will not function properly if the username and password remain the same, so you will have to edit the file so that one of them does not match the other. (No idea why, will not recognize that the username/password settings exist if this is not done, devs please take note)
+The included .conf in the /1 folder will not function properly if the username and password remain the same, so you will have to edit the file so that one of them does not match the other.
 
 ```
-cd 1
-nano litecoin.conf
+vi 1/litecoin.conf
 ```
 
 Now you can start your server.
 
 ```
-cd ..
 make start
 ```
 
@@ -136,19 +134,10 @@ To mine on this server with a remote graphic card on your network you need to de
 ifconfig
 ```
 
-This command will bring up your network address so you can identify your machine. Now return to the litecoin config file:
+Now point your miner, I will be using cgminer.
 
 ```
-cd 1
-nano litecoin.conf
-```
-
-Here you need to uncomment the rpcconnect line and add in your machines address. After saving and closing return to the testnet folder and make sure the previous instance of the server is closed, then restart the server and point your miner at it.
-
-```
-cd ..
-killall litecoind
-make start
+cgminer.exe --scrypt -o http://yourip:19334 -u -p
 ```
 
 You should now be mining!
@@ -450,3 +439,5 @@ sudo cp public/include/config/global.inc.dist.php public/include/config/global.i
 Make sure you allow for 2 Gb of RAM in memory settings, if you leave it at the default 512 Mb some compiling commands won't be able to execute properly when done faster than memory can be freed.
 
 Remember to set VMware to bridge your adapter so that your server will show up on the local network.
+
+The server can be really touchy when trying to get a miner to connect to it. Keep trying, restart, fiddle with the .conf settings, etc, eventually it will begin working properly, though I had to create the server 8 times before it worked.
