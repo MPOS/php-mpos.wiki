@@ -128,6 +128,14 @@ litecoind -datadir=2  getinfo
 
 Success! Litecoin is now setup and working properly running on a test network. No actual blocks are calculated here but this is enough for testing purposes later.
 
+You can fetch your wallet address via litecoind inside your testnet checkout from the testnet folder:
+
+```
+litecoind -datadir=1 getaccountaddress ""
+```
+
+Remember this address, you'll need it later.
+
 To mine on this server with a remote graphic card on your network you need to determine your machines IP.
 
 ```
@@ -153,7 +161,7 @@ First we need to install some packages required to run `stratum-mining`:
 
 ```
 cd ~
-apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson
+sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson
 easy_install -U distribute
 ```
 
@@ -188,12 +196,12 @@ sudo python setup.py install
 
 ## Configuration
 
-Now that we have everything installed we can configure `startum-mining` to run with our testnet:
+Now that we have everything installed we can configure `stratum-mining` to run with our testnet:
 
 ```
 cd ~
 cp stratum-mining/conf/config_sample.py stratum-mining/conf/config.py
-nano stratum-mining/conf/config.py
+vi stratum-mining/conf/config.py
 ```
 
 You will need to adjust some settings for this to work:
@@ -220,19 +228,12 @@ POOL_TARGET = 16
 SOLUTION_BLOCK_HASH = True
 ```
 
-You can fetch your wallet address via litecoind inside your testnet checkout from the testnet folder:
-
-```
-litecoind -datadir=1 getaccountaddress ""
-```
-
-Add the resulting address to `CENTRAL_WALLET` and you are good to go.
-
 ## Starting stratum-mining
 
-This is the easy part. Change to the `stratum-mining` folder and fire up the service:
+This is the easy part, but don't do it till you set up the database in the next steps. Change to the `stratum-mining` folder and fire up the service:
 
 ```
+cd stratum-mining
 twistd -ny launcher.tac
 ```
 
