@@ -89,7 +89,7 @@ The included .conf in the /1 folder will not function properly if the username a
 
 ```
 cd 1
-vi litecoin.conf
+nano litecoin.conf
 ```
 
 Now you can start your server.
@@ -151,7 +151,7 @@ This command will bring up your network address so you can identify your machine
 
 ```
 cd 1
-vi litecoin.conf
+nano litecoin.conf
 ```
 
 Here you need to uncomment the rpcconnect line and add in your machines address. After saving and closing return to the testnet folder and make sure the previous instance of the server is closed, then restart the server and point your miner at it.
@@ -227,8 +227,8 @@ Now that we have everything installed we can configure `startum-mining` to run w
 
 ```
 cd ~
-cp stratum-mining/conf/config_sample.py conf/config.py
-vi stratum-mining/conf/config.py
+cp stratum-mining/conf/config_sample.py stratum-mining/conf/config.py
+nano stratum-mining/conf/config.py
 ```
 
 You will need to adjust some settings for this to work:
