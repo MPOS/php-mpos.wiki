@@ -157,17 +157,6 @@ apt-get install python-twisted python-mysqldb python-dev python-setuptools pytho
 easy_install -U distribute
 ```
 
-If easy_install doesn't work (which is the case with a fresh install of Ubuntu Server 12.04LTS that hasn't been updated) then run these additional lines first.
-
-```
-cd ~
-sudo rm /usr/bin/easy_install*
-sudo rm /usr/local/bin/easy_install*
-curl -O http://python-distribute.org/distribute_setup.py
-sudo python distribute_setup.py
-sudo rm distribute_setup.py
-```
-
 ## Downloading
 
 We need to fetch `stratum-mining` and some additional code for a `stratum` implementation:
@@ -196,8 +185,6 @@ cd ~
 cd stratum-mining/externals/stratum
 sudo python setup.py install
 ```
-
-This will compile and install two libraries that are required to run `stratum-mining`. If running the git commands does not pull the git subfiles the first time, try deleting the stratum-mining folder and downloading it again.
 
 ## Configuration
 
@@ -441,3 +428,16 @@ Make sure you allow for 2 Gb of RAM in memory settings, if you leave it at the d
 Remember to set VMware to bridge your adapter so that your server will show up on the local network.
 
 The server can be really touchy when trying to get a miner to connect to it. Keep trying, restart, fiddle with the .conf settings, etc, eventually it will begin working properly, though I had to create the server 8 times before it worked.
+
+If easy_install doesn't work then run these additional lines first.
+
+```
+cd ~
+sudo rm /usr/bin/easy_install*
+sudo rm /usr/local/bin/easy_install*
+curl -O http://python-distribute.org/distribute_setup.py
+sudo python distribute_setup.py
+sudo rm distribute_setup.py
+```
+
+This will compile and install two libraries that are required to run `stratum-mining`. If running the git commands does not pull the git subfiles the first time, try deleting the stratum-mining folder and downloading it again.
