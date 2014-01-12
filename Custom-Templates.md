@@ -40,7 +40,9 @@ You can visit the site and switch to the new theme using the theme dropdown in t
 
 # SQL based templates
 
-Thanks to a very active community member, MPOS is now supporting SQL based templates! You can simply change default templates supplied by MPOS through the administration panel. The file based version is displayed in the bottom text area and can be copied into the SQL based one. Then you are free to change things around to match your style.
+Even though supported via GUI, these should only be used for very minor changes in templates. We have had issues in the past with templates not being parsed properly when read from the database. Changing a few lines here and there won't break anything, but for real template work you should consider using the file based template method!
+
+Thanks to a very active community member, MPOS is now supporting SQL based templates! You can simply change default templates supplied by MPOS through the administration panel. The file based version is displayed in the bottom text area and can be copied into the custom template box.
 
 Ensure you activate your SQL template before closing the page. It will not change unless you activated your new content!
 
