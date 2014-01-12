@@ -262,7 +262,7 @@ Add The Result To The Stratum Pool_Target
 We need to install some additional software to ensure `MPOS` will work as expected:
 
 ```
-apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json
+sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
 
@@ -273,9 +273,9 @@ Fetch the latest version of `MPOS`:
 ```
 # We move into the default webroot of Ubuntu
 cd /var/www
-git clone git://github.com/TheSerapher/php-mpos.git MPOS
+sudo git clone git://github.com/TheSerapher/php-mpos.git MPOS
 cd MPOS
-git checkout next
+sudo git checkout next
 ```
 
 ## Database Setup
@@ -283,11 +283,10 @@ git checkout next
 During server installation MySQL was installed by using the `LAMP Server` group. This also setup a password for your `root` user. Use this password now to create the database and import the structure:
 
 ```
-cd /var/www/MPOS
 # Create database
-mysql -p -e "create database mpos"
-# Import strcuture
-mysql -p mpos < sql/000_base_structure.sql
+sudo mysql -p -e "create database mpos"
+# Import structure
+sudo mysql -p mpos < sql/000_base_structure.sql
 ```
 
 ## Configuration
@@ -296,16 +295,14 @@ mysql -p mpos < sql/000_base_structure.sql
 First, give proper permissions to our compiled templates and caching folder. This example shows the procedure in *Ubuntu*, other distributions may vary (*apache* in *CentOS*, *httpd* in others). Ensure to give the service user access that will be executing the scripts!
 
 ```
-cd /var/www/MPOS
-chown www-data public/templates/compile public/templates/cache
+sudo chown www-data public/templates/compile public/templates/cache
 ```
 
 ### Main Configuration
 We need to configure the project to work on our newly installed server:
 
 ```
-cd /var/www/MPOS
-cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
+sudo cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
 ```
 
 Now edit the configuration file and adjust the settings to match your database and litecoin RPC Client:
@@ -329,7 +326,7 @@ Now everything is setup and we should be able to test things.
 
 ## MPOS
 
-Open your browser and head over to `MPOS` on your server `http://<yourserverIP>/MPOS/
+Open your browser and head over to `MPOS` on your server `http://<yourserverIP>/MPOS/public
 
 You should be greeted with the homepage. Create a new account on the registration page and add a new worker!
 
@@ -442,3 +439,8 @@ sudo rm distribute_setup.py
 ```
 
 This will compile and install two libraries that are required to run `stratum-mining`. If running the git commands does not pull the git subfiles the first time, try deleting the stratum-mining folder and downloading it again.
+
+To remove the slightly annoying "Could not reliably determine server name" warning message when restarting apache, just insert this line of code into the /etc/apache2/httpd.conf file:
+```
+ServerName yourservername
+```
