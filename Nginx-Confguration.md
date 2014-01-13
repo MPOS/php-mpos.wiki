@@ -11,6 +11,7 @@ Next Steps:
 * create a symbolic link in /etc/nginx/sites/enabled
 * restart nginx
 
+Note: This can work without SSL. Just change port 443 to port 80 and remove the SSL lines.
 
 Create file [your servername]:
 
