@@ -115,6 +115,13 @@ Small Time Miners are running various stratum only pools for different coins.
 | http://dgc.crypto-expert.com | Digitalcoin | 0 | 0  | Custom Template, Prop |
 | http://arg.crypto-expert.com | Argentum | 0 | 0 | Custom Template, Prop|
 | http://crypto-expert.com/TIX | Tix | 0.5 | 1 |  Custom Template, Prop| 
+| http://dgc.cryptopools.com | 400mh | 300 | PPS |
+| http://arg.cryptopools.com | 35MH | 5 | 0% Fee PPS|
+| http://mineworks.scharmbeck.com | 162MH | 196 | PROP |
+| http://hbn.cryptopools.com | 1 | 4MH | PROP 
+
+
+
 
 ### Neozonz
 
