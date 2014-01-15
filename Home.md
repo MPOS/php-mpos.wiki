@@ -2,6 +2,10 @@
 
 Since this is a complex project, I have added some documentation on various topics. Please find details in the following pages.
 
+## Pools running on MPOS
+
+* [Pools](https://github.com/TheSerapher/php-mpos/wiki/Pools)
+
 ## General Documentation
 
 * [Upgrading MPOS](https://github.com/TheSerapher/php-mpos/wiki/Upgrading-MPOS)
