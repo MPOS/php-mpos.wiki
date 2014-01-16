@@ -283,3 +283,17 @@ Small Time Miners are running various stratum only pools for different coins.
 | Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
 | -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
 | https://hashme.net | Anoncoin | 41 Mh/s | 34 Workers | Custom Template + PPS + VARDIFF + 0 Fees |
+
+### [Mining4all.eu](https://mining4all.eu/) 
+### High quality SSL secured stratum servers in Europe with multiple coins.
+Private forums and (webbased) Livechat available on IRC Freenode #mining4all 
+
+| Pool URL                         | Coin  | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------------------------------- | ----- | ------------: | ------------------: | ----- |
+| https://ltc.mining4all.eu        | LTC   | 160 Mhs       | 400 workers        | PROP + VARDIFF + SSL + 1% Fee |
+| https://wdc.mining4all.eu       | WDC   | 320 Mhs       | 425 workers        | PROP + VARDIFF + SSL + 1% Fee |
+| https://fst.mining4all.eu       | FST  | 45 Mhs        | 65 workers        | PROP + VARDIFF + SSL + 1% Fee |
+| https://ftc.mining4all.eu       | FTC   | 30 Mhs        |  45 workers        | PROP + VARDIFF + SSL + 1% Fee |
+| https://dgc.mining4all.eu        | DGC   | 85 Mhs        |  100 workers        | PROP + VARDIFF + SSL + 1% Fee  |
+| https://doge.mining4all.eu       | DOGE  | 65 Mh  s      |  100 workers        | PROP + VARDIFF + SSL + 1% Fee |
+| https://mec.mining4all.eu        | MEC  | 15 Mh  s      |  20 workers        | PROP + VARDIFF + SSL + 1% Fee |
