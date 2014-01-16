@@ -127,7 +127,7 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| https://www.mine-litecoin.com | Litecoin | 10Mhs | 75 workers | Custom Template, Prop |
+| https://www.mine-litecoin.com | Litecoin | 650Mhs | 2000 workers | Custom Template, PPS |
 
 ### CaptainAK
 
