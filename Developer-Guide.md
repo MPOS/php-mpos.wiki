@@ -53,7 +53,7 @@ If your update is ready to be pulled, there's a few things you need to check fir
  * **DB Insert SQL** - `DB_VERSION = '0.X.Y'` in `000_base_structure.sql`
 
   * Check the `000_base_structure.sql` to see how this works
- * **DB Update SQL** - `DB_VERSION = '0.X.Y'` and `db_upgrade_required = 0` in your `0XY_whatever_update.sql`
+ * **DB Update SQL** - `DB_VERSION = '0.X.Y'` in your `0XY_whatever_update.sql`
   * Check an existing `0XY_whatever_update.sql` to see how this works
   
  * **DB Version** - If you updated the db, update `DB_VERSION` in `public/include/version.inc.php`
