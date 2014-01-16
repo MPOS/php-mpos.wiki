@@ -13,6 +13,7 @@ Since this is a complex project, I have added some documentation on various topi
 * [FAQ](https://github.com/TheSerapher/php-mpos/wiki/FAQ)
 * [API Reference](https://github.com/TheSerapher/php-mpos/wiki/API-Reference)
 * [Cronjobs](https://github.com/TheSerapher/php-mpos/wiki/Cronjobs)
+* [Developer Guide](https://github.com/TheSerapher/php-mpos/wiki/Developer-Guide)
 
 ## Specific MPOS Setup Guides
 
