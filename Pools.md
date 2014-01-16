@@ -59,11 +59,11 @@ Small Time Miners are running various stratum only pools for different coins.
 | http://bot.coinmine.pl | Bottlecaps | 3 - 50 MHash | n/a | PoS/PoW type coin |
 | http://yacp.coinmine.pl | YaCoin | 19 MHash | n/a | |
 
-### LiteSaber
+### LiteSaber & Warhawk
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------- | ------------------: | ----- |
-| http://coinhuntr.com | Litecoin | 200 MHash | 250 | Custom Frontend template |
+| http://coinhuntr.com | Litecoin | 850 MHash | 1500 | Custom Frontend, Prop, SmartDiff |
 
 ### Sheinsha's [Minar.cc Mining Pools](http://www.minar.cc/ "Minar.cc")
 
