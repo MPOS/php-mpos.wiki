@@ -49,13 +49,17 @@ Version incrementing
 
 If your update is ready to be pulled, there's a few things you need to check first:
 
- * **Update SQL** - Create `0XY_whatever_update.sql` and update/insert any changes needed to fix existing installs
- * **DB Insert SQL** - `DB_VERSION = '0.X.Y'` in `000_base_structure.sql`
+ * If you inserted any new rows into the default tables or modified/added tables, **you must update SQL version**
+ * If you added any config options into the dist config, **you must update config version**
 
-  * Check the `000_base_structure.sql` to see how this works
- * **DB Update SQL** - `DB_VERSION = '0.X.Y'` in your `0XY_whatever_update.sql`
-  * Check an existing `0XY_whatever_update.sql` to see how this works
-  
- * **DB Version** - If you updated the db, update `DB_VERSION` in `public/include/version.inc.php`
- * **Config Version** - if you updated the config, update `CONFIG_VERSION` in `public/include/version.inc.php`
+ * **DB Version**
+  * **DB Version** - If you updated the db, update `DB_VERSION` in `public/include/version.inc.php`
+  * **Update SQL** - Create `0XY_whatever_update.sql` and update/insert any changes needed to fix existing installs
+  * **DB Insert SQL** - `DB_VERSION = '0.X.Y'` in `000_base_structure.sql`
+   * Check the `000_base_structure.sql` to see how this works
+  * **DB Update SQL** - `DB_VERSION = '0.X.Y'` in your `0XY_whatever_update.sql`
+   * Check an existing `0XY_whatever_update.sql` to see how this works
+
+ * **Config Version**
+  * **Config Version** - if you updated the config, update `CONFIG_VERSION` in `public/include/version.inc.php`
  
