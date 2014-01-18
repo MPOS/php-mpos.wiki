@@ -421,7 +421,27 @@ sudo cp public/include/config/global.inc.dist.php public/include/config/global.i
 ```
 # Helpful Hints
 
-Make sure you allow for 2 Gb of RAM in memory settings, if you leave it at the default 512 Mb some compiling commands won't be able to execute properly when done faster than memory can be freed.
+Make sure you allow for 2 Gb of RAM in memory settings, if you leave it at the default 512 Mb some compiling commands won't be able to execute properly.
+
+Or you can create a pagefile if more RAM is not available by using these commands.
+
+```
+sudo dd if=/dev/zero of=/swapfile bs=1024 count=2048k
+sudo mkswap /swapfile
+sudo chown root:root /swapfile
+sudo chmod 0600 /swapfile
+sudo swapon /swapfile
+```
+
+This is temporary unless you add the file to your fstab.
+
+```
+sudo vi /etc/fstab
+
+Add the following line to the end of the file
+
+/swapfile1 swap swap defaults 0 0
+```
 
 Remember to set VMware to bridge your adapter so that your server will show up on the local network.
 
