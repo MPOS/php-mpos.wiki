@@ -278,6 +278,16 @@ cd MPOS
 sudo git checkout next
 ```
 
+## Mailserver Setup
+
+To allow your site to send messages you need to set up the mail server.
+
+```
+sudo apt-get install postfix
+```
+
+Accept 'internet server' and keep the defaults. This will set up Postfix.
+
 ## Database Setup
 
 During server installation MySQL was installed by using the `LAMP Server` group. This also setup a password for your `root` user. Use this password now to create the database and import the structure:
