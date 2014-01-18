@@ -1,6 +1,6 @@
 Address any complaints, suggestions, fixes or vitriol to xisi @ freenode / #mpos `or thanks :)`
 
-Last updated: Jan 16th, 2014
+Last updated: Jan 18th, 2014
 
 This guide is not intended to be documentation; this is a simple overview developers can reference for common tasks and learning the layout of MPOS.
 
