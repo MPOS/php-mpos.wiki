@@ -217,6 +217,8 @@ COINDAEMON_ALGO = 'scrypt'
 COINDAEMON_Reward = 'POW'
 COINDAEMON_SHA256_TX = 'no
 [...]
+HOSTNAME = 'yourservername'
+[...]
 DATABASE_DRIVER = 'mysql'
 DB_MYSQL_HOST = 'localhost'
 DB_MYSQL_DBNAME = 'mpos'
