@@ -230,6 +230,18 @@ POOL_TARGET = 16
 SOLUTION_BLOCK_HASH = True
 ```
 
+One final edit should be to edit: /usr/local/lib/python2.7/dist-packages/stratum-0.2.13-py2.7.egg/stratum/websocket_transport.py
+
+Change:
+
+```
+from autobahn.websocket import WebSocketServerProtocol, WebSocketServerFactory
+```
+To:
+```
+from autobahn.twisted.websocket import WebSocketServerProtocol, WebSocketServerFactory
+```
+
 ## Starting stratum-mining
 
 This is the easy part, but don't do it till you set up the database in the next steps. Change to the `stratum-mining` folder and fire up the service:
