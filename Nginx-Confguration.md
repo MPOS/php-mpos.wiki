@@ -28,8 +28,6 @@ Create file [your servername]:
     server { 
       listen 443;
       server_name [your server name];
-
-      error_page 404 "/index.php?page=error&action=404";
  
       ssl on;
       ssl_certificate /etc/ssl/certs/[your server certificiate];
