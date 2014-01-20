@@ -9,11 +9,22 @@ This is written towards developers with a solid understanding of basic php/html/
 
 This guide covers
 
+ * Development Cycle
  * Adding a static page
  * Adding a config option (file)
  * Version incrementing
 
+Development Cycle
+=================
 
+MPOS development cycles are simple:
+
+ * Create an issue report
+ * Create a new branch based on this issue
+ * Work on your branch solving the issue
+ * Create a pull request to merge your changes into next
+
+Whenever you decide to work on something, make sure to reference the issue! We are reviewing all pull requests for changes and try to test them locally before accepting them.
 
 Adding a static page
 ====================
