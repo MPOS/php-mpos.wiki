@@ -18,6 +18,7 @@ Since this is a complex project, I have added some documentation on various topi
 
 ## Specific MPOS Setup Guides
 
+* [Multiple Installations on Single Host](https://github.com/MPOS/php-mpos/wiki/Multiple-Pools-on-Single-Host)
 * [Quick Start Guide](https://github.com/TheSerapher/php-mpos/wiki/Quick-Start-Guide)
 * [Uptime Robot Setup](https://github.com/TheSerapher/php-mpos/wiki/Uptime-Robot-Setup)
 * [MySQL Load Balancing](https://github.com/TheSerapher/php-mpos/wiki/MySQL-Load-Balancing)
