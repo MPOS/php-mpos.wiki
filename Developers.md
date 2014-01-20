@@ -12,11 +12,11 @@ git config --global core.autocrlf input
 
 This will convert line endings to LF when committing (the standard) and back to whatever your system uses when you pull. Also, GitHub's help page lies to you about this; it is actually correct to use `input` on all OSes.
 
-If you don't want this to be the top-level configuration for git, just remove the `--global` bit (but make sure you change it when your current directory is in a/the coinium repository). If you choose to do it this way, you must make sure it is set on your copy of *all* mpos repositories.
+If you don't want this to be the top-level configuration for git, just remove the `--global` bit (but make sure you change it when your current directory is in a/the mpos repository). If you choose to do it this way, you must make sure it is set on your copy of *all* mpos repositories.
 
 ## Forking
 
-See [here](http://help.github.com/fork-a-repo) for help. Once you've made a fork, add a remote repository pointing to the primary upstream repository with `git remote add upstream git://github.com/mpos/php-mpos.git`. Then you can continually use `git pull upstream master` to keep in-sync with the changes made upstream.
+See [here](http://help.github.com/fork-a-repo) for help. Once you've made a fork, add a remote repository pointing to the primary upstream repository with `git remote add upstream https://github.com/MPOS/php-mpos.git`. Then you can continually use `git pull upstream master` to keep in-sync with the changes made upstream.
 
 Only after you pull upstream into your master should you push to your fork and open a pull request. This is to prevent giving us a bunch of extra work having to ensure that you didn't screw something up. It also makes it easier to see what you've changed.
 
