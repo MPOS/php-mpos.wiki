@@ -4,6 +4,21 @@ To give users an idea where we are heading and what to expect of a new version w
 
 This is a **WiP** and just a start. We shall redefine and change things as needed until we have a set plan.
 
+# Version 0.0.1
+
+## Goals:
+
+* Determine framework
+* PDO/ORM database layer
+* Basic MVC (without models) 
+* Plugin/Module engine
+* Templating
+
+# Version 0.1.0
+
+* Plugin examples using the framework
+* Page examples using the framework
+
 # Version 1.0.0
 
 ## Goals:
