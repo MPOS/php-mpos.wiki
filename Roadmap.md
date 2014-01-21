@@ -24,6 +24,7 @@ This is a **WiP** and just a start. We shall redefine and change things as neede
 
 * Re-vamp of the project
 * Use MVC standard framework
+* Proper database model
 * Enforcing a coding standard
 * Automated tests and regression tests
 * ...
