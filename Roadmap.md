@@ -28,4 +28,5 @@ This is a **WiP** and just a start. We shall redefine and change things as neede
 * Enforcing a coding standard
 * Automated tests and regression tests
 * Multicoin
+* Improved database model (no backwards compatibility)
 * ...
