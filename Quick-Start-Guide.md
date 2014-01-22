@@ -393,6 +393,12 @@ You will not receive any output. Please check in `cronjobs/logs` for the appropr
 
 For a small pool, this will work fine. If you are planning to run a medium sized pool in the future or expect a lot of shares, please read: [cronjob advanced setup](https://github.com/TheSerapher/php-mpos/wiki/Cronjobs#advanced-setup).
 
+# E-Mail
+
+You are required to have a proper mail setup running on your box. Keep in mind that large pools can have quite excessive mails being send over all. This is by design and increases security while also notifying uses about state changes in the pool. For smaller pools, running via an external provider will suffice. For larger once, you should look into a contract for Mail Relays.
+
+A simple guide to get started with Gmail and Postfix can be found here: https://rtcamp.com/tutorials/linux/ubuntu-postfix-gmail-smtp/
+
 # Conclusion
 
 Congratulations! You have now a running instance of `MPOS` to test with! Please consider donating if you like my work and find this guide helpful!
