@@ -14,15 +14,23 @@ This table lists all methods and their arguments available.
 | ------------- |:-------------:| :-----|:-------------:|:-------------:|
 | `getblockcount` | none | Get current block height in blockchain | Y | N |
 | `getblocksfound` | none | Get last `N` blocks found as configured in admin panel | Y | N |
+| `getblockstats` | none | Get pool block stats | Y | N |
 | `getcurrentworkers` | none | Get amount of current active workers | Y | N |
+| `getdashboarddata` | `id` | Fetch all dashboard related information | Y | N |
 | `getdifficulty` | none | Get current difficulty in blockchain | Y | N |
 | `getestimatedtime` | none | Get estimated time to next block based on pool hashrate (seconds) | Y | N |
+| `gethourlyhashrates` | none | Currently broken | Y | N |
+| `getnavbardata` | none | Get the data displayed on the navbar | Y | N |
 | `getpoolhashrate` | none | Get current pool hashrate | Y | N |
+| `getpoolinfo` | none | Get the information on pool settings | Y | N |
 | `getpoolsharerate` | none | Get current pool share rate (shares/s) | Y | N |
-| `gettimesincelastblock` | none | Get time since last block found (seconds) | Y | N |
-| `public` | none | Fetch public pool statistics, no authentication required | N | N |
-| `getuserworkers` | `id` | Fetch a users worker status, both id and username work for `id`. If not admin, will fetch current users workers. | Y | B |
-| `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id`. If not admin, will fetch current users status. | Y | B |
 | `getpoolstatus` | none | Fetch overall pool status, only user token is required | Y | N |
-| `getdashboarddata` | `id` | Fetch all dashboard related information | Y | N |
+| `gettimesincelastblock` | none | Get time since last block found (seconds) | Y | N |
 | `gettopcontributors` | none | Fetch top contributors data | Y | N |
+| `getuserbalance` | `id` | Fetch a users balance | Y | Y |
+| `getuserhashrate` | `id` | Fetch a users hash rate | Y | B |
+| `getusersharerate` | `id` | Fetch a users share rate | Y | B |
+| `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id`. If not admin, will fetch current users status. | Y | B |
+| `getusertransactions` | `id` | Get a users transactions | Y | B |
+| `getuserworkers` | `id` | Fetch a users worker status, both id and username work for `id`. If not admin, will fetch current users workers. | Y | B |
+| `public` | none | Fetch public pool statistics, no authentication required | N | N |
