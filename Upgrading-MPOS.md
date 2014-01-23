@@ -1,33 +1,44 @@
-# Description
+## Preperation
 
-This guide will help you to upgrade your existing MPOS instance to the latest version. Keep in mind that MPOS is heavily relying on `git` so make sure you cloned properly.
+This guide will help you to upgrade your existing PHP-MPOS instance to the latest version. Keep in mind that PHP-MPOS is heavily relying on git so make sure you cloned properly.
 
-## Checking for Changes
 
-This, luckily, is pretty easy to do! Please check your local checkout for the most recent commit version:
+#### Checking for Changes
+
+Check the local version to see if it needs upgrading. This is done from the folder which contains CHANGELOG.md:
 
 ```
-git log
 git log -1
-commit 93dd7c92a644d27dcf74f42aa641e1d628b5e6e7
-[...]
 ```
 
-You are looking at the **commit 93dd7c92a644d27dcf74f42aa641e1d628b5e6e7** line. Copy that string. Now you can go to Github and compare your version against my latest one:
+The output will look like this:
 
-https://github.com/TheSerapher/php-mpos/compare/93dd7c92a644d27dcf74f42aa641e1d628b5e6e7...next
+```
+commit 971006b7a2ddf8315ed69c5a4a530da3d77d9b23
+Author: *commit author and email*
+Date:   *commit date*
 
-This will show all changes between your locally installed version and what's available in my current `next`. You will have to keep a close eye on any SQL files added there! You will need to import them later. You can see a summary of all file changes by clicking on `Show Diff Stats`.
+   *change log*
+```
 
-## Maintenance Mode
+This is the local version. The string in the commit line `971000...9b23` can be used to compare a local copy to the master version on GitHub. Copy the commit string and access GitHub at the following address to see what has been changed:
 
-Enable the maintenance mode in `MPOS`. This will at least notify the users you are working on an update. If you wish you can also disable the cronjobs. In general not a bad idea, though during the upgrade crons will be disabled anyway if any manual steps are required.
+https://github.com/TheSerapher/php-mpos/compare/"your commit string here, minus quotes"...next
 
-## `git pull`
+This will show all the changes between the local copy and what's available in the repository.
 
-First step of business is fetching the new updates. If you are running on a direct clone on the `next` branch, just calling `git pull` will bring you to the latest changes. Please note the output when doing `git pull`. It  will list a bunch of file updates and added files.
+#### Maintenance Mode
 
-## Core Changes
+Enable the maintenance mode in PHP-MPOS from the web interface (Admin Panel -> Settings). This will notify site users of an update in progress. It is also advised to disable any cronjobs set in the crontab during an update to avoid errors, though during the upgrade crons will be disabled anyway if any manual steps are required.
+
+
+## Update
+
+#### Fetching
+
+First the updates must be fetched. A direct clone on the next branch can perform this by calling `git pull` in the folder with CHANGELOG.md in it. Note the output while performing this command. It will output the list of file updates and added files seen earlier. If there are any SQL files, they will need to be imported manually later.
+
+#### Core Changes
 
 ### SQL Upgrades
 
