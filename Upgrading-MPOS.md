@@ -1,4 +1,4 @@
-## Preperation
+## Preparation
 
 This guide will help you to upgrade your existing PHP-MPOS instance to the latest version. Keep in mind that PHP-MPOS is heavily relying on git so make sure you cloned properly.
 
@@ -29,29 +29,56 @@ This will show all the changes between the local copy and what's available in th
 
 #### Maintenance Mode
 
-Enable the maintenance mode in PHP-MPOS from the web interface (Admin Panel -> Settings). This will notify site users of an update in progress. It is also advised to disable any cronjobs set in the crontab during an update to avoid errors, though during the upgrade crons will be disabled anyway if any manual steps are required.
+Enable the maintenance mode in PHP-MPOS from the web interface (Admin Panel -> Settings). This will notify site users of an update in progress. It is also advised to disable any cronjobs set in the crontab during an update to avoid errors, though during the upgrade crons will be disabled anyway (with error) if any manual steps are required.
 
 
 ## Update
 
-#### Fetching
+These steps are all performed in the folder which contains CHANGELOG.md.
 
-First the updates must be fetched. A direct clone on the next branch can perform this by calling `git pull` in the folder with CHANGELOG.md in it. Note the output while performing this command. It will output the list of file updates and added files seen earlier. If there are any SQL files, they will need to be imported manually later.
+#### Clean Install
 
-#### Core Changes
+A direct clone on the next branch can perform this by calling:
 
-### SQL Upgrades
+```
+git reset --hard HEAD
+git clean -f
+git pull
+```
 
-If you checked your output of `git pull` you should keep an eye on filed add to the [sql](https://github.com/TheSerapher/php-mpos/tree/next/sql) folder. You will need to import any newly added SQL upgrades.
+This will destroy all local file changes. However new files created, such as a copy of the config file, will be left alone.
 
-### Configuration Upgrades
+#### Upgrade
 
-As above, also note changes to the `global.inc.dist.php`: If this file has been updated it probably means that configuration options have changed. You can either run a `diff global.inc.php global.inc.dist.php` to see what changed or go through the files yourself. Most of the time it's just a few lines that have either changed or added. Fix those in your local `global.inc.php` and increment the version **after** you are **sure** all options have been added.
+A direct clone on the next branch can perform this by calling:
 
-## Disable Maintenance
+```
+git stash
+git pull
+```
 
-Now with your core code updated via `git pull`, SQL files imported and configuration files updated, you can disable maintenance mode! Re-enable your crons (if you disabled them, as you should!) and check for any errors.
+This saves any local changes made into the local stash then pulls and applies upgrades similar to a clean install. However if the update is found to be faulty, the previous version of the files can be restored by calling:
 
-# Summary
+```
+git stash pop
+```
 
-This is a temporary guide. Once we complete our release tags this will be updated to properly work with those.
+#### SQL Upgrades
+
+During the output of `git pull` there may be new SQL files added to the [sql](https://github.com/TheSerapher/php-mpos/tree/next/sql) folder. These files should be imported into the proper database by entering the containing folder and executing:
+
+```
+mysql -uusername -ppassword DATA-BASE-NAME TABLE-NAME < XXX_SQL_DATA_FILE.sql 
+```
+
+#### Configuration Upgrades
+
+If there has been a change to the global.inc.dist.php then any in use configuration file may need updating. To identify changes that need be applied use:
+
+```
+diff /PATH/TO/global.inc.dist.php /PATH/TO/global.inc.php
+```
+
+#### Disable Maintenance
+
+Once the site update is finished, maintenance mode can be disabled. Re-enable crons on the crontab if disabled and check for errors.
