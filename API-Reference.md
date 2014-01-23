@@ -1,6 +1,8 @@
 **MPOS** supports some API methods to fetch information in JSON format. This list should reflect the current state of the API. All methods used are called via:
 
-`http://<serverURL>/index.php?page=api&action=<method>&api_key=<user_api_key>[&<argument>=<value>]`
+```
+http://<serverURL>/index.php?page=api&action=<method>&api_key=<user_api_key>[&<argument>=<value>]
+```
 
 This table lists all methods and their arguments available.
 
