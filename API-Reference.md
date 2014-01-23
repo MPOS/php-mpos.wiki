@@ -13,7 +13,7 @@ This table lists all methods and their arguments available.
 | API Action | Arguments | Desctipion | Token | Admin |
 | ------------- |:-------------:| :-----|:-------------:|:-------------:|
 | `getblockcount` | none | Get current block height in blockchain | Y | N |
-| `getblocksfound` | none | Get last `N` blocks found as configured in admin panel | Y | N |
+| `getblocksfound` | none | Get last N blocks found as configured in admin panel | Y | N |
 | `getblockstats` | none | Get pool block stats | Y | N |
 | `getcurrentworkers` | none | Get amount of current active workers | Y | N |
 | `getdashboarddata` | `id` | Fetch all dashboard related information | Y | N |
