@@ -1,12 +1,8 @@
-#Documentation
+##Documentation
 
-Since this is a complex project, I have added some documentation on various topics. Please find details in the following pages.
+PHP-MPOS is a complex set of interlinking files and programs. Because of its difficulty it is not recommended for beginners to set up public pools until they have thoroughly researched how the project works and how to properly set up and secure their servers. Details for many parts of this project can be found in the following pages of the wiki.
 
-## Pools running on MPOS
-
-* [Pools](https://github.com/TheSerapher/php-mpos/wiki/Pools)
-
-## General Documentation
+#### General Documentation
 
 * [Upgrading MPOS](https://github.com/TheSerapher/php-mpos/wiki/Upgrading-MPOS)
 * [Error Codes](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes)
@@ -16,7 +12,7 @@ Since this is a complex project, I have added some documentation on various topi
 * [Developer Guide](https://github.com/TheSerapher/php-mpos/wiki/Developer-Guide)
 * [Developers](https://github.com/mpos/php-mpos/wiki/Developers)
 
-## Specific MPOS Setup Guides
+#### Specific PHP-MPOS Setup Guides
 
 * [E-Mail Setup](https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#e-mail)
 * [Multiple Installations on Single Host](https://github.com/MPOS/php-mpos/wiki/Multiple-Pools-on-Single-Host)
@@ -24,4 +20,8 @@ Since this is a complex project, I have added some documentation on various topi
 * [Uptime Robot Setup](https://github.com/TheSerapher/php-mpos/wiki/Uptime-Robot-Setup)
 * [MySQL Load Balancing](https://github.com/TheSerapher/php-mpos/wiki/MySQL-Load-Balancing)
 * [Custom Templates](https://github.com/TheSerapher/php-mpos/wiki/Custom-Templates)
-* [nginx Webserver](https://github.com/TheSerapher/php-mpos/wiki/Nginx-Confguration) 
+* [nginx Webserver](https://github.com/TheSerapher/php-mpos/wiki/Nginx-Confguration)
+
+#### Pools running on MPOS
+
+* [Pools](https://github.com/TheSerapher/php-mpos/wiki/Pools)
