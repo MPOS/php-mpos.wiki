@@ -1,11 +1,8 @@
-Address any complaints, suggestions, fixes or vitriol to xisi @ freenode / #mpos `or thanks :)`
-
-Last updated: Jan 18th, 2014
+## Disclaimers
 
 This guide is not intended to be documentation; this is a simple overview developers can reference for common tasks and learning the layout of MPOS.
 
 This is written towards developers with a solid understanding of basic php/html/sql and a little smarty/css/js for good measure. If that does not describe you, proceed with caution.
-
 
 This guide covers
 
@@ -14,22 +11,24 @@ This guide covers
  * Adding a config option (file)
  * Version incrementing
 
-Development Cycle
-=================
+Address any complaints, suggestions, fixes, vitriol, or thanks to xisi @ freenode / #mpos
+
+
+## Development Cycle
 
 MPOS development cycles are simple:
 
  * Create an issue report
  * Create a new branch based on this issue
- * Work on your branch solving the issue
- * Create a pull request to merge your changes into next
+ * Work on a branch solving the issue
+ * Create a pull request to merge the changes into next
 
-Whenever you decide to work on something, make sure to reference the issue! We are reviewing all pull requests for changes and try to test them locally before accepting them.
+Whenever an issue is worked on, it must be referenced. All pull requests are reviewed for changes and locally tested before acceptance.
 
-Adding a static page
-====================
 
-There are 2 components you'll need to add for a new static page:
+## Adding a static page
+
+There are 2 components needed for a new static page:
 
  * **Template** - A smarty template for the page
   * `public/templates/mpos/type/[type]/default.tpl`
@@ -37,15 +36,14 @@ There are 2 components you'll need to add for a new static page:
  * **Page** - A php controller for the page
   * `public/include/pages/[type]/page.inc.php`
  
-If you need to add or change any functionality, you'll need to edit the related class files in:
+If functionality is added or changed, the related class files must be edited in:
 
  * `public/include/classes`
 
 
-Adding a config option (file)
-=============================
+## Adding a config option (file)
 
-You'll have to add at least 1 thing, possibly 2:
+Add at least one of the following, possibly two:
 
  * **Config option** - The config option in your `global.inc.php` **and** in `global.inc.dist.php`
   * `public/include/config/global.inc.php`
@@ -53,24 +51,20 @@ You'll have to add at least 1 thing, possibly 2:
  
  * **Smarty Globals** - If you need to access the config option in a template, you need to add it to the smarty globals
   * `public/include/smarty_globals.inc.php`
- 
- 
-Version incrementing
-====================
 
-If your update is ready to be pulled, there's a few things you need to check first:
+ 
+## Version incrementing
 
- * If you inserted any new rows into the default tables or modified/added tables, **you must update SQL version**
- * If you added any config options into the dist config, **you must update config version**
+When an update is ready to be pulled, these must be updated before doing so:
 
  * **DB Version**
-  * **DB Version** - If you updated the db, update `DB_VERSION` in `public/include/version.inc.php`
+  * **DB Version** - If a database was updated, update `DB_VERSION` in `public/include/version.inc.php`
   * **Update SQL** - Create `0XY_whatever_update.sql` and update/insert any changes needed to fix existing installs
   * **DB Insert SQL** - `DB_VERSION = '0.X.Y'` in `000_base_structure.sql`
     * Check the `000_base_structure.sql` to see how this works
-  * **DB Update SQL** - `DB_VERSION = '0.X.Y'` in your `0XY_whatever_update.sql`
+  * **DB Update SQL** - `DB_VERSION = '0.X.Y'` in `0XY_whatever_update.sql`
     * Check an existing `0XY_whatever_update.sql` to see how this works
 
  * **Config Version**
-   * **Config Version** - if you updated the config, update `CONFIG_VERSION` in `public/include/version.inc.php`
+   * **Config Version** - if the config was updated, update `CONFIG_VERSION` in `public/include/version.inc.php`
  
