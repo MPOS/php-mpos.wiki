@@ -261,10 +261,10 @@ Add The Result To The Stratum Pool_Target
 
 ## Requirements
 
-We need to install some additional software to ensure `MPOS` will work as expected:
+We need to install some additional software to ensure `MPOS` will work as expected. This is a sample for Debian based systems:
 
 ```
-sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json
+sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json libapache2-mod-php5
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
 
