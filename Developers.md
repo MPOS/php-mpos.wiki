@@ -2,7 +2,8 @@
 
 Direct any questions to irc.freenode.net #mpos-dev.
 
-## git configuration
+
+## Git Configuration
 
 #### Line endings
 
