@@ -1,3 +1,5 @@
+## Overview
+
 Here is an overview of the most common error codes and possible fixes.
 
 * [E0001](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0001-out-of-order-share-detection)
@@ -8,45 +10,49 @@ Here is an overview of the most common error codes and possible fixes.
 * [E0015](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0015-potential-double-payout-detected)
 * [E0062](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes#e0062-block-has-no-share_id-not-running-payouts)
 
+
 ## `E0001` Out of Order Share detection
-###  Message
+
+####  Message
 
 ```
 The block with height <i> found share <x> which is < than <y> of block <j> | Sometimes stratum inserts
 ```
 
-### Example
+####Example
 
 ```
 2013-10-24 9:03:43 - FATAL --> E0001: The block with height 107643 found share 18 which is < than 19 of block 107642
 ```
 
-### Explanation
+####Explanation
 
-The `findblocks` cron has found a block which has a share ID lower than a previous block found. This can happen with fast block finding coins or if you shares tables ID column had a roll over (starting at ID of `1` again).
+The `findblocks` cron has found a block which has a share ID lower than a previous block found. This can happen with fast block finding coins or if the shares tables ID column had a roll over (starting at ID of `1` again).
 
-### Fix
+####Fix
 
-This is not a fatal error yet unless your shares ID column rolled over. `findblocks` will try to autofix the issue by changing the shares. It will re-order the shares so a following run should not fail.
+This is not a fatal error yet unless the shares ID column rolled over. `findblocks` will try to autofix the issue by changing the shares. It will re-order the shares so a following run should not fail.
 
-If you indeed hat a rollover, the fix is as simple as running an update on the blocks table to mark all blocks with valid `share_id` fields to a `share_id` of `1`. That way the cron will skip the `E0001` detection and continue to run with your rolled over share_ids. The round boundaries might be wrong, so you could assign a share yourself with the highest non-rolled over share_id. That way the round should be calculated properly.
+If a rollover is found, the fix is to run an update on the blocks table to mark all blocks with valid `share_id` fields to a `share_id` of `1`. That way the cron will skip the `E0001` detection and continue to run with the rolled over share_ids. The round boundaries might be wrong, so a possible solution would be to assign a share manually with the highest non-rolled over share_id. That way the round should be calculated properly.
 
 There is no way for MPOS to auto-fix rolled over shares table since it would remove the ability for this and other error detection systems.
 
+
 ## `E0002` Upstream shares not found
-###  Meessage
+
+####  Message
 
 ```
 E0002: Failed to fetch both offending shares: <x> and <y>. . Block height: <n>
 ```
 
-### Explanation
+#### Explanation
 
 `findblocks` was not able to fetch both shares that are causing the Out of Order problem. Sometimes, if blocks have been accounted for already, shares can't be fetched because they were deleted.
 
-### Fix
+#### Fix
 
-Since we already accounted for a block you will need to manually assign a share to this found block `<n>`. Some things to keep in mind:
+Since a block has already been accounted for, there will need to be manually assigned a share to the found block `<n>`. Some things to keep in mind:
 
 * Do not use a valid `upstream_result` share
 * Do not include a valid `upstream_result` share in that round
@@ -54,80 +60,90 @@ Since we already accounted for a block you will need to manually assign a share 
 * Add valid block finder ID for block `<n>`
 * Add valid total shares for block `<n>`
 
+
 ## `E0003` Failed share update
-###  Meessage
+
+####  Message
 
 ```
 E0003: Failed to change shares order!
 ```
 
-### Explanation
+#### Explanation
 
 `findblocks` tried to fix the shares order by updating both shares. This failed for some reason. 
 
-### Fix
+#### Fix
 
-Nothing automated can be done here. You can go and check for those blocks in question which share_ids did not get updated. Once you find them you can manually switch the solution field between those two shares. That will bring the blocks back in order with the shares.
+Nothing automated can be done here. Check for those blocks in question which share_ids did not get updated. Once found the solution field between those two shares can be manually switched. That will bring the blocks back in order with the shares.
+
 
 ## `E0004` Failed to reset block
-###  Meessage
+
+####  Meessage
 
 ```
 Failed to reset block in database: <n>
 ```
 
-### Explanation
+#### Explanation
 
 `findblocks` successfully changed the out of order shares but failed to update the `shares`, `share_id` and `account_id` information in the block `<n>`.
 
-### Fix
+#### Fix
 
-You can manually reset that block and try again.
+Manually reset that block and try again.
+
 
 ## `E0005` Unable to fetch blocks upstream share
-###  Meessage
+
+####  Message
 
 ```
 E0005: Unable to fetch blocks upstream share, aborted: <error>
 ```
 
-### Explanation
+#### Explanation
 
-None of the available shares were matched for this block. This should never happen due to the fallbacks implemented to match a block against a share. If you do have an issue, try assigning your own shares.
+None of the available shares were matched for this block. This should never happen due to the fallbacks implemented to match a block against a share. If such an issue arrises, try assigning shares manually.
 
-### Fix
+#### Fix
 
 See `E0002`
 
+
 ## `E0015` Potential Double Payout detected
-### Message
+
+#### Message
 
 ```
 E0015: Potential Double Payout detected
 ```
 
-### Explanation
+#### Explanation
 
-For each block that is going to be paid out, a new value is stored in the settings table: `last_accounted_block_id`. Note that we store the ID of the previously paid out block, not the height. Usually this procedure is pretty solid, but occasionally users run into this error. Most of the time, it was caused by an orphaned block not marked as orphaned at the time the payouts started to run. This is not something MPOS can catch, we do run blockupdate prior to doing a payout, but with some coins blocks are not marked as orphaned in the upstream RPC so MPOS wouldn't know about it. Rare occasions showed that crons did not run through, then manual intervention is required.
+For each block that is going to be paid out, a new value is stored in the settings table: `last_accounted_block_id`. Note that the system stores the ID of the previously paid out block, not the height. Usually this procedure is pretty solid, but occasionally users run into this error. Most of the time, it was caused by an orphaned block not marked as orphaned at the time the payouts started to run. This is not something MPOS can catch, blockupdate is run prior to doing a payout, but with some coins blocks are not marked as orphaned in the upstream RPC so MPOS wouldn't know about it. Rare occasions showed that crons did not run through, then manual intervention is required.
 
-### Fix
+#### Fix
 
-If a payout failed in mid-run, first check for previous errors. If the block has not been confirmed yet, you could simply delete all transactions related to this block and try to re-run it. If the block did confirm and you have already paid out users, all you can do is mark it as accounted. The last block being paid out can be found in the settings table under `last_accounted_block_id`. That block is probably not marked as accounted. Change the flag.
+If a payout failed in mid-run, first check for previous errors. If the block has not been confirmed yet, a potentially fix would be to delete all transactions related to this block and try to re-run it. If the block did confirm and has already paid out to users, all that can be done is to mark it as accounted. The last block being paid out can be found in the settings table under `last_accounted_block_id`. That block is probably not marked as accounted. Change the flag.
 
 If users did not get paid out, the cron will not be able to recover if shares have been deleted already.
 
 In case of an orphan block not marked properly, just re-run the cron with the force option.
 
+
 ## `E0062` Block has no share_id, not running payouts
-### Message
+
+#### Message
 ```
 E0062: Block has no share_id, not running payouts
 ```
 
-### Explanation
+#### Explanation
 
 This is usually a follow up error caused by findblocks not running properly. Check the findblocks logfile and fix those errors, then payouts should continue once you force the run. If not, the same error message will appear.
 
-### Fix
+#### Fix
 
 See above errors for a fix in findblocks cron.
