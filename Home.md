@@ -15,7 +15,7 @@ PHP-MPOS is a complex set of interlinking files and programs that create a custo
 #### Specific PHP-MPOS Setup Guides
 
 * [Custom Templates](https://github.com/TheSerapher/php-mpos/wiki/Custom-Templates)
-* [E-Mail Setup](https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#e-mail)
+* [E-Mail Setup](https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#wiki-e-mail)
 * [Multiple Installations on Single Host](https://github.com/MPOS/php-mpos/wiki/Multiple-Pools-on-Single-Host)
 * [MySQL Load Balancing](https://github.com/TheSerapher/php-mpos/wiki/MySQL-Load-Balancing)
 * [nginx Webserver](https://github.com/TheSerapher/php-mpos/wiki/Nginx-Confguration)
