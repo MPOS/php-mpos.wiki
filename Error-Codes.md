@@ -147,3 +147,20 @@ This is usually a follow up error caused by findblocks not running properly. Che
 #### Fix
 
 See above errors for a fix in findblocks cron.
+
+## `E0078` RPC method did not return 200 OK
+
+#### Message
+```
+E0078: RPC method did not return 200 OK
+```
+
+#### Explanation
+
+This is caused by the RPC service not accepting the `sendtoaddress` call for a payout with a proper `http 200 OK` code. Some coins are causing issues by accepting the `sendtoaddress` call internally but sending a `http 500 Internal server error` back to MPOS during processing. For MPOS it looked like the transaction failed but it was indeed accepted by the RPC. To be sure, we are now failing the cronjob and give Pool Ops a chance to check.
+
+#### Fix
+
+**Workaround**: Please check your coind transactions for the payout that you can find in the payouts logfile. If it does indeed show up in your transactions list, please make add a proper `Debit_MP` type for that user covering that payout and marking those transactions as archived that are included in the payouts sum. You will have to do some manual checking for this, there is no automated process to recover from this.
+
+**Fix**: Contact your coin developers and let them know that a transactions was accepted by the RPC but it did not return a `200 OK` to the connecting service. They should be able to fix this in their code and properly return an accepted transaction with the proper code.
