@@ -268,6 +268,11 @@ sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json l
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
 
+Also, please download and check out the security warnings and errors triggered by phpsecinfo and fix those before attempting to run MPOS: http://phpsec.org/projects/phpsecinfo/
+
+Just download the ZIP archive, unzip into your pools webroot and run the `index.php`. Do not continue until everything shows green! The only exception is Maximum post size which needs to be a bit bigger so MPOS can store admin panel settings to the DB when clicking save.
+
+
 ## Download
 
 Fetch the latest version of `MPOS`:
