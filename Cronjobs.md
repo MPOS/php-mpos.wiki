@@ -107,8 +107,7 @@ Example crontab:
 
 ```
 MAILTO=""
-1 * * * * /var/www/MPOS/cronjobs/run-statistics.sh -d CSC
-0,30 * * * * /var/www/MPOS/cronjobs/run-payout.sh -d CSC
-1 * * * * /var/www/MPOS/cronjobs/run-maintenance.sh -d CSC
-* 0,12 * * * /var/www/MPOS/cronjobs/run-crons.sh -d CSC
+* * * * * /var/www/MPOS/cronjobs/run-statistics.sh -d LTC
+* * * * * /var/www/MPOS/cronjobs/run-payout.sh -d LTC
+* * * * * /var/www/MPOS/cronjobs/run-maintenance.sh -d LTC
 ```
