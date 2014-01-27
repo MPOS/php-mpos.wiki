@@ -149,9 +149,27 @@ This is usually a follow up error caused by findblocks not running properly. Che
 
 See above errors for a fix in findblocks cron.
 
+
+## `E0063` Upstream share already assigned to previous block
+
+#### Message
+
+```
+E0063: Upstream share already assigned to previous block
+```
+
+#### Explanation
+
+A share was assigned to two blocks simultaneously due to a fast find rate for the pool.
+
+#### Fix
+
+Assign the correct share to the new block. Delete all transactions from that block. Mark the block as unaccounted. Change the last accounted block in the settings. Rerun the payouts.sh cron.
+
 ## `E0078` RPC method did not return 200 OK
 
 #### Message
+
 ```
 E0078: RPC method did not return 200 OK
 ```
