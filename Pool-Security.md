@@ -11,7 +11,7 @@ There is more to pool security than a 1 page bullet-point list and there is no m
  * If you have an SSL cert, make sure you have installed it correctly
   * Enable `[cookies][secure]` in global config and `[strict__https_only]` in security config
  * Make sure `display_errors` is `Off` in your `php.ini`
- * Make sure your `session.save_path` is NOT web accessible in your `php.ini`
+ * Make sure your `session.save_path` is NOT web accessible in your `php.ini` [More](http://phpsec.org/projects/phpsecinfo)
  * Your MySQL user should not be root, setup a new user with permissions you set
 
 ## MPOS ##
