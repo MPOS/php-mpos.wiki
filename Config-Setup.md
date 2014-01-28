@@ -142,6 +142,8 @@ stratumport =  '3333'
 
 MPOS will try to fetch the current exchange rates from this API URL/target. Currently btc-e and coinchoose are supported in MPOS. If you want to remove the trade header just set currency to an empty string.
 
+Default Values:
+
 ```
 btc-e.com
   url       =  `https://btc-e.com`
@@ -158,6 +160,49 @@ cryptsy.com
   currency  =  `BTC`
   target    =  `/api.php?method=marketdata`
 ```
+
+#### Automatic Payout Thresholds
+
+These values define the min and max settings that can be entered by a user.
+
+Default Values:
+
+```
+min  = 1
+max  = 250
+```
+
+**min**
+* Minimum amount a user can request automatic payout at
+
+**max**
+* Maximum amount a user can request automatic payout for
+
+#### Donation Thresholds
+
+You can define a min and max values for you users donation settings here.
+
+Default Values:
+
+```
+min = 1
+```
+
+**min**
+* Cap the minimum donation amount at this
+
+#### Account Specific Settings
+
+Invitations will allow your users to invite new members to join the pool. After sending a mail to the invited user, they can register using the token created. Invitations can be enabled and disabled through the admin panel. Sent invitations are listed on the account invitations page.
+
+Default Values:
+
+```
+count  =  5
+```
+
+**count**
+* Maximum invitations a user is able to send
 
 ## Security Configuration Options
 
