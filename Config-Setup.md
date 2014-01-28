@@ -126,6 +126,18 @@ stratumurl  =  ''
 stratumport =  '3333'
 ```
 
+**coinname**
+* The name of the coin this MPOS install is for
+
+**coinurl**
+* URL for more information about this coin
+
+**stratumurl**
+* URL used in getting started page for stratum
+
+**stratumport**
+* Port used in getting started page for stratum
+
 #### Ticker API
 
 MPOS will try to fetch the current exchange rates from this API URL/target. Currently btc-e and coinchoose are supported in MPOS. If you want to remove the trade header just set currency to an empty string.
