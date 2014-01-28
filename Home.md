@@ -11,6 +11,7 @@ PHP-MPOS is a complex set of interlinking files and programs that create a custo
 * [Error Codes](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes)
 * [FAQ](https://github.com/TheSerapher/php-mpos/wiki/FAQ)
 * [Upgrading MPOS](https://github.com/TheSerapher/php-mpos/wiki/Upgrading-MPOS)
+* [Setting up Your Config File] (https://github.com/TheSerapher/php-mpos/wiki/Config-Setup)
 
 #### Specific PHP-MPOS Setup Guides
 
