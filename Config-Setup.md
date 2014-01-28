@@ -12,9 +12,9 @@ A MySQL database backend is required for MPOS. Creating a database is covered in
 Default Values:
 
 ```
-host     =  'localhost'
-port     =  3306
-user     =  'someuser'
-pass     =  'somepass'
-name     =  'mpos'
+host     =  'localhost' #location for the database, generally on the same server as the site
+port     =  3306 #which port accesses the database if hosted externally
+user     =  'someuser' #database user name
+pass     =  'somepass' #database user password
+name     =  'mpos' #name of the database used for the project, needs to match the name of the database created during the setup process
 ```
