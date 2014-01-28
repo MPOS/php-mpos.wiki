@@ -103,6 +103,8 @@ strict__bind_port                =  443
 
 Because bots/angry users can just fire away at pages or f5 us to death, we can attempt to rate limit requests using Nemcache.
 
+Default Values:
+
 ```
 enabled              =   true
 protect_ajax         =   true
