@@ -92,6 +92,61 @@ password  =  'testnet'
 **password**
 * RPC password
 
+#### Liquid assets / cold wallet
+
+Running pools, especially those with active fees, will build up a good amount of liquid assets that can be used by pool operators. If you wish to automatically send your assets to a offline wallet, set your account address, reserves and thresholds here.
+
+Default Values:
+
+```
+addresss   =  empty
+reserve    =  50
+threshold  =  25
+```
+
+**addresss**
+* The address of the wallet to the address you'd like to receive the coins in
+
+**reserve**
+* The amount you'd like to remain in the wallet. Recommended is at least 1 block value
+
+**threshold**
+* The amount of coins you'd like to send per batch minimum. Once exceeded, this is sent to the offline wallet address specified.
+
+#### Getting Started
+
+This is displayed on GettingStarted Page to make it more dynamic
+
+Default Values:
+
+```
+coinname    =  'Litecoin'
+coinurl     =  'http://www.litecoin.org'
+stratumurl  =  ''
+stratumport =  '3333'
+```
+
+#### Ticker API
+
+MPOS will try to fetch the current exchange rates from this API URL/target. Currently btc-e and coinchoose are supported in MPOS. If you want to remove the trade header just set currency to an empty string.
+
+```
+btc-e.com
+  url       =  `https://btc-e.com`
+  target    =  `/api/2/ltc_usd/ticker`
+  currency  =  `USD`
+
+coinchoose.com
+  url       =  `http://www.coinchoose.com`
+  target    =  `/api.php`
+  currency  =  `BTC`
+
+cryptsy.com
+  url       =  `http://pubapi.cryptsy.com`
+  currency  =  `BTC`
+  target    =  `/api.php?method=marketdata`
+```
+
 ## Security Configuration Options
 
 #### Strict Mode
