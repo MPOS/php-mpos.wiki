@@ -321,6 +321,16 @@ maxage     =  60 * 24   (24h)
 **maxage**
 * PROP and PPLNS, delete shares older than maxage minutes
 
+#### Pool Fees
+
+Fees applied to users in percent, disabled = 0
+
+Default Values:
+
+```
+fees = 0
+```
+
 #### PPLNS Settings
 
 PPLNS can run on two different payouts: fixed and blockavg. Each one defines a different PPLNS target.
