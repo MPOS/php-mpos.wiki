@@ -405,7 +405,61 @@ network_confirmations = 120
 **network_confirmations**
 * Number of confirmations in network to confirm transactions
 
+#### PPS Settings
 
+Pay per share settings
+
+Default Values:
+
+```
+pps_reward_type  = `fixed` default $config['pps']['reward']['default']
+reward       = 50
+```
+
+Available Options:
+
+```
+reward_type:
+  fixed       : Fixed value according to `reward` setting
+  blockavg    : Dynamic value based on average of x number of block rewards
+  block       : Dynamic value based on LAST block amount
+reward:
+  float value : Any value of your choice but should reflect base block values
+  blockcount  : amount of blocks to average, any integer
+```
+
+#### Memcache
+
+After disabling memcache, installation of memcache is not required. Please note that a memcache is greatly increasing performance when combined with the `statistics.php` cronjob. Disabling this is not recommended in a live environment!
+
+Default Values:
+
+```
+enabled     =  true
+host        =  'localhost'
+port        =  11211
+keyprefix   =  'mpos_'
+expiration  =  90
+splay       =  15
+```
+
+**enabled**
+* Disable (false) memcache for debugging or enable (true) it
+
+**host**
+* Host IP or hostname
+
+**port**
+* memcache port
+
+**keyprefix**
+* Must be changed for multiple MPOS instances on one host
+
+**expiration**
+* Default expiration time in seconds of all cached keys. Increase if caches expire too fast.
+
+**splay**
+* Default randomizer for expiration times. This will spread expired keys across `splay` seconds.
 
 ## Security Configuration Options
 
