@@ -204,6 +204,66 @@ count  =  5
 **count**
 * Maximum invitations a user is able to send
 
+#### Currency
+
+Shorthand name for currency used by this pool
+
+Default Values:
+
+```
+currency = 'LTC'
+```
+
+**currency**
+* Shorthand name for the currency used
+
+#### Coin Target
+
+Target time for coins to be generated
+
+Fastcoin: 12 seconds 
+Litecoin: 2,5 minutes = 150 seconds
+Feathercoin: 2,5 minutes = 150 seconds
+Bitcoin: 10 minutes = 600 seconds
+
+Default Values:
+
+```
+cointarget = 150
+```
+
+#### Coin Diff Change
+
+Amount of Blocks until Difficulty change
+
+Fastcoin: 300 Blocks
+Litecoin: 2016 Blocks
+Bitcoin: 2016 Blocks
+
+Default Values:
+
+```
+coindiffchangetarget = 2016
+```
+
+**cointarget**
+* Time in seconds for coins to be generated for this coin
+
+#### Block Bonus
+
+Payout a block bonus to block finders, this bonus is paid by the pool operator, it is not deducted from the block payout! 0 = disabled
+
+Default Values:
+
+```
+block_bonus  =  0  
+```
+
+**block_bonus**
+* This bonus is paid by the pool operator, not from the block!
+
+
+
 ## Security Configuration Options
 
 #### Strict Mode
