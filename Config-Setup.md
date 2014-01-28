@@ -8,6 +8,10 @@ The config file is one of the most important files for users in the PHP-MPOS pro
 
 This is used in the version check to ensure you run the latest version of the configuration file. Once you upgraded your config, change the version here too.
 
+#### Config Check
+
+Unless disabled will perform a simple check on your config and display the results for logged in admins.
+
 #### Algorithm
 
 Underlying coin algorithm that you are mining on. Set this to whatever your coin needs, sha256d or scrypt.
