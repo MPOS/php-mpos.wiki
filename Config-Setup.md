@@ -21,8 +21,10 @@ name = 'mpos'
 
 #### Explanations
 
+```
 host = location for the database, generally on the same server as the site
 port = which port accesses the database if hosted externally
 user = database user name
 pass = database user password
-name = name of the database used for the project, needs to match the name of the database created 
+name = name of the database used for the project, needs to match the name of the database created
+```
