@@ -539,6 +539,10 @@ max    =  10.0
 
 ## Security Configuration Options
 
+By default, we will use the security settings from the dist config
+
+If you want to apply your own settings you should create a new copy of the security dist config without the 'dist,' as it will override the values automatically.
+
 #### Strict Mode
 
 Extra security options that can help protect against a few different types of attacks.
