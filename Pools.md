@@ -207,8 +207,8 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL                         | Coin  | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------------------------------- | ----- | ------------: | ------------------: | ----- |
-| https://gdcpool.us               | Grandcoin | 15 - 100 Mhs  | 15 - 100 workers          | SSL + Stratum/Getwork  |
-
+| https://amazepool.com/doge       | Dogecoin | 15 - 100 Mhs  | 15 - 100 workers          | SSL + Stratum + Prop  |
+| https://amazepool.com/gdc       | Grandcoin | 15 - 100 Mhs  | 15 - 100 workers          | SSL + Stratum + Prop  |
 ### Caberhagen
 
 | Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
