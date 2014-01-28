@@ -143,3 +143,17 @@ error_push_page      =   array('page' => 'error', 'action' => 'ratelimit');
 
 **error_push_page**
 * Page/action array to push users to a specific page, look in the URL! Empty = 'You are sending too many requests too fast!' on a blank page
+
+
+#### CSRF Protection
+
+To help protect against CSRF, we can generate a hash that changes every minute and is unique for each user/IP and page or use, and check against that when a form is submitted.
+
+Default Values:
+
+```
+enabled    =    true
+```
+
+**enabled**
+* Whether or not to generate and check for valid CSRF Tokens
