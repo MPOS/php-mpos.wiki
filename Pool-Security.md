@@ -5,6 +5,7 @@ There is more to pool security than a 1 page bullet-point list and there is no m
  * Get onto your production box, setup ssh keys
  * Update and install all the dependencies, mail etc
  * Make sure apache/php/mysql/$mailserver are playing nice together
+ * [Run phpsecinfo](http://phpsec.org/projects/phpsecinfo)
 
 ## Apache / MySQL / PHP ##
  * Make sure your `.htaccess` works for MPOS + anything else running within its subdir or equiv
@@ -12,7 +13,6 @@ There is more to pool security than a 1 page bullet-point list and there is no m
   * Enable `[cookies][secure]` in global config and `[strict__https_only]` in security config
  * Make sure `display_errors` is `Off` in your `php.ini`
  * Make sure your `session.save_path` is NOT web accessible in your `php.ini`
- * Don't take my word for it, [run the tests as well](http://phpsec.org/projects/phpsecinfo) to read along
  * Your MySQL user should not be root, setup a new user with permissions you set
 
 ## MPOS ##
