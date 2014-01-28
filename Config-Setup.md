@@ -12,6 +12,22 @@ This is used in the version check to ensure you run the latest version of the co
 
 Unless disabled will perform a simple check on your config and display the results for logged in admins.
 
+#### Defines & salts
+
+Debug is the debug level to run the application at, 0 for disabled - 5 for most verbose.
+
+SALT and SALTY are used to hash passwords, so longer is better!
+
+The paths can be left alone unless you're moving files from their default locations.
+
+Default Values:
+
+```
+DEBUG = 0
+SALT  = ''
+SALTY = ''
+```
+
 #### Algorithm
 
 Underlying coin algorithm that you are mining on. Set this to whatever your coin needs, sha256d or scrypt.
