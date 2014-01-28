@@ -182,3 +182,18 @@ changepw  =  true
 
 **changepw**
 * Require confirmation to change password
+
+#### Lock accounts after failed logins
+
+To avoid accounts being hacked by brute force attacks, set a maximum amount of failed login or pin entry attempts before locking the account. They will need to contact site support to re-enable the account.
+
+```
+login  =  3
+pin    =  3
+```
+
+**login**
+* Number of attempts invalid login attempts before locking
+
+**pin**
+* Number of invalid pin attempts before locking
