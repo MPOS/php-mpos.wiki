@@ -1,5 +1,5 @@
 ## Security is an Onion ##
-There is more to pool security than a 1 page bullet-point list and there is no magical program to keep you from getting hacked, this is just a primer @xisi
+There is more to pool security than a 1 page bullet-point list and there is no magical program to keep you from getting hacked, this is just a primer.
 
 ## Pre-Installation ##
  * Get onto your production box, setup ssh keys
@@ -11,7 +11,8 @@ There is more to pool security than a 1 page bullet-point list and there is no m
  * If you have an SSL cert, make sure you have installed it correctly
   * Enable `[cookies][secure]` in global config and `[strict__https_only]` in security config
  * Make sure `display_errors` is `Off` in your `php.ini`
- * Make sure your `session.save_path` is NOT web accessible in your `php.ini` [More](http://phpsec.org/projects/phpsecinfo)
+ * Make sure your `session.save_path` is NOT web accessible in your `php.ini`
+ * Don't take my word for it, [run the tests as well](http://phpsec.org/projects/phpsecinfo) to read along
  * Your MySQL user should not be root, setup a new user with permissions you set
 
 ## MPOS ##
