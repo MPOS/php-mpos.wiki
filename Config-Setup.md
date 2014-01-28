@@ -67,6 +67,30 @@ port
 **name**
 * name of the database used for the project, needs to match the name of the database created
 
+#### Local Wallet RPC
+
+MPOS uses the RPC backend to fetch transactions, blocks and various other things. They need to match your coind RPC configuration.
+
+Default Values:
+
+```
+type      =  'http'
+host      =  'localhost:19334'
+username  =  'testnet'
+password  =  'testnet'
+```
+
+**type**
+* RPC connection type
+
+**host**
+* RPC host
+
+**username**
+* RPC username
+
+**password**
+* RPC password
 
 ## Security Configuration Options
 
