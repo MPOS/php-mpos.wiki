@@ -12,11 +12,28 @@ Underlying coin algorithm that you are mining on. Set this to whatever your coin
 Default Values:
 
 ```
-algorithm    =    'sha256d'
+algorithm    =    'scrypt'
 ```
 
 **algorithm**
 * SHA coins like Bitcoin or Scrypt based coins like Litecoin
+
+#### TX Fees
+
+The coin daemon applies transaction fees to young coins. Since we are unable to find out what the exact fee was we set a default value here which is applied to both manual and auto payouts. If this is not set, no fee is applied in the transactions history but the user might still see them when the coins arrive. You can set two different transaction fees for manual and auto payouts.
+
+Default Values:
+
+```
+txfee_auto     =  0.1
+txfee_manual   =  0.1
+```
+
+**txfee_auto**
+* Setting for auto payout TX fee
+
+**txfee_manual**
+* Setting for auto payout TX fee
 
 #### Database Configuration
 
