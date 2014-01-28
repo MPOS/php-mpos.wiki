@@ -102,3 +102,42 @@ strict__bind_port                =  443
 #### Memcache Rate Limiting
 
 Because bots/angry users can just fire away at pages or f5 us to death, we can attempt to rate limit requests using Nemcache.
+
+```
+enabled              =   true
+protect_ajax         =   true
+ajax_hits_additive   =   false
+flush_seconds_api    =   60
+rate_limit_api       =   20
+flush_seconds_site   =   60
+rate_limit_site      =   30
+ignore_admins        =   true
+error_push_page      =   array('page' => 'error', 'action' => 'ratelimit');
+```
+
+**enabled**
+* Whether or not we will try to rate limit requests
+
+**protect_ajax**
+* If enabled, we will also watch the ajax calls for rate limiting and kill bad requests
+
+**ajax_hits_additive**
+* If enabled, ajax hits will count towards the site counter as well as the ajax counter
+
+**flush_seconds_api**
+* Number of seconds between each flush of user/ajax counter
+
+**rate_limit_api**
+* Number of api requests allowed per flush_seconds_api
+
+**flush_seconds_site**
+* Number of seconds between each flush of user/site counter
+
+**rate_limit_site**
+* Number of site requests allowed per flush_seconds_site
+
+**ignore_admins**
+* Ignores the rate limit for admins
+
+**error_push_page**
+* Page/action array to push users to a specific page, look in the URL! Empty = 'You are sending too many requests too fast!' on a blank page
