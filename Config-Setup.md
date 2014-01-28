@@ -262,6 +262,149 @@ block_bonus  =  0
 **block_bonus**
 * This bonus is paid by the pool operator, not from the block!
 
+#### Payout System
+
+This will modify some templates and activate the appropriate crons. Only ONE payout system at a time is supported!
+
+```
+prop: Proportional payout system
+pps : Pay Per Share payout system
+pplns : Pay Per Last N Shares payout system
+```
+
+Default Values:
+
+```
+payout_system  =  'prop'
+```
+
+**payout_system**
+* The payout system chosen, prop pps or pplns
+
+#### Round Purging
+
+As soon as a round is finished, shares of that rate are archived (see below) and deleted from the `shares` table. Due to a large amount of shares in a single round, this can take a very long time. To reduce server load and allow other systems to access the DB during this high-load time, the DELETE calls are being limited to a number of rows. Then the process sleeps and continues to delete shares until all shares have been purged.
+
+You can adjust some purging settings here in order to improve your overall site performance during round ends. Keep in mind that decreasing shares/time will make the cron run longer but at least keeps your site active. Vice versa higher numbers allow for a faster deletion but might affect the live site. This system is also used when purging archived shares.
+
+Default Values:
+
+```
+sleep  = 1
+shares = 25000
+```
+
+**sleep**
+* Time to sleep between delete calls
+
+**shares**
+* How many shares to delete at one time
+
+#### Archiving
+
+By default, we don't need to archive for a long time. PPLNS and Hashrate calculations rely on this archive, but all shares past a certain point can safely be deleted.
+
+To ensure we have enough shares on stack for PPLNS, this is set to the past 10 rounds. Even with lucky ones in between those should fit the PPLNS target. On top of that, even if we have more than 10 rounds, we still keep the last maxage shares to ensure we can calculate hashrates. Both conditions need to be met in order for shares to be purged from archive.
+
+Proportional mode will only keep the past 24 hours. These are required for hashrate calculations to work past a round, hence 24 hours was selected as the default. You may want to increase the time for debugging, then add any integer reflecting minutes of shares to keep.
+
+Default Values:
+
+```
+maxrounds  =  10
+maxage     =  60 * 24   (24h)
+```
+
+**maxrounds**
+* PPLNS, keep shares for maxrounds
+
+**maxage**
+* PROP and PPLNS, delete shares older than maxage minutes
+
+#### PPLNS Settings
+
+PPLNS can run on two different payouts: fixed and blockavg. Each one defines a different PPLNS target.
+
+Fixed means we will be looking at the shares setup in the default setting. There is no automatic adjustments to the PPLNS target, all users will be paid out proportionally to that target.
+
+Blockavg will look at the last blockcount blocks shares and take the average as the PPLNS target. This will be automatically adjusted when difficulty changes and more blocks are available. This keeps the target dynamic but still traceable.
+
+If you use the fixed type it will use $config['pplns']['shares']['default'] for target calculations, if you use blockavg type it will use  $config['pplns']['blockavg']['blockcount'] blocks average for target calculations.
+
+```
+default     :  Default target shares for PPLNS
+type        :  Payout type used in PPLNS
+blockcount  :  Amount of blocks to check for avg shares
+
+Available Options:
+default     :  amount of shares, integeger
+type        :  blockavg or fixed
+blockcount  :  amount of blocks, any integer
+```
+
+Default Values:
+
+```
+default     =  4000000
+type        =  'blockavg'
+blockcount  =  10
+```
+
+#### Pool Target Difficulty
+
+For pushpoold, see the [FAQ](https://github.com/TheSerapher/php-mpos/wiki/FAQ)
+
+#### Reward Settings
+
+**Proportional + PPLNS Payout System**
+When running a pool on fixed mode, each block will be paid out as defined in `reward`. If you wish to pass transaction fees inside discovered blocks on to user, set this to `block`. This is really helpful for altcoins with dynamic block values!
+
+**PPS Payout System**
+If set to `fixed`, all PPS values are based on the `reward` setting. If you set it to `block` you will calculate the current round based on the previous block value. The idea is to pass the block of the last round on to the users. If no previous block is found, PPS value will fall back to the fixed value set in `reward`. Ensure you don't overpay users in the first round!
+
+Default Values:
+
+```
+reward_type  = 'block'
+reward       = 50
+```
+
+Available Values:
+
+```
+reward_type:
+  fixed       : Fixed value according to `reward` setting
+  block       : Dynamic value based on block amount
+reward:
+  float value : Any value of your choice but should reflect base block values
+```
+
+#### Confirmations
+
+Confirmations per block required to **credit transactions**, default: 120 Do NOT touch this unless you know what you are doing! Please check your coin for the appropriate value here, but most should work with this.
+
+Default Values:
+
+```
+confirmations = 120
+```
+
+***confirmations***
+* Number of confirmations per block required to credit transactions
+
+#### Network Confirmations
+
+Confirmations per block required in **network to confirm** its transactions, default: 120 Do NOT touch this unless you know what you are doing! Please check your coin for the appropriate value here, but most should work with this.
+
+Default Values:
+
+```
+network_confirmations = 120
+```
+
+**network_confirmations**
+* Number of confirmations in network to confirm transactions
+
 
 
 ## Security Configuration Options
