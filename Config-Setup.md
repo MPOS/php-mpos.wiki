@@ -18,23 +18,6 @@ algorithm    =    'scrypt'
 **algorithm**
 * SHA coins like Bitcoin or Scrypt based coins like Litecoin
 
-#### TX Fees
-
-The coin daemon applies transaction fees to young coins. Since we are unable to find out what the exact fee was we set a default value here which is applied to both manual and auto payouts. If this is not set, no fee is applied in the transactions history but the user might still see them when the coins arrive. You can set two different transaction fees for manual and auto payouts.
-
-Default Values:
-
-```
-txfee_auto     =  0.1
-txfee_manual   =  0.1
-```
-
-**txfee_auto**
-* Setting for auto payout TX fee
-
-**txfee_manual**
-* Setting for auto payout TX fee
-
 #### Database Configuration
 
 A MySQL database backend is required for MPOS. Creating a database is covered in the [Quick Start Guide] (https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#wiki-database-setup). Additionally a base database structure is available for importation in the /sql folder by the name of `000_base_structures`. Future updates to the database are provided in individual table files. nsure the database structure is imported!
@@ -248,6 +231,23 @@ coindiffchangetarget = 2016
 
 **cointarget**
 * Time in seconds for coins to be generated for this coin
+
+#### TX Fees
+
+The coin daemon applies transaction fees to young coins. Since we are unable to find out what the exact fee was we set a default value here which is applied to both manual and auto payouts. If this is not set, no fee is applied in the transactions history but the user might still see them when the coins arrive. You can set two different transaction fees for manual and auto payouts.
+
+Default Values:
+
+```
+txfee_auto     =  0.1
+txfee_manual   =  0.1
+```
+
+**txfee_auto**
+* Setting for auto payout TX fee
+
+**txfee_manual**
+* Setting for auto payout TX fee
 
 #### Block Bonus
 
