@@ -28,3 +28,30 @@ user = database user name
 pass = database user password
 name = name of the database used for the project, needs to match the name of the database created
 ```
+
+## Security Configuration Options
+
+#### Strict Mode
+
+Extra security options that can help protect against a few different types of attacks.
+
+Default Values:
+
+```
+strict                           =  true
+strict__https_only               =  false
+strict__mysql_filter             =  true
+strict__verify_client            =  true
+strict__verify_client_ip         =  true
+strict__verify_client_useragent  =  true
+strict__verify_client_sessionid  =  true
+strict__verify_client_fails      =  0
+strict__verify_server            =  false
+strict__bind_protocol            =  'https'
+strict__bind_host                =  ''
+strict__bind_port                =  443
+```
+
+#### Memcache Rate Limiting
+
+Because bots/angry users can just fire away at pages or f5 us to death, we can attempt to rate limit requests using Nemcache.
