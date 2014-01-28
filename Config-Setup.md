@@ -5,6 +5,19 @@ The config file is one of the most important files for users in the PHP-MPOS pro
 
 ## Configuration Options
 
+#### Algorithm
+
+Underlying coin algorithm that you are mining on. Set this to whatever your coin needs, sha256d or scrypt.
+
+Default Values:
+
+```
+algorithm    =    'sha256d'
+```
+
+**algorithm**
+* SHA coins like Bitcoin or Scrypt based coins like Litecoin
+
 #### Database Configuration
 
 A MySQL database backend is required for MPOS. Creating a database is covered in the [Quick Start Guide] (https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#wiki-database-setup). Additionally a base database structure is available for importation in the /sql folder by the name of `000_base_structures`. Future updates to the database are provided in individual table files. nsure the database structure is imported!
