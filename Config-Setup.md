@@ -61,6 +61,8 @@ strict__bind_host                =  ''
 strict__bind_port                =  443
 ```
 
+#### Explanations
+
 **strict**
 * Whether or not to use strict mode
 
