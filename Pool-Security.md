@@ -8,6 +8,7 @@ There is more to pool security than a 1 page bullet-point list and there is no m
  * [Run phpsecinfo](http://phpsec.org/projects/phpsecinfo)
  * Make sure `display_errors` is `Off` in your `php.ini`
  * Make sure your `session.save_path` is NOT web accessible in your `php.ini`
+ * And if you're not running it yet and reading along, run [phpsecinfo](http://phpsec.org/projects/phpsecinfo)
 
 ## Apache / MySQL / PHP ##
  * Make sure your `.htaccess` works for MPOS + anything else running within its subdir or equiv
