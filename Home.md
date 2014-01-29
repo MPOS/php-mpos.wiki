@@ -6,8 +6,6 @@ PHP-MPOS is a complex set of interlinking files and programs that create a custo
 
 * [API Reference](https://github.com/TheSerapher/php-mpos/wiki/API-Reference)
 * [Cronjobs](https://github.com/TheSerapher/php-mpos/wiki/Cronjobs)
-* [Developer Guide](https://github.com/TheSerapher/php-mpos/wiki/Developer-Guide)
-* [Developers](https://github.com/mpos/php-mpos/wiki/Developers)
 * [Error Codes](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes)
 * [FAQ](https://github.com/TheSerapher/php-mpos/wiki/FAQ)
 * [Upgrading MPOS](https://github.com/TheSerapher/php-mpos/wiki/Upgrading-MPOS)
@@ -22,6 +20,11 @@ PHP-MPOS is a complex set of interlinking files and programs that create a custo
 * [nginx Webserver](https://github.com/TheSerapher/php-mpos/wiki/Nginx-Confguration)
 * [Quick Start Guide](https://github.com/TheSerapher/php-mpos/wiki/Quick-Start-Guide)
 * [Uptime Robot Setup](https://github.com/TheSerapher/php-mpos/wiki/Uptime-Robot-Setup)
+
+#### Developer Specific Guides
+* [Developer Guide](https://github.com/TheSerapher/php-mpos/wiki/Developer-Guide)
+* [Developers](https://github.com/mpos/php-mpos/wiki/Developers)
+* [Development Model](https://github.com/MPOS/php-mpos/wiki/Development-Model)
 
 #### Pools running on MPOS
 
