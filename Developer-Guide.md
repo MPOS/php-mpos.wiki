@@ -40,6 +40,17 @@ If functionality is added or changed, the related class files must be edited in:
 
  * `public/include/classes`
 
+## Adding a class
+
+You'll need to add your class into the classes folder (extends Base)
+
+If your class will need to be used by other classes, you'll want a setX method for the base class, which will attach your instance to another class, so add that.
+
+If your class ends up touching a database table, set the table name correctly so other classes that use it can have the correct table name.
+
+Then you need to include it in the autoloader, which will load your class up every pageload.
+
+And lastly, you need to instanciate the class in the file at the bottom, and attach any other needed instances to it. This is where order of operations comes into play, making sure that your class is loaded at the proper time and has access to the instances you're trying to attach to it.
 
 ## Adding a config option (file)
 
