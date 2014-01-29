@@ -26,6 +26,8 @@ SALT  = ''
 SALTY = ''
 ```
 
+The *_PATH defines are now located in bootstrap.php, in the includes folder.
+
 #### Algorithm
 
 Underlying coin algorithm that you are mining on. Set this to whatever your coin needs, sha256d or scrypt.
