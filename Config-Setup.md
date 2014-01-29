@@ -18,8 +18,6 @@ Debug is the debug level to run the application at, 0 for disabled - 5 for most 
 
 SALT and SALTY are used to hash passwords, so longer is better!
 
-The paths can be left alone unless you're moving files from their default locations.
-
 Default Values:
 
 ```
