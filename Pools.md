@@ -299,3 +299,10 @@ Private forums and (webbased) Livechat available on IRC Freenode #mining4all
 | https://dgc.mining4all.eu        | DGC   | 85 Mhs        |  100 workers        | PROP + VARDIFF + SSL + 1% Fee  |
 | https://doge.mining4all.eu       | DOGE  | 65 Mh  s      |  100 workers        | PROP + VARDIFF + SSL + 1% Fee |
 | https://mec.mining4all.eu        | MEC  | 15 Mh  s      |  20 workers        | PROP + VARDIFF + SSL + 1% Fee |
+
+### Wannamine Pools
+### G1zm0nl
+
+| Pool URL                         | Coin  | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------------------------------- | ----- | ------------: | ------------------: | ----- |
+| http://doge.wannamine.com/ | DOGE | 4 Mhs | 20 | PROP + VARDIFF + 1% Fee |
