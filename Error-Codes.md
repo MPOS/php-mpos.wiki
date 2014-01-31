@@ -164,7 +164,24 @@ A share was assigned to two blocks simultaneously due to a fast find rate for th
 
 #### Fix
 
-Assign the correct share to the new block. Delete all transactions from that block. Mark the block as unaccounted. Change the last accounted block in the settings. Rerun the payouts.sh cron.
+Two ways, the easy and the hard way:
+
+**EASY**
+
+* Remove the block in question and force runs
+* If payouts were done already, those are probably wrong
+* If no payouts were done, this block is lost for payouts
+
+**HARD**
+
+* Assign the correct share to the new block
+* Delete all transactions (if any) from that block
+ * This clears out any wrong transactions for this block
+* Mark the block as unaccounted, if not already
+ * Allow another payout run to pick it up as unapid
+* Change the `last_accounted_block_id` in the `settings` table to the block ID before
+ * We want this block to payout now, so we have to go back one block
+* Rerun the run-payouts.sh cron
 
 ## `E0078` RPC method did not return 200 OK
 
