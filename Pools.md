@@ -306,3 +306,10 @@ Private forums and (webbased) Livechat available on IRC Freenode #mining4all
 | Pool URL                         | Coin  | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------------------------------- | ----- | ------------: | ------------------: | ----- |
 | http://doge.wannamine.com/ | DOGE | 4 Mhs | 20 | PROP + VARDIFF + 1% Fee |
+
+### [GreekPool](http://www.greekpool.eu/ "GreekPool")
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | ------------------: | ----- |
+| http://utc.greekpool.eu | Ultracoin | 200 Mhs | 200 | PROP + VARDIFF + 1% Fee |
+| http://smc.greekpool.eu | Smartcoin | 3 Mhs | 2 | PROP + VARDIFF + 1% Fee  |
