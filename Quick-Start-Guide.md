@@ -337,6 +337,9 @@ $config['wallet']['username'] = 'testnet';
 $config['wallet']['password'] = 'testnet';
 ```
 
+You will also need to setup a proper, random (!) `$config['SALT']` and another `$config['SALTY']` secret! If you forgot that, you will get an error message after installing MPOS: `You absolutely SHOULD NOT leave your SALT or SALTY default changing them will require registering again`
+
+
 One final edit should be to edit: /usr/local/lib/python2.7/dist-packages/stratum-0.2.13-py2.7.egg/stratum/websocket_transport.py
 
 Change:
