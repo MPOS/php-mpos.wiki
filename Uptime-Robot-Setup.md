@@ -32,7 +32,7 @@ For each monitor that should be available in MPOS you will have to create a moni
 
 # MPOS Configuration
 
-You need to setup your Monitoring API Keys and Monitor IDs in MPOS. Please open the `Admin Panel`, `Settings` page and click on the `Monitoring` tab. A sample line is given on how to add the API keys and Monitoring IDs: `<API KEY>|<MONITOR ID>,<API KEY>|<MONITOR ID>, ...`
+You need to setup your Monitoring API Keys and Monitor IDs in MPOS. Please open the `Admin Panel`, `Settings` page and click on the `Monitoring` tab. A sample line is given on how to add the API keys and Monitoring IDs: `MONITOR_API_KEY|MONITOR_NAME,MONITOR_API_KEY|MONITOR_NAME,...`
 
 Please note that each monitoring ID has it's own specific API key!
 
