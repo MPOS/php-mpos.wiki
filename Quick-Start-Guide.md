@@ -312,7 +312,7 @@ sudo mysql -p mpos < sql/000_base_structure.sql
 First, give proper permissions to our compiled templates and caching folder. This example shows the procedure in *Ubuntu*, other distributions may vary (*apache* in *CentOS*, *httpd* in others). Ensure to give the service user access that will be executing the scripts!
 
 ```
-sudo chown www-data public/templates/compile public/templates/cache
+sudo chown www-data public/templates/compile public/templates/cache logs
 ```
 
 ### Main Configuration
