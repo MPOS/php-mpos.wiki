@@ -197,6 +197,6 @@ This is caused by the RPC service not accepting the `sendtoaddress` call for a p
 
 #### Fix
 
-**Workaround**: Please check your coind transactions for the payout that you can find in the payouts logfile. If it does indeed show up in your transactions list, please make add a proper `Debit_MP` type for that user covering that payout and marking those transactions as archived that are included in the payouts sum. You will have to do some manual checking for this, there is no automated process to recover from this.
+**Workaround**: Please check your coind transactions for the payout that you can find in the payouts logfile. If that payout indeed shows up, just force the cron run to restart the payout process. If you are missing that users payout that caused the error, manually trigger a `sendtoaddress` call from the wallet to pay them out, then force a cron run to restart the payout process.
 
-**Fix**: Contact your coin developers and let them know that a transactions was accepted by the RPC but it did not return a `200 OK` to the connecting service. They should be able to fix this in their code and properly return an accepted transaction with the proper code.
+Keep in mind: This is a workaround for an issue upstream. It does the trick and protects pool operators from double payouts.
