@@ -144,8 +144,13 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| http://ld2k.com/ | LTC | 5Mhs |  7 | Prop |
+| http://ld2k.com/ | LTC | 21Mhs |  52 | Prop |
 
+### 77z
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | ------------------: | ----- |
+| http://77z.co/ | DOGE | 2Mhs |  4 | Prop |
 
 ### 1xhabit
 
