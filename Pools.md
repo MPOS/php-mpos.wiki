@@ -193,13 +193,6 @@ Small Time Miners are running various stratum only pools for different coins.
 | http://sbc.cryptoculture.net | StableCoin | 70 Mhs | 80 workers | PROP + VARDIFF + 2% Fee |
 | http://doge.cryptoculture.net | DogeCoin | 600 Mhs | 700 workers |  PROP + VARDIFF + 2% Fee |
 
-### Crypto-Com
-#### All funds received will be donated to help children to cancer patients. And also in other funds and orphanages.
-
-| Pool URL                       | Coin       | Avg. Hashrate | Avg. Active Workers |          Notes             |
-| ------------------------------ | ---------- | ------------- | ------------------- | -------------------------- |
-| http://frk.crypto-com.com      | FrankoCoin |    0.5 Mhs    | 1 workers           | PPLNS + VARDIFF + 1.5% Fee |
-
 ### nevrending
 #### Indonesian Mining Pool
 
@@ -214,12 +207,6 @@ Small Time Miners are running various stratum only pools for different coins.
 | -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
 | http://multicoin.zapto.org:8080 | Multicoin | Unknown   | Unknown workers| PROP + VARDIFF + 0% Fee  |
 
-### Newbiepool
-### Pool for newbies using MPOS.
-
-| Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
-| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
-| http://newbiepool.szimre.net | Mincoin | Low   | 1-20 workers| PPLNS + VARDIFF + 1% Fee  |
 
 ### RonPaulCoin pool
 ### Pool for RonPaulCoin using MPOS.
@@ -228,11 +215,6 @@ Small Time Miners are running various stratum only pools for different coins.
 | -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
 | http://rpc.pooljunkie.nl | RonPaulCoin | 950 Mhs   | 450-500 workers| PROP + VARDIFF + 1% Fee  |
 
-### CRYPTOCOMI pool
-### + memecoin blockchain explorer
-| Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
-| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
-| http://mem.cryptocomi.com | MemeCoin | n/a   | n/a| PROP + VARDIFF + 0% Fee!  |
 
 ### HASH-TO-COINS.COM
 ### Stratum only pools for different coins.
