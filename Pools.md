@@ -273,7 +273,9 @@ Private forums and (webbased) Livechat available on IRC Freenode #mining4all
 
 ### [Crypto Harvester](http://doge.cryptoharvester.eu "Crypto Harvester")
 
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+ Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://doge.cryptoharvester.eu | Dogecoin | 15 Mhs | 20 | PROP + VARDIFF + 0% Fee |
 | http://digicoin.cryptoharvester.eu | Digitalcoin | 7 Mhs | 7 | PROP + VARDIFF + 1% Fee  |
+
+### [DOGE LIVE NETWORK STATISTICS](http://doge.cryptoharvester.eu/networkstatistics "DOGE LIVE NETWORK STATISTICS")
