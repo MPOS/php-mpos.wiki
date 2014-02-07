@@ -41,7 +41,6 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| http://bot.coinmine.pl | Bottlecaps | 3 - 50 MHash | n/a | PoS/PoW type coin |
 | http://yacp.coinmine.pl | YaCoin | 19 MHash | n/a | |
 
 ### LiteSaber & Warhawk
@@ -58,23 +57,15 @@ Small Time Miners are running various stratum only pools for different coins.
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://dmd.minar.cc | Diamond Coin | 90 MHash  |  65 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
 | http://cgb.minar.cc | CryptogenicBullion | 20 MHash  |  30 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
-| http://phs.minar.cc | Philosopherstone Coin | 170 MHash | 130 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
 | http://cin.minar.cc | Cinnamon Coin | 8 MHash | 40 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
 | http://crc.minar.cc | CraftCoin | 5 MHash | 30 | PPLNS+VARDIFF, PoW Scrypt coin |
-| http://kds.minar.cc | Kudos Coin | 2 MHash | 10 | PPLNS+VARDIFF, PoW Scrypt coin |
+
 
 ### IainKay & Nushor
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------- | ------------------: | ----- |
 | http://ltc.nushor.net | Litecoin | 130 MHash | 300 | Succesfully migrated from `mmcfe` |
-
-### nrpatten
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | ------------------: | ----- |
-| http://www.litecoinfor.me | Litecoin | 0 | 0 | |
-| http://www.fastcoinfor.me | Fastcoin | 0.830 MHash | 2 | |
 
 ### ZC
 
@@ -94,19 +85,10 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| http://gme.crypto-expert.com | Gamecoin | 1.5Mhs | 3 workers | Custom Template, Prop |
-| http://orb.crypto-expert.com | Orbitcoin | 0.2 Mhs | 1 workers | Custom Template, PPLNS |
-| http://src.crypto-expert.com | Securecoin | 25 | 20 |  Custom Template, Prop |
-| http://dgc.crypto-expert.com | Digitalcoin | 0 | 0  | Custom Template, Prop |
-| http://arg.crypto-expert.com | Argentum | 0 | 0 | Custom Template, Prop|
-| http://crypto-expert.com/TIX | Tix | 0.5 | 1 |  Custom Template, Prop| 
 | http://dgc.cryptopools.com | 400mh | 300 | PPS |
 | http://arg.cryptopools.com | 35MH | 5 | 0% Fee PPS|
 | http://mineworks.scharmbeck.com | 162MH | 196 | PROP |
 | http://hbn.cryptopools.com | 1 | 4MH | PROP 
-
-
-
 
 ### Neozonz
 
@@ -119,7 +101,6 @@ Small Time Miners are running various stratum only pools for different coins.
 | Pool URL                | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | ----------------------- | ---- | ------------: | ------------------: | ----- |
 | http://btb.pnwminer.com | Bitbar | 5-10 Mhs | 5 workers | PPLNS |
-| http://dgc.pnwminer.com | DigitalCoin | 0 Mhs | 0 workers | PPLNS |
 | http://btg.pnwminer.com | BitGem | .5-2 Mhs | 1 workers | PPLNS |
 | http://ezc.pnwminer.com | EZCoin | 5-10Mhs | 2 workers | PPLNS |
 | http://nbl.pnwminer.com | Nibble | 0 Mhs | 0 workers | PPLNS |
@@ -197,7 +178,6 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL                         | Coin  | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------------------------------- | ----- | ------------: | ------------------: | ----- |
-| https://amazepool.com/doge       | Dogecoin | 15 - 100 Mhs  | 15 - 100 workers          | SSL + Stratum + Prop  |
 | https://amazepool.com/gdc       | Grandcoin | 15 - 100 Mhs  | 15 - 100 workers          | SSL + Stratum + Prop  |
 ### Caberhagen
 
