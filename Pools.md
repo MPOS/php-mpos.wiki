@@ -25,28 +25,7 @@ All pools are running on Stratum only.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| http://wdc.nordicminers.eu | Worldcoin | n/a | n/a | |
-| http://lky.nordicminers.eu | Luckycoin | n/a | n/a | |
-| http://fst.nordicminers.eu | Fastcoin | n/a | n/a | |
-| http://dgc.nordicminers.eu | Digitalcoin | n/a | n/a | |
-| http://ezc.nordicminers.eu | Ezcoin | n/a | n/a | |
 | http://sbc.nordicminers.eu | Stablecoin | n/a | n/a | |
-| http://mnc.nordicminers.eu | Mincoin | n/a | n/a | |
-| http://arg.nordicminers.eu | Argentum | n/a | n/a | |
-| http://mem.nordicminers.eu | Memecoin | n/a | n/a | |
-| http://frk.nordicminers.eu | Franko | n/a | n/a | |
-| http://pxc.nordicminers.eu | Phenixcoin | n/a | n/a | |
-
-### WKNiGHT
-
-WKNiGHT was an early adopter of `MPOS`. He has been around since a first stable release
-which only featured proportional payouts. He successfully moved to PPS since then and is
-running more or less without any issues (related to `MPOS` that is ;-)). He is also running
-the most powerful pool!
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | ------------------: | ----- |
-| http://www.ejpool.info | Litecoin | 155 MHash | 120 | |
 
 ### Obigal
 
@@ -54,7 +33,6 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------- | ----- |
-| http://meg.smalltimeminer.com | Megacoin | 5 - 10 MHash | n/a | |
 | http://flo.smalltimeminer.com | Florincoin | 5 - 6 MHash | n/a | |
 | http://alf.smalltimeminer.com | Alphacoin | 2 - 4 MHash | n/a | |
 | http://cgb.smalltimeminer.com | Cryptobullion | 2 - 4 MHash | n/a | PoS/PoW type coin 
