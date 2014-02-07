@@ -330,3 +330,10 @@ Private forums and (webbased) Livechat available on IRC Freenode #mining4all
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://utc.greekpool.eu | Ultracoin | 200 Mhs | 200 | PROP + VARDIFF + 1% Fee |
 | http://smc.greekpool.eu | Smartcoin | 3 Mhs | 2 | PROP + VARDIFF + 1% Fee  |
+
+### [Crypto Harvester](http://doge.cryptoharvester.eu "Crypto Harvester")
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | ------------------: | ----- |
+| http://doge.cryptoharvester.eu | Dogecoin | 15 Mhs | 20 | PROP + VARDIFF + 0% Fee |
+| http://digicoin.cryptoharvester.eu | Digitalcoin | 7 Mhs | 7 | PROP + VARDIFF + 1% Fee  |
