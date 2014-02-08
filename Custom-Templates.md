@@ -13,7 +13,7 @@ Creating your own template, or just copying the original one and customize it, i
 
 You can always use the existing template as a reference. If you don't want to use certain data on them, just leave it out from the `tpl` version you are creating.
 
-I highly recommend turning on PHP errors to the browser. This will allow for easier error spotting than having top check a logfile!
+I highly recommend turning on PHP errors to the browser. This will allow for easier error spotting than having to check a logfile! If you still want to use the logfile method, use tail - f <logfilename> which will let you view updates to the file without having to reopen.
 
 #Basics
 To create a file based template its recommended to use a premade template of some kind and split the code into various sections including:
