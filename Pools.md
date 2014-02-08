@@ -9,6 +9,16 @@ tested it on various coins.
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 
+### Allpoolz.com
+
+Pools using MPOS.
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| http://mnt.allpoolz.com | MintCoin | var | var | |
+| http://sun.allpoolz.com | SunCoin | var | var | |
+
+
 ### Wow, Much Pool
 
 Wow, Much Pool is using MPOS with a growing number of miners.
