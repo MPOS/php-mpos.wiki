@@ -1,11 +1,11 @@
 # Description
-Uptime Robot provides a free monitoring service. It will monitor your nodes from a remove location:
+Uptime Robot provides a free monitoring service. It will monitor your nodes from a remote location:
 
 * Ping checks
 * Port Checks
 * Service checks
 
-All their data is available via API and is leveraged by MPOS to create a statistical overview of your servers uptime.
+All their data is available via API and is leveraged by MPOS to create a statistical overview of your server's uptime.
 
 # Uptime Robot Configuration
 
