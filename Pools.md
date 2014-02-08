@@ -11,7 +11,7 @@ as of this writing and may have changed since then.
 
 ### Allpoolz.com
 
-Pools using MPOS.
+AllPoolz.com is powered by MPOS.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
