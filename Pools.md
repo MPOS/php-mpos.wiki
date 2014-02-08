@@ -222,14 +222,18 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL                     | Coin     | Avg. Hashrate | Avg. Active Workers | Notes |
 | ---------------------------- | -------- | ------------- | ------------------- | ----- |
-| http://anc.hash-to-coins.com | Anoncoin |  var          | var                 | PPLNS VARDIFF |
-| http://cin.hash-to-coins.com | Cinnamoncoin | var | var                 | PPLNS VARDIFF |
+| http://42.hash-to-coins.com | 42 |  var          | var                 | PPLNS VARDIFF 0% FEE |
+| http://anc.hash-to-coins.com | Anoncoin |  var          | var                 | PPLNS VARDIFF 0% FEE |
+| http://cap.hash-to-coins.com | Bottlecap |  var          | var                 | PPLNS VARDIFF 0% FEE |
+| http://cat.hash-to-coins.com | Catcoin |  var          | var                 | PPLNS VARDIFF 0% FEE |
+| http://cin.hash-to-coins.com | Cinnamoncoin | var | var                 | PPLNS VARDIFF 0% FEE |
 | http://doge.hash-to-coins.com | Dogecoin | var   | var                 | PPLNS VARDIFF 0% FEE |
-| http://emd.hash-to-coins.com | Emerald   | var          | var                 | PPLNS VARDIFF |
-| http://frk.hash-to-coins.com | Franko | var         | var                 | PPLNS VARDIFF |
-| http://glx.hash-to-coins.com | Galaxycoin | var         | var                 | PPLNS VARDIFF |
-| http://lot.hash-to-coins.com | Lottocoin | var | var                 | PPLNS VARDIFF |
-| http://tag.hash-to-coins.com | Tagcoin | var         | var                 | PPLNS VARDIFF |
+| http://emd.hash-to-coins.com | Emerald   | var          | var                 | PPLNS VARDIFF 0% FEE |
+| http://frk.hash-to-coins.com | Franko | var         | var                 | PPLNS VARDIFF 0% FEE |
+| http://glx.hash-to-coins.com | Galaxycoin | var         | var                 | PPLNS VARDIFF 0% FEE |
+| http://lot.hash-to-coins.com | Lottocoin | var | var                 | PPLNS VARDIFF 0% FEE |
+| http://tag.hash-to-coins.com | Tagcoin | var         | var                 | PPLNS VARDIFF 0% FEE |
+| http://usde.hash-to-coins.com | USDe | var         | var                 | PPLNS VARDIFF 0% FEE |
 
 ### Drillbit.me pool
 ### Stratum pool in the US
