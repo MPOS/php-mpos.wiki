@@ -50,7 +50,7 @@ If your class ends up touching a database table, set the table name correctly so
 
 Then you need to include it in the autoloader, which will load your class up every pageload.
 
-And lastly, you need to instanciate the class in the file at the bottom, and attach any other needed instances to it. This is where order of operations comes into play, making sure that your class is loaded at the proper time and has access to the instances you're trying to attach to it.
+And lastly, you need to instantiate the class in the file at the bottom, and attach any other needed instances to it. This is where order of operations comes into play, making sure that your class is loaded at the proper time and has access to the instances you're trying to attach to it.
 
 ## Adding a config option (file)
 
