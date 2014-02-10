@@ -360,7 +360,7 @@ Now everything is setup and we should be able to test things.
 
 Open your browser and head over to `MPOS` on your server `http://<yourserverIP>/MPOS/public
 
-You should be greeted with the homepage. Create a new account on the registration page (the first account will have admin rights) and add a new worker!
+You should be greeted with the homepage. Create a new account on the registration page (the first account will have admin rights and does not require a mail confirmation) and add a new worker!
 
 ## Test the Pool
 
