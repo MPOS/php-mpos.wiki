@@ -37,6 +37,13 @@ All pools are running on Stratum only.
 | -------- | ---- | ------------: | -----------------: | ----- |
 | http://sbc.nordicminers.eu | Stablecoin | n/a | n/a | |
 
+### LiteSaber & Warhawk
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------- | ------------------: | ----- |
+| https://coinhuntr.com | Litecoin | 850 MHash | 1500 | Custom Frontend, Prop, SmartDiff |
+| https://doge.coinhuntr.com | Dogecoin | 50 MHash | 25 | Custom Frontend, Prop, SmartDiff |
+
 ### Obigal
 
 Small Time Miners are running various stratum only pools for different coins.
@@ -52,12 +59,6 @@ Small Time Miners are running various stratum only pools for different coins.
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://yacp.coinmine.pl | YaCoin | 19 MHash | n/a | |
-
-### LiteSaber & Warhawk
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------- | ------------------: | ----- |
-| http://coinhuntr.com | Litecoin | 850 MHash | 1500 | Custom Frontend, Prop, SmartDiff |
 
 ### Sheinsha's [Minar.cc Mining Pools](http://www.minar.cc/ "Minar.cc")
 
