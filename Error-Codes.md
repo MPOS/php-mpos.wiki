@@ -197,6 +197,6 @@ This is caused by the RPC service not accepting the `sendtoaddress` call for a p
 
 #### Fix
 
-**Workaround**: Please check your coind transactions for the payout that you can find in the payouts logfile. If that payout indeed shows up, just force the cron run to restart the payout process. If you are missing that users payout that caused the error, manually trigger a `sendtoaddress` call from the wallet to pay them out, then force a cron run to restart the payout process.
+**Workaround**: Please check your coind transactions for the payout that you can find in the payouts logfile. You can use the supplied `scripts/validate_payouts.php` script to find any missing records in your `coind`. Please double check those, the script is not 100% perfect and may sometimes not pick up a transaction when it should. If you are missing that users payout that caused the error, manually trigger a `sendtoaddress` call from the wallet to pay them out, then force a cron run to restart the payout process.
 
 Keep in mind: This is a workaround for an issue upstream. It does the trick and protects pool operators from double payouts.
