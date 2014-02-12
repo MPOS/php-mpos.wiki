@@ -468,12 +468,13 @@ After disabling memcache, installation of memcache is not required. Please note 
 Default Values:
 
 ```
-enabled     =  true
-host        =  'localhost'
-port        =  11211
-keyprefix   =  'mpos_'
-expiration  =  90
-splay       =  15
+enabled               =  true
+host                  =  'localhost'
+port                  =  11211
+keyprefix             =  'mpos_'
+expiration            =  90
+splay                 =  15
+force contrib_shares  = false
 ```
 
 **enabled**
@@ -493,6 +494,9 @@ splay       =  15
 
 **splay**
 * Default randomizer for expiration times. This will spread expired keys across `splay` seconds.
+
+**force.contrib_shares**
+* Enforce using caches will cause Top 15 Contributor Shares to NOT fall back to SQL. Useful on high hashrate pools (>3 GHash).
 
 #### Cookies
 
