@@ -71,6 +71,14 @@ Small Time Miners are running various stratum only pools for different coins.
 | http://cin.minar.cc | Cinnamon Coin | 8 MHash | 40 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
 | http://crc.minar.cc | CraftCoin | 5 MHash | 30 | PPLNS+VARDIFF, PoW Scrypt coin |
 
+### mculp / chunky pools
+
+| Pool URL                         | Coin  | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------------------------------- | ----- | ------------: | ------------------: | ----- |
+| https://pool.chunky.ms/doge       | Dogecoin | 100 Mhs  | 400 workers          | 0% PROP + SSL + Custom Layout  |
+| https://pool.chunky.ms/rpc       | RonPaulCoin | 40 Mhs  | 100 workers          | 0% PROP + SSL + Custom Layout  |
+| https://pool.chunky.ms/pot       | Potcoin | 50 Mhs  | 100 workers          | 0% PROP + SSL + Custom Layout  |
+| https://pool.chunky.ms/kdc       | Klondikecoin | 20 Mhs  | 40 workers          | 0% PROP + SSL + Custom Layout  |
 
 ### IainKay & Nushor
 
