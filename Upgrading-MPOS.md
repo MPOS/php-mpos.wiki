@@ -31,6 +31,11 @@ This will show all the changes between the local copy and what's available in th
 
 Enable the maintenance mode in PHP-MPOS from the web interface (Admin Panel -> Settings). This will notify site users of an update in progress. It is also advised to disable any cronjobs set in the crontab during an update to avoid errors, though during the upgrade crons will be disabled anyway (with error) if any manual steps are required.
 
+### Enable Admin Checks
+
+If you have disabled the first-time setup admin checks, please re-enable them. This way you can make sure you have not overlooked anything that may have changed. We will try to add tests for those things that we deem important whenever we add some changes that may be overlooked by people.
+
+Just set `$config['skip_config_tests'] = true;` to `$config['skip_config_tests'] = false;` and you should all messages again.
 
 ## Update
 
