@@ -7,7 +7,7 @@ Install php5 process manager
 Next Steps:
 
 * create a CSR and either self-sign or get a legit ssl certificate
-* create a file in /etc/nginx/sites-avaiable/[your servername]
+* create a file in /etc/nginx/sites-available/[your servername]
 * create a symbolic link in /etc/nginx/sites/enabled
 * restart nginx
 
