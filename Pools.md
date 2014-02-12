@@ -301,4 +301,16 @@ Private forums and (webbased) Livechat available on IRC Freenode #mining4all
 | http://doge.cryptoharvester.eu | Dogecoin | 15 Mhs | 20 | PROP + VARDIFF + 0% Fee |
 | http://digicoin.cryptoharvester.eu | Digitalcoin | 7 Mhs | 7 | PROP + VARDIFF + 1% Fee  |
 
+### CharityMiningPools.com - Mining for Change!
+CharityMiningPools was created to allow miners the ability to mine coins while still knowing that their hashing power is going towards something good.  Our goal is to provide a positive and reliable service while delivering a portion of the proceeds to a deserving recipient.  0.5% Mandatory minimum Donation Fee Required in order to make this work.  Higher Donations accepted and welcomed!
+
+| Pool URL                         | Coin  | Notes |
+| -------------------------------- | ----- | ----- |
+| https://doge.charityminingpools.com       | Dogecoin | PROP VARDIFF SSL 0.5% Donation + 0.5% Pool Fees |
+| https://eac.charityminingpools.com       | Earthcoin | PROP VARDIFF SSL 0.5% Donation + 0.5% Pool Fees |
+| https://ltc.charityminingpools.com       | Litecoin | PROP VARDIFF SSL 0.5% Donation + 0.5% Pool Fees |
+| https://lot.charityminingpools.com       | Lottocoin | PROP VARDIFF SSL 0.5% Donation + 0.5% Pool Fees |
+| https://str.charityminingpools.com       | Starcoin | PROP VARDIFF SSL 0.5% Donation + 0.5% Pool Fees |
+| https://wdc.charityminingpools.com       | Worldcoin | PROP VARDIFF SSL 0.5% Donation + 0.5% Pool Fees |
+
 ### [DOGE LIVE NETWORK STATISTICS](http://doge.cryptoharvester.eu/networkstatistics "DOGE LIVE NETWORK STATISTICS")
