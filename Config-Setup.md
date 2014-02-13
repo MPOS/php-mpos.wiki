@@ -304,6 +304,20 @@ payout_system  =  'prop'
 **payout_system**
 * The payout system chosen, prop pps or pplns
 
+#### Sendmany Support
+
+By default we try to detect `sendmany` in the RPC but disable the use of it. If you are sure that your RPC does support `sendmany` properly, you can enable it here and speed up your payouts significantly.
+
+```
+sendmany enabled : Enable/Disable sendmany support.
+```
+
+Default Values:
+
+```
+sendmany enabled  =  false
+```
+
 #### Round Purging
 
 As soon as a round is finished, shares of that rate are archived (see below) and deleted from the `shares` table. Due to a large amount of shares in a single round, this can take a very long time. To reduce server load and allow other systems to access the DB during this high-load time, the DELETE calls are being limited to a number of rows. Then the process sleeps and continues to delete shares until all shares have been purged.
