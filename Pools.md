@@ -41,7 +41,7 @@ All pools are running on Stratum only.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------- | ------------------: | ----- |
-| https://coinhuntr.com | Litecoin | 850 MHash | 1500 | Custom Frontend, Prop, SmartDiff |
+| https://coinhuntr.com | Litecoin | 950 MHash | 1500 | Custom Frontend, Prop, SmartDiff |
 | https://doge.coinhuntr.com | Dogecoin | 130 MHash | 175 | Custom Frontend, PPLNS, SmartDiff |
 
 ### Obigal
