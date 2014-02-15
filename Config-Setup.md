@@ -370,7 +370,7 @@ fees = 0
 
 #### PPLNS Settings
 
-PPLNS can run on two different payouts: fixed and blockavg. Each one defines a different PPLNS target.
+PPLNS can run on two different payouts: `fixed` and `blockavg`. Each one defines a different PPLNS target.
 
 Fixed means we will be looking at the shares setup in the default setting. There is no automatic adjustments to the PPLNS target, all users will be paid out proportionally to that target.
 
@@ -422,8 +422,11 @@ Available Values:
 reward_type:
   fixed       : Fixed value according to `reward` setting
   block       : Dynamic value based on block amount
+  blockavg    : Dynamic values based on average of last N blocks
 reward:
   float value : Any value of your choice but should reflect base block values
+blockavg blockcount :
+  integer value : Amount of N blocks to use for block average rewards
 ```
 
 #### Confirmations
