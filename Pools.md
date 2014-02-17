@@ -15,7 +15,7 @@ Wow, Much Pool is using MPOS with a growing number of miners.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| http://www.wowmuchpool.com | Dogecoin | var | var | Donates towards MPOS development |
+| http://www.wowmuchpool.com | Dogecoin | 30Mhps | 60 | Donates towards MPOS development |
 
 ### Stablehash.com
 
