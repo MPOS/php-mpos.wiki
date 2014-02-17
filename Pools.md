@@ -35,14 +35,6 @@ AllPoolz.com is powered by MPOS.
 | http://mnt.allpoolz.com | MintCoin | var | var | |
 | http://sun.allpoolz.com | SunCoin | var | var | |
 
-### Wow, Much Pool
-
-Wow, Much Pool is using MPOS with a growing number of miners.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| http://www.wowmuchpool.com | Dogecoin | var | var | |
-
 ### vias79
 
 Vias is using MPOS with a small group of people to mine various coins.
