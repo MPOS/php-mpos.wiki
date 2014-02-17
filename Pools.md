@@ -9,6 +9,15 @@ tested it on various coins.
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 
+### Stablehash.com
+
+Stablehash.com is a very stable (99.5% uptime) pool powered by MPOS with robust DDOS protection
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| http://stablehash.com | DogeCoin | 30MH/s | 130 | Good Community, Low fees, much doge|
+| http://flappy.stablehash.com | FlappyCoin | var | var | |
+
 ### Allpoolz.com
 
 AllPoolz.com is powered by MPOS.
@@ -17,7 +26,6 @@ AllPoolz.com is powered by MPOS.
 | -------- | ---- | ------------: | -----------------: | ----- |
 | http://mnt.allpoolz.com | MintCoin | var | var | |
 | http://sun.allpoolz.com | SunCoin | var | var | |
-
 
 ### Wow, Much Pool
 
