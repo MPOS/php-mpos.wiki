@@ -9,6 +9,14 @@ tested it on various coins.
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 
+### Wow, Much Pool
+
+Wow, Much Pool is using MPOS with a growing number of miners.
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| http://www.wowmuchpool.com | Dogecoin | var | var | |
+
 ### Stablehash.com
 
 Stablehash.com is a very stable (99.5% uptime) pool powered by MPOS with robust DDOS protection
