@@ -431,7 +431,9 @@ blockavg blockcount :
 
 #### Confirmations
 
-Confirmations per block required to **credit transactions**, default: 120 Do NOT touch this unless you know what you are doing! Please check your coin for the appropriate value here, but most should work with this.
+Confirmations per block required to **credit transactions to users**, default: 120 Do NOT touch this unless you know what you are doing! Please check your coin for the appropriate value here, but most should work with this.
+
+If you set this wrong, you may confirm a users MPOS transaction for a block before the actual block found with that transaction has confirmed and added to your wallet balance. You may pay out orphaned blocks to users if this is not set properly.
 
 Default Values:
 
@@ -444,7 +446,9 @@ confirmations = 120
 
 #### Network Confirmations
 
-Confirmations per block required in **network to confirm** its transactions, default: 120 Do NOT touch this unless you know what you are doing! Please check your coin for the appropriate value here, but most should work with this.
+Confirmations per block required in **network to confirm** its block value in your wallet, default: 120 Do NOT touch this unless you know what you are doing! Please check your coin for the appropriate value here, but most should work with this.
+
+Usually, you should keep both confirmations and network_confirmations at the same setting to not cause any payout issues in your pool!
 
 Default Values:
 
