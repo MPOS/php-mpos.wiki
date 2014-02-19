@@ -9,6 +9,14 @@ tested it on various coins.
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 
+### AXPool
+
+AXPool - new dogecoin pool, based on MPOS.
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| http://doge.axpool.net | Dogecoin | 25Mhps | 5 | Cloud server, friendly support |
+
 ### Wow, Much Pool
 
 Wow, Much Pool is using MPOS with a growing number of miners.
