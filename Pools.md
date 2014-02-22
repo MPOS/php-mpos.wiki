@@ -9,6 +9,14 @@ tested it on various coins.
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 
+### AwesomeHash.com
+
+AwesomeHash.com - Dedicated admins, hilarious irc crowd (#awesomehash on freenode.net), much doge
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| http://awesomehash.com | DogeCoin | var | var | Great IRC Community & Bots, Low fees, much doge| 
+
 ### doge.AXPool.net
 
 doge.AXPool.net - new dogecoin pool, based on MPOS.
@@ -24,15 +32,6 @@ Wow, Much Pool is using MPOS with a growing number of miners.
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
 | http://www.wowmuchpool.com | Dogecoin | 30Mhps | 60 | Donates towards MPOS development |
-
-### Stablehash.com
-
-Stablehash.com is a very stable (99.5% uptime) pool powered by MPOS with robust DDOS protection
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| http://stablehash.com | DogeCoin | 30MH/s | 130 | Good Community, Low fees, much doge|
-| http://flappy.stablehash.com | FlappyCoin | var | var | |
 
 ### Allpoolz.com
 
