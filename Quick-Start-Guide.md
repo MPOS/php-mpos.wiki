@@ -335,6 +335,8 @@ $config['wallet']['type'] = 'http';
 $config['wallet']['host'] = 'localhost:19334';
 $config['wallet']['username'] = 'testnet';
 $config['wallet']['password'] = 'testnet';
+[...]
+$config['gettingstarted']['stratumurl'] = 'localhost';
 ```
 
 You will also need to setup a proper, random (!) `$config['SALT']` and another `$config['SALTY']` secret! If you forgot that, you will get an error message after installing MPOS: `You absolutely SHOULD NOT leave your SALT or SALTY default changing them will require registering again`
