@@ -92,3 +92,12 @@ This means you have pulled some recent updates from git that included some confi
 
 * Ensure you have imported those outstanding files in the `sql` folder. They will update the database schema version for you too, so that error will disappear.
 * Compare your local MPOS configuration with the supplied `global.inc.dist.php` file. Recently added configuration options should be merged into your local `global.inc.php` configuration. Then you can increment the `$config['version']` to the expected value. Do that **after** you have confirmed all changes were migrated (`diff file1 file2` is your friend).
+
+## How can i prevent Search engines to index Statistic Pages
+
+Create a file called robots.txt to your Root Folder of MPOS and add the following lines
+```
+User-agent: *
+Disallow: /*?page=
+```
+with this settings, no more Pages are indexed by Search Engines
