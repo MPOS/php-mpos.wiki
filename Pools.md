@@ -66,6 +66,7 @@ All pools are running on Stratum only.
 | -------- | ---- | ------------- | ------------------: | ----- |
 | https://coinhuntr.com | Litecoin | 950 MHash | 1500 | Custom Frontend, Prop, SmartDiff |
 | https://doge.coinhuntr.com | Dogecoin | 130 MHash | 175 | Custom Frontend, PPLNS, SmartDiff |
+| http://VertSquad.com | Vertcoin | n/a | n/a | Custom Frontend, Just Launched! |
 
 ### Obigal
 
