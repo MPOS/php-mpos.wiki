@@ -15,7 +15,7 @@ as of this writing and may have changed since then.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| https://doge.nimblecoin.us | DogeCoin | 145MH | 250 | Beautiful design | Beta promotion 1% more doge per miner! | 
+| https://doge.nimblecoin.us | DogeCoin | 145MH | 250 | Beautiful design, Beta promotion 1% more doge per miner! | 
 
 ### AwesomeHash.com
 
