@@ -9,13 +9,13 @@ tested it on various coins.
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 
-### Nimblecoin.us
+### [Nimblecoin.us](https://doge.nimblecoin.us/ "Nimblecoin.us")
 
-Nimblecoin.us - Great design, great usability, active development of portal, and awesome community (#nimblecoin on freenode.net)
+[Nimblecoin.us](https://doge.nimblecoin.us/ "Nimblecoin.us") - Great design, great usability, active development of portal, and awesome community (#nimblecoin on freenode.net)
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| https://doge.nimblecoin.us | DogeCoin | 145MH | 250 | Beta promotion 1% more doge per miner! | 
+| https://doge.nimblecoin.us | DogeCoin | 145MH | 250 | Beautiful design | Beta promotion 1% more doge per miner! | 
 
 ### AwesomeHash.com
 
