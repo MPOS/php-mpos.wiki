@@ -282,7 +282,7 @@ Fetch the latest version of `MPOS`:
 cd /var/www
 sudo git clone git://github.com/TheSerapher/php-mpos.git MPOS
 cd MPOS
-sudo git checkout next
+sudo git checkout master
 ```
 
 ## Mailserver Setup
@@ -453,7 +453,7 @@ cd ..
 cd var/www
 sudo git clone git://github.com/TheSerapher/php-mpos.git MPOS
 cd MPOS
-sudo git checkout next
+sudo git checkout master
 mysql -u -p -e "create database mpos"
 mysql -u -p mpos < sql/000_base_structure.sql
 sudo chown www-data public/templates/compile public/templates/cache
