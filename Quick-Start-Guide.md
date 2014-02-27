@@ -37,7 +37,7 @@ In order to get started install some basic tools. Other tools will be installed 
 
 ```
 sudo apt-get install git
-sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev
+sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev mysql-server
 ```
 
 # Litecoind
