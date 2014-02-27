@@ -312,7 +312,7 @@ sudo mysql -p mpos < sql/000_base_structure.sql
 First, give proper permissions to our compiled templates and caching folder. This example shows the procedure in *Ubuntu*, other distributions may vary (*apache* in *CentOS*, *httpd* in others). Ensure to give the service user access that will be executing the scripts!
 
 ```
-sudo chown www-data public/templates/compile public/templates/cache logs
+sudo chown -R www-data public/templates/compile public/templates/cache logs
 ```
 
 ### Main Configuration
@@ -456,7 +456,7 @@ cd MPOS
 sudo git checkout master
 mysql -u -p -e "create database mpos"
 mysql -u -p mpos < sql/000_base_structure.sql
-sudo chown www-data public/templates/compile public/templates/cache
+sudo chown -R www-data public/templates/compile public/templates/cache
 sudo cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
 ```
 # Helpful Hints
