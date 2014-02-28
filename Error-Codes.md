@@ -10,7 +10,7 @@ Here is an overview of the most common error codes and possible fixes.
 * [E0015](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0015-potential-double-payout-detected)
 * [E0062](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes#e0062-block-has-no-share_id-not-running-payouts)
 * [E0078](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0078-rpc-method-did-not-return-200-ok)
-
+* [E0081](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0081-failed-to-insert-new-block-into-database)
 
 ## `E0001` Out of Order Share detection
 
