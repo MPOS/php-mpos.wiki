@@ -101,3 +101,7 @@ User-agent: *
 Disallow: /*?page=
 ```
 with this settings, no more Pages are indexed by Search Engines
+
+## PHP Fatal error: Call to undefined method mysqli_stmt::get_result()
+
+See requirement, install php-mysqlnd - you are running a different library not supporting the get_result method.
