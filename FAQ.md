@@ -105,3 +105,7 @@ with this settings, no more Pages are indexed by Search Engines
 ## PHP Fatal error: Call to undefined method mysqli_stmt::get_result()
 
 See requirement, install php-mysqlnd - you are running a different library not supporting the get_result method.
+
+## Multiple popups of the same kind
+
+This is caused by SQL or file based template changes which cause smarty not to run properly anymore. You can find a ticket and my comment explaining this here: https://github.com/MPOS/php-mpos/issues/1880#issuecomment-36606715
