@@ -23,7 +23,7 @@ Date:   *commit date*
 
 This is the local version. The string in the commit line `971000...9b23` can be used to compare a local copy to the master version on GitHub. Copy the commit string and access GitHub at the following address to see what has been changed:
 
-https://github.com/TheSerapher/php-mpos/compare/YOUR_COMMIT_STRING_HERE...next
+https://github.com/TheSerapher/php-mpos/compare/YOUR_COMMIT_STRING_HERE...master
 
 This will show all the changes between the local copy and what's available in the repository.
 
