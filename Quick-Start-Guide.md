@@ -339,7 +339,8 @@ $config['wallet']['password'] = 'testnet';
 $config['gettingstarted']['stratumurl'] = 'localhost';
 ```
 
-You will also need to setup a proper, random (!) `$config['SALT']` and another `$config['SALTY']` secret! If you forgot that, you will get an error message after installing MPOS: `You absolutely SHOULD NOT leave your SALT or SALTY default changing them will require registering again`
+You will also need to setup a proper, random (!) `$config['SALT']` and another `$config['SALTY']` secret! If you forgot that, you will get an error message after installing MPOS: `You absolutely SHOULD NOT leave your SALT or SALTY default changing them will require registering again`. 
+SALT and SALTY must be a minimum of 24 characters or you will get an error message: 'SALT or SALTY is too short, they should be more than 24 characters and changing them will require registering again'
 
 
 One final edit should be to edit: /usr/local/lib/python2.7/dist-packages/stratum-0.2.13-py2.7.egg/stratum/websocket_transport.py
