@@ -162,7 +162,7 @@ First we need to install some packages required to run `stratum-mining`:
 ```
 cd ~
 sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
-easy_install -U distribute
+sudo easy_install -U distribute
 ```
 
 ## Downloading
