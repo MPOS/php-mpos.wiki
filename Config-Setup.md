@@ -328,6 +328,20 @@ Default Values:
 sendmany enabled  =  false
 ```
 
+#### Payouts
+
+We are only running a certain amount of payouts per run to not overload the RPC with transactions per run. You can set a limit for manual and auto-payouts.
+
+You can also enable our own `getrealbalance` RPC wrapper that will try to get an accurate display of your wallets balance for those coins that require to pay from the default wallet. Symptoms that you may need this includes payout runs bailing with error 500 from the RPC but payments did indeed succeed. Try enabling the `getrealbalance` option and see if your payouts run smoother. Most coins won't need this.
+
+Default Values:
+
+```
+txlimit_manual = 500
+txlimit_auto   = 500
+getrealbalance = false
+```
+
 #### Round Purging
 
 As soon as a round is finished, shares of that rate are archived (see below) and deleted from the `shares` table. Due to a large amount of shares in a single round, this can take a very long time. To reduce server load and allow other systems to access the DB during this high-load time, the DELETE calls are being limited to a number of rows. Then the process sleeps and continues to delete shares until all shares have been purged.
