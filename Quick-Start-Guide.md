@@ -452,7 +452,7 @@ sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 cd ..
 cd ..
 cd var/www
-sudo git clone git://github.com/TheSerapher/php-mpos.git MPOS
+sudo git clone git://github.com/MPOS/php-mpos.git MPOS
 cd MPOS
 sudo git checkout master
 mysql -u -p -e "create database mpos"
