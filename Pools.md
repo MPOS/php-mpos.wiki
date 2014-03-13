@@ -225,8 +225,8 @@ Small Time Miners are running various stratum only pools for different coins.
 ### Caberhagen
 
 | Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
-| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
-| http://litecoin-pool.ch          | Litecoin |    5-10 Mhs   | 15 workers          | PPLNS + VARDIFF + 0% Fee  |
+| -------------------------------- | -------- | ------------- | ------------------: | ------------ |
+| https://litecoin-pool.ch          | Litecoin |    20 Mhs   | 30 workers          | PROP + 0% Fee |
 
 ### CryptoCult Pools (@educatedwarrior)
 
