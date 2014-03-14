@@ -2,13 +2,13 @@
 
 Here is an overview of the most common error codes and possible fixes.
 
-* [E0001](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0001-out-of-order-share-detection)
-* [E0002](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0002-upstream-shares-not-found)
-* [E0003](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0003-failed-share-update)
-* [E0004](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0004-failed-to-reset-block)
-* [E0005](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0005-unable-to-fetch-blocks-upstream-share)
-* [E0015](https://github.com/TheSerapher/php-mpos/wiki/_preview#e0015-potential-double-payout-detected)
-* [E0062](https://github.com/TheSerapher/php-mpos/wiki/Error-Codes#e0062-block-has-no-share_id-not-running-payouts)
+* [E0001](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0001-out-of-order-share-detection)
+* [E0002](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0002-upstream-shares-not-found)
+* [E0003](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0003-failed-share-update)
+* [E0004](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0004-failed-to-reset-block)
+* [E0005](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0005-unable-to-fetch-blocks-upstream-share)
+* [E0015](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0015-potential-double-payout-detected)
+* [E0062](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0062-block-has-no-share_id-not-running-payouts)
 * [E0078](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0078-rpc-method-did-not-return-200-ok)
 * [E0081](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0081-failed-to-insert-new-block-into-database)
 
