@@ -338,3 +338,10 @@ CharityMiningPools was created to allow miners the ability to mine coins while s
 | https://wdc.charityminingpools.com       | Worldcoin | PROP VARDIFF SSL 0.5% Donation + 0.5% Pool Fees |
 
 ### [DOGE LIVE NETWORK STATISTICS](http://doge.cryptoharvester.eu/networkstatistics "DOGE LIVE NETWORK STATISTICS")
+
+
+### Marscoin pool
+
+| Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
+| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
+| http://pool.marscoin.org | Marscoin | 50 Mhs   | 50-200 workers| PROP + VARDIFF + 1% Fee  |
