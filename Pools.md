@@ -51,7 +51,7 @@ AllPoolz.com is powered by MPOS.
 | http://sun.allpoolz.com | SunCoin | var | var | |
 
 
-pool.shillingcoins.org
+### pool.shillingcoins.org
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
 | http://pool.shillingcoins.org | Shillingcoin | var | var | |
