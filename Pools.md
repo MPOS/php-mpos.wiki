@@ -50,6 +50,12 @@ AllPoolz.com is powered by MPOS.
 | http://mnt.allpoolz.com | MintCoin | var | var | |
 | http://sun.allpoolz.com | SunCoin | var | var | |
 
+
+pool.shillingcoins.org
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| http://pool.shillingcoins.org | Shillingcoin | var | var | |
+
 ### vias79
 
 Vias is using MPOS with a small group of people to mine various coins.
