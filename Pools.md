@@ -25,6 +25,15 @@ AwesomeHash.com - Dedicated admins, hilarious irc crowd (#awesomehash on freenod
 | -------- | ---- | ------------: | -----------------: | ----- |
 | http://awesomehash.com | DogeCoin | var | var | Great IRC Community & Bots, Low fees, much doge| 
 
+### CrypTo.Co.In
+
+Few pools propulsed by PHP-MPOS.
+
+| Pool URL | Coin | Avg. Hashrate | Notes |
+| -------- | ---- | ------------: | ----- |
+| http://pool.spaincoin.fr | SpainCoin | 30MH/s | 0% fee prop pool, secured server, support |
+| http://pool.auroracoin.fr | AuroraCoin | 5MH/s | 0% fee prop pool, secured server, support |
+
 ### doge.AXPool.net
 
 doge.AXPool.net - new dogecoin pool, based on MPOS.
