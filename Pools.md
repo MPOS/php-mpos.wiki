@@ -15,7 +15,7 @@ Teamdoge.com is powered by MPOS.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://stratum.teamdoge.com | DogeCoin  | var | var | |
+| stratum+tcp://stratum.teamdoge.com | DogeCoin  | 750 mh/s | 1500 | |
 | -------- | ---- | ------------: | -----------------: | ----- |
 Teamdoge is a mid sized Pool with 0 fees and very friendly shibes on board. 
 IRC : #teamdoge
