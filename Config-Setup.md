@@ -170,6 +170,11 @@ cryptorush.in
   url       =  `https://cryptorush.in`
   currency  =  `BTC`
   target    =  `/api.php?get=all&key=YOUR_API_KEY&id=YOUR_USER_ID`
+
+mintpal.com
+  url       =  `https://api.mintpal.com`
+  currency  =  `BTC`
+  target    =  `/market/stats/LTC/BTC`
 ```
 
 #### Automatic Payout Thresholds
