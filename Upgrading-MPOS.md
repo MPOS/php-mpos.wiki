@@ -70,11 +70,7 @@ git stash pop
 
 #### SQL Upgrades
 
-During the output of `git pull` there may be new SQL files added to the [sql](https://github.com/TheSerapher/php-mpos/tree/next/sql) folder. These files should be imported into the proper database by entering the containing folder and executing:
-
-```
-mysql -uusername -ppassword DATA-BASE-NAME TABLE-NAME < XXX_SQL_DATA_FILE.sql 
-```
+Run the supplied `upgrade/run_upgrades.php` script to upgrade your database to the newest version.
 
 #### Configuration Upgrades
 
