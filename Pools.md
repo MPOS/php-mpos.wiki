@@ -374,7 +374,7 @@ CharityMiningPools was created to allow miners the ability to mine coins while s
 | http://pool.marscoin.org | Marscoin | 50 Mhs   | 50-200 workers| PROP + VARDIFF + 1% Fee  |
 
 
-### [1CoinPool.com](https://doge.1coinpool.com "1CoinPool")
+### [1CoinPool.com](https://www.1coinpool.com "1CoinPool")
 We are actively developing Applications in the Dogecoin Space. This pool is a way to contribute to the community. Be the Change you want to see in the world
 
 | Pool URL                         | Coin  | Notes |
