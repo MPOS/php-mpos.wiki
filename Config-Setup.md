@@ -44,7 +44,9 @@ algorithm    =    'scrypt'
 #### Getbalance API Calls
 
 Some Coins have a bad implementation of <code>getbalance</code>. In Some cases, Coindaemon did not
-return Balance with unconfirmed Blocks. If you ran into this case, you have to set this to false.
+return Balance with unconfirmed Blocks. If your Coindaemone returns the same values when you run
+<code>./coindaemon getbalance</code> and <code>./coindaemon getbalance ''</code>, you have to set 
+this to false.
 
 ```
 $config['getbalancewithunconfirmed'] = true;
