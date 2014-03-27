@@ -109,26 +109,24 @@ password  =  'testnet'
 **password**
 * RPC password
 
-#### Liquid assets / cold wallet
+#### Swiftmailer
 
-Running pools, especially those with active fees, will build up a good amount of liquid assets that can be used by pool operators. If you wish to automatically send your assets to a offline wallet, set your account address, reserves and thresholds here.
+You can configure how MPOS is sending mail via Swiftmailer here. Please be aware that we recommend running a local MTA as relay to your actual mail provider. Using SMTP will add the connection overhead when sending mail, that may result in very long runtimes when sending a lot of mails out.
+
+SMTP can still be used. Please configure it using the smtp options in this configuration block.
 
 Default Values:
 
 ```
-addresss   =  empty
-reserve    =  50
-threshold  =  25
+type               =  sendmail
+sendmail path      =  /usr/sbin/sendmail
+sendmail options   =  -bs
+smtp host          =  your.mail-relay.com
+smtp port          =  587
+smtp encryption    =  tls
+smtp username      =  ''
+smtp password      =  ''
 ```
-
-**addresss**
-* The address of the wallet to the address you'd like to receive the coins in
-
-**reserve**
-* The amount you'd like to remain in the wallet. Recommended is at least 1 block value
-
-**threshold**
-* The amount of coins you'd like to send per batch minimum. Once exceeded, this is sent to the offline wallet address specified.
 
 #### Getting Started
 
