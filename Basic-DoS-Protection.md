@@ -58,7 +58,7 @@ This will protect you from Spoofed IP's pretending to be you, Although this shou
 
 `sudo iptables -A INPUT -p tcp --tcp-flags ALL FIN,PSH,URG -j DROP`
 
-Basically, A really cool and easy way to kill a server, Is send a whole heap of packets at it with every single option, To avoid DoSing ourselves, We first specify we want to check all falgs and then we make exceptions for the options that are "Mandatory" and then drop anything else we deem suspect.
+Basically, A really cool and easy way to kill a server, Is send a whole heap of packets at it with every single option, To avoid DoSing ourselves, We first specify we want to check all flags and then we make exceptions for the options that are "Mandatory" and then drop anything else we deem suspect.
 
 ## Rule 6: Seeing Blue (Smurf Attacks)
 
