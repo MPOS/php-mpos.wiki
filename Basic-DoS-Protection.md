@@ -1,9 +1,6 @@
 # Basic DoS Protection with IPTables.
 
-To cut a long story short, I've been doing recon on pools running MPOS using various methods.
-Anyway, I have compiled what i consider to be the "Absolute Minimums" that you should apply to IPTables.
-
-You can just blindly post the code block at the bottom into your terminal, But it will be missing a few rules, I recommend having a read, Don't just copy and paste.
+To cut a long story short, I've been doing recon on pools running MPOS using various methods, and it seems a lot of people skipped the part where you set up a firewall. Anyway, I have compiled what i consider to be the "Absolute Minimums" that you should apply to IPTables. You can just blindly post the code block at the bottom into your terminal if you want to, But it will be missing a few rules, I recommend having a read, Don't just copy and paste.
                                                                                                             
 _I'll try to be really brief when i explain what they do, That guide was already pretty long ;D_
 
