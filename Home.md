@@ -13,7 +13,7 @@ PHP-MPOS is a complex set of interlinking files and programs that create a custo
 
 #### Important Security Considerations
 
-* [ Very Basic DoS Protection Using IP Tables](https://github.com/MPOS/php-mpos/wiki/Basic-DoS-Protection)
+* [Very Basic DoS Protection](https://github.com/MPOS/php-mpos/wiki/Basic-DoS-Protection)
 
 #### Specific PHP-MPOS Setup Guides
 
