@@ -441,7 +441,7 @@ This assumes your will be using port 53 for DNS and you don't want UDP for anyth
 `sudo iptables -A INPUT -p udp -j DROP`                                   
 `sudo iptables -A OUTPUT -p udp -j DROP`  
 
-You can find a more detail explanation of what these do: [HERE](https://github.com/MPOS/php-mpos/wiki/Basic-DoS-Protection)      
+You can find a more detailed explanation of what these do: [HERE](https://github.com/MPOS/php-mpos/wiki/Basic-DoS-Protection)      
 
 # Conclusion
 
