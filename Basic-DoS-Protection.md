@@ -135,7 +135,7 @@ Please note, There are rules missing that require actual reading.
 `sudo  iptables -A PORT-SCANNING j DROP`
 
 ### READ THIS
-DO NOT TRY TO LIMIT YOUR STRATUM PORT, You will CRASH your firewall.
+DO NOT TRY TO LIMIT stratum+tcp, You will CRASH your firewall.
 
 We haven't bothered with OUTPUT chains because you shouldn't be running programs you don't trust, And with that said, If you think your infected best practice is to flash a back up or start again and get it right.
 
