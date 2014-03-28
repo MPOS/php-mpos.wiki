@@ -127,3 +127,12 @@ want a server set up? you can contact me @samuel-christison@hotmail.com@
 There are plenty more rules even a basic server should have.
 
 I also do custom setups for servers that want to hide behind cloud flare effectively.
+
+### Check its working
+
+You can check how effective your rules are by running the following command:
+`iptables --list --verbose`
+
+You want to look at the `pkts` and `bytes` columns, This will show you how much traffic each rule has evaluated successfully.
+
+If i helped you mitigate a DoS attack, Send me a prize: **fad0d5602884e23fd9a044ab1870fdb6dc2c5ac4** (Cryptsy Trade Key)
