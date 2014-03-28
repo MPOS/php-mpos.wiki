@@ -125,3 +125,5 @@ DO NOT TRY TO LIMIT YOUR STRATUM PORT, You will CRASH your firewall.
 want a server set up? you can contact me @samuel-christison@hotmail.com@ 
 (Remove the leading and ending @)
 There are plenty more rules even a basic server should have.
+
+I also do custom setups for servers that want to hide behind cloud flare effectively.
