@@ -122,5 +122,6 @@ Please note, There are rules missing that require actual reading.
 ### READ THIS
 DO NOT TRY TO LIMIT YOUR STRATUM PORT, You will CRASH your firewall.
 
-want a server set up? you can contact me @samuel-christison@hotmail.com
+want a server set up? you can contact me @samuel-christison@hotmail.com@ 
+(Remove the leading and ending @)
 There are plenty more rules even a basic server should have.
