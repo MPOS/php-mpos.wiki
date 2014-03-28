@@ -30,22 +30,67 @@ _I'll give you a really brief explanation of what they do_
 
 ## Rule 3: Wow Lets just drop anything we don't like
 
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN,RST,PSH,ACK,URG NONE -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN FIN,SYN -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags SYN,RST SYN,RST -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,RST FIN,RST -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,ACK FIN -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags ACK,URG URG -j DROP`
+`sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN,RST,PSH,ACK,URG NONE -j DROP`
+`sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN FIN,SYN -j DROP`
+`sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags SYN,RST SYN,RST -j DROP`
+`sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,RST FIN,RST -j DROP`
+`sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,ACK FIN -j DROP`
+`sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags ACK,URG URG -j DROP`
 
 There's "a-lot" going here, So i will sum it up by saying, We are dropping packets from lame script kiddies, and anything else that isn't complete or compliant. No self respecting firewall should be lacking these rules by default (Yet they all are) This _should protect_ you from lame flood attacks, well at least the ones not launched by "professionals"
 
 ## Rule 3: Come in or go away, Stop knocking.
 
-`iptables -A PORT_SCANNING -p tcp --tcp-flags SYN,ACK,FIN,RST RST -m limit --limit 1/s -j RETURN`
+`sudo iptables -A PORT_SCANNING -p tcp --tcp-flags SYN,ACK,FIN,RST RST -m limit --limit 1/s -j RETURN`
 
-`iptables -A PORT-SCANNING j DROP`
+`sudo iptables -A PORT-SCANNING j DROP`
 
 We create a new chain to monitor PORT SCANNING attempts, And then DROP them all on their head if they flood us. You may want to also create a log file, But we won't do that because theirs quota considerations you need to make.
+
+## Rule 4: For you LAND Lovers (Local Area Network Denial)
+
+`sudo iptables -A INPUT -s YOURSERVERIP/32 -j DROP`
+
+This one isn't a copy and paste.
+This will protect you from Spoofed IP's pretending to be you, Although this should be caught already by the above rules its better to be safe then DoS'd
+
+## Rule 5: Ho-Ho-Ho, Wait.. Its not Christmas.. (XMAS Packets)
+
+`sudo iptables -A INPUT -p tcp --tcp-flags ALL FIN,PSH,URG -j DROP`
+
+Basically, A really cool and easy way to kill a server, Is send a whole heap of packets at it with every single option, To avoid DoSing ourselves, We first specify we want to check all falgs and then we make exceptions for the options that are "Mandatory" and then drop anything else we deem suspect.
+
+## Rule 6: Seeing Blue (Smurf Attacks)
+
+`sudo iptables -A INPUT -p icmp -m limit --limit 2/second --limit-burst 2 -j ACCEPT`
+
+OR IF YOUR NOT USING IT, DROP IT _I'll let you decide which one is right_
+You also have the option of specify _what types_ of ICMP packets you want to drop, But you can read about that somewhere.
+
+`sudo iptables -A INPUT -p icmp -j DROP`
+
+First, Go read about what ICMP is. Then scratch your head about its legitimate existence.
+Anyway, What this rule does is limits the requests to what is still a a pretty high level of 1 every 2 seconds. You don't want your server to be spammed with these.
+
+## Rule 7: The more advanced SYN filter (MODIFICATION OF OTHER RULE)
+
+Open, So you managed to get around the malformed packet filter, Good for you.
+
+`sudo iptables -A INPUT -p tcp -m state --state NEW -m limit --limit 2/second --limit-burst 2 -j ACCEPT`
+
+If your having real problems with SYN floods, Then you can use this to SEVERELY limit new connections.
+If you already added the rule at the top you need to run this before you add the above rule:
+
+`sudo iptables -D INPUT -p tcp --dport 80 -m state --state NEW -m limit --limit 50/minute --limit-burst 200 -j ACCEPT`
+
+## Rule 8: NO UDP EXCEPT DNS - UDP CAN GO CLIMB A TREE
+
+`sudo iptables -A INPUT -p udp --sport 53 -j ACCEPT`                                 
+`sudo iptables -A INPUT -p udp --dport 53 -j ACCEPT`                                   
+`sudo iptables -A OUTPUT -p udp --sport 53 -j ACCEPT`                                       
+`sudo iptables -A OUTPUT -p udp --dport 53 -j ACCEPT`                                        
+`sudo iptables -A INPUT -p udp -j DROP`                                   
+`sudo iptables -A OUTPUT -p udp -j DROP`                           
 
 
 # Other Considerations
@@ -56,19 +101,23 @@ We create a new chain to monitor PORT SCANNING attempts, And then DROP them all 
 4. This is NOT the end of your IP Tables adventure, This is just to wake you up to the idea.
 
 
+
+
+
 # TL;DR I just want to Copy and Paste.
 
+Please note, There are rules missing that require actual reading.
 
 `sudo iptables -A INPUT -p tcp --dport 80 -m state --state NEW -m limit --limit 50/minute --limit-burst 200 -j ACCEPT`
 `sudo iptables -A INPUT -m state --state RELATED,ESTABLISHED -m limit --limit 50/second --limit-burst 50 -j ACCEPT`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN,RST,PSH,ACK,URG NONE -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN FIN,SYN -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags SYN,RST SYN,RST -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,RST FIN,RST -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,ACK FIN -j DROP`
-`iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags ACK,URG URG -j DROP`
-`iptables -A PORT_SCANNING -p tcp --tcp-flags SYN,ACK,FIN,RST RST -m limit --limit 1/s -j RETURN`                 
-`iptables -A PORT-SCANNING j DROP`
+`sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN,RST,PSH,ACK,URG NONE -j DROP`
+`sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN FIN,SYN -j DROP`
+`sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags SYN,RST SYN,RST -j DROP`
+`sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,RST FIN,RST -j DROP`
+`sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,ACK FIN -j DROP`
+`sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags ACK,URG URG -j DROP`
+`sudo  iptables -A PORT_SCANNING -p tcp --tcp-flags SYN,ACK,FIN,RST RST -m limit --limit 1/s -j RETURN`                 
+`sudo  iptables -A PORT-SCANNING j DROP`
 
 ### READ THIS
 DO NOT TRY TO LIMIT YOUR STRATUM PORT, You will CRASH your firewall.
