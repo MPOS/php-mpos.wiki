@@ -11,6 +11,10 @@ PHP-MPOS is a complex set of interlinking files and programs that create a custo
 * [Upgrading MPOS](https://github.com/TheSerapher/php-mpos/wiki/Upgrading-MPOS)
 * [Setting up Your Config File] (https://github.com/TheSerapher/php-mpos/wiki/Config-Setup)
 
+#### Important Security Considerations
+
+* [ Very Basic DoS Protection Using IP Tables](https://github.com/MPOS/php-mpos/wiki/Basic-DoS-Protection)
+
 #### Specific PHP-MPOS Setup Guides
 
 * [Custom Templates](https://github.com/TheSerapher/php-mpos/wiki/Custom-Templates)
