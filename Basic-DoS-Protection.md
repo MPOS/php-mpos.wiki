@@ -122,6 +122,8 @@ Please note, There are rules missing that require actual reading.
 ### READ THIS
 DO NOT TRY TO LIMIT YOUR STRATUM PORT, You will CRASH your firewall.
 
+We haven't bothered with OUTPUT chains because you shouldn't be running programs you don't trust, And with that said, If you think your infected best practice is to flash a back up or start again and get it right.
+
 want a server set up? you can contact me @samuel-christison@hotmail.com@ 
 (Remove the leading and ending @)
 There are plenty more rules even a basic server should have.
@@ -133,6 +135,12 @@ I also do custom setups for servers that want to hide behind cloud flare effecti
 You can check how effective your rules are by running the following command:
 `iptables --list --verbose`
 
-You want to look at the `pkts` and `bytes` columns, This will show you how much traffic each rule has evaluated successfully.
+You want to look at the `pkts` and `bytes` columns, 
+This will show you how much traffic each rule has evaluated successfully.
 
+Example: (From Time of Posting)                                                                          
+`K,URG/NONE`                                                                                       
+`pkts  bytes`                                                                                        
+`18307  2900K DROP`
+ 
 If i helped you mitigate a DoS attack, Send me a prize: **fad0d5602884e23fd9a044ab1870fdb6dc2c5ac4** (Cryptsy Trade Key)
