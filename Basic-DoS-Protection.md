@@ -1,5 +1,8 @@
 # Before We Get Started
 
+Firstly, <3 Ubuntu 12.04
+You should be doing this at the end of your MPOS install.
+
 Your going to install something else really amazing, Even with the defaults both of these programs will serve you well.
 
 `sudo apt-get update`                                                                     
