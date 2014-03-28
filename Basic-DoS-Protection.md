@@ -79,7 +79,7 @@ Basically, A really cool and easy way to kill a server, Is send a whole heap of 
 `sudo iptables -A INPUT -p icmp -m limit --limit 2/second --limit-burst 2 -j ACCEPT`
 
 OR IF YOUR NOT USING IT, DROP IT _I'll let you decide which one is right_
-You also have the option of specify _what types_ of ICMP packets you want to drop, But you can read about that somewhere.
+You also have the option of specifying _what types_ of ICMP packets you want to drop, But you can read about that somewhere.
 
 `sudo iptables -A INPUT -p icmp -j DROP`
 
