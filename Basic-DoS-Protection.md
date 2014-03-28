@@ -90,6 +90,7 @@ If you already added the rule at the top you need to run this before you add the
 `sudo iptables -A INPUT -p udp -j DROP`                                   
 `sudo iptables -A OUTPUT -p udp -j DROP`                           
 
+By now you should be catching on and be able to see that this will only let UDP traffic go to your DNS Server, And we just black hole anything else. You can further lock this down by changing some BIND settings (Not covered here)
 
 # Other Considerations
 
