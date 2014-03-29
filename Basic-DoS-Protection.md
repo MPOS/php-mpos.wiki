@@ -132,7 +132,7 @@ Please note, There are rules missing that require actual reading.
 `sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,ACK FIN -j DROP`
 `sudo  iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags ACK,URG URG -j DROP`
 `sudo  iptables -A PORT_SCANNING -p tcp --tcp-flags SYN,ACK,FIN,RST RST -m limit --limit 1/s -j RETURN`                 
-`sudo  iptables -A PORT-SCANNING j DROP`
+`sudo  iptables -A PORT-SCANNING -j DROP`
 
 ### READ THIS
 DO NOT TRY TO LIMIT stratum+tcp, You will CRASH your firewall.
