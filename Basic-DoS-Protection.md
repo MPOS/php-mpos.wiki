@@ -11,7 +11,7 @@ Your going to install something else really amazing, Even with the defaults both
 
 Leave the settings as default (Unless you've changed your SSH port or similar, Then you need to do some Googlin') but make sure both processes are running
 
-`sudo service denhosts restart`                                                                       
+`sudo service denyhosts restart`                                                                       
 `sudo service fail2ban restart`
 
 Both of these programs will deal with various Authentication Failures, and ban people appropriately.
