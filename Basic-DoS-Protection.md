@@ -58,9 +58,11 @@ There's "a-lot" going here, So i will sum it up by saying, We are dropping packe
 
 ## Rule 3: Come In Or Go away, Don't Knock On My Door.
 
+`sudo iptables -N PORT_SCANNING`
+
 `sudo iptables -A PORT_SCANNING -p tcp --tcp-flags SYN,ACK,FIN,RST RST -m limit --limit 1/s -j RETURN`
 
-`sudo iptables -A PORT-SCANNING j DROP`
+`sudo iptables -A PORT_SCANNING -j DROP`
 
 We create a new chain to monitor PORT SCANNING attempts, And then DROP them all on their head if they flood us. You may want to also create a log file, But we won't do that because theirs quota considerations you need to make.
 
