@@ -380,3 +380,10 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 | Pool URL                         | Coin  | Notes |
 | -------------------------------- | ----- | ----- |
 | https://doge.1coinpool.com       | Dogecoin | PROP VARDIFF SSL 0.0% fee : Optional Donation|
+
+
+### [doge.themineshaft.org](http://doge.themineshaft.org "the MineShaft.org Dogecoin Edition")
+
+| Pool URL                         | Coin  | Notes |
+| -------------------------------- | ----- | ----- |
+| https://doge.themineshaft.org       | Dogecoin | PROP + VARDIFF + 2.0% fee |
