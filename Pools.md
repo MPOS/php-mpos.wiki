@@ -117,7 +117,8 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| http://dmd.minar.cc | Diamond Coin | 90 MHash  |  65 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
+| http://phs.minar.cc | PhilosopherStone Coin | 90 MHash  |  85 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
+| http://dmd.minar.cc | Diamond Coin | 50 MHash  |  50 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
 | http://cgb.minar.cc | CryptogenicBullion | 20 MHash  |  30 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
 | http://cin.minar.cc | Cinnamon Coin | 8 MHash | 40 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
 | http://crc.minar.cc | CraftCoin | 5 MHash | 30 | PPLNS+VARDIFF, PoW Scrypt coin |
