@@ -113,7 +113,7 @@ password  =  'testnet'
 
 You can configure how MPOS is sending mail via Swiftmailer here. Please be aware that we recommend running a local MTA as relay to your actual mail provider. Using SMTP will add the connection overhead when sending mail, that may result in very long runtimes when sending a lot of mails out.
 
-SMTP can still be used. Please configure it using the smtp options in this configuration block.
+SMTP can still be used. Please configure it using the smtp options in this configuration block. For newsletters, we added the option to enable throttle mode, which will only send 100 message per minute! Use an MTA if you have a large volume of users!
 
 Default Values:
 
@@ -126,6 +126,7 @@ smtp port          =  587
 smtp encryption    =  tls
 smtp username      =  ''
 smtp password      =  ''
+smtp throttle      =  100
 ```
 
 #### Getting Started
