@@ -43,8 +43,8 @@ Few pools propulsed by PHP-MPOS.
 
 | Pool URL | Coin | Avg. Hashrate | Notes |
 | -------- | ---- | ------------: | ----- |
-| http://pool.spaincoin.fr | SpainCoin | 30MH/s | 0% fee prop pool, secured server, support |
-| http://pool.auroracoin.fr | AuroraCoin | 5MH/s | 0% fee prop pool, secured server, support |
+| http://pool.spaincoin.fr | SpainCoin | 5MH/s | 0% fee prop pool, secured server, support |
+| http://pool.auroracoin.fr | AuroraCoin | 100MH/s | 0% fee prop pool, secured server, support |
 
 ### doge.AXPool.net
 
