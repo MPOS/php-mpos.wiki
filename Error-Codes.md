@@ -216,8 +216,11 @@ Wallet does not have required funds to meet payout demands when cronjob is run.
 #### Fix
 
 *Insure the wallet "" is your main wallet receiving the funds from stratum-mining.
+
 *Check Wallet Information in Admin panel to insure that the wallet funds are there and its reading from daemon.
+
 *Confirm that there isnt something strange going on with payment settings
+
 *Check that the users credits are not abnormal or extremely large.
 
 ## `E0081` Failed to insert new block into database
