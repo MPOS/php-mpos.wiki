@@ -38,6 +38,24 @@ If a rollover is found, the fix is to run an update on the blocks table to mark 
 
 There is no way for MPOS to auto-fix rolled over shares table since it would remove the ability for this and other error detection systems.
 
+## `E0079` Wallet does not cover payout
+
+####  Message
+
+```
+E0079:  You have exceeded the pools configured CC warning threshold. Please initiate a transfer! 
+```
+
+#### Explanation
+
+Wallet does not have required funds to meet payout demands when cronjob is run.
+
+#### Fix
+
+*Insure the wallet "" is your main wallet receiving the funds from stratum-mining.
+*Check Wallet Information in Admin panel to insure that the wallet funds are there and its reading from daemon.
+*Confirm that there isnt something strange going on with payment settings
+*Check that the users credits are not abnormal or extremely large.
 
 ## `E0002` Upstream shares not found
 
