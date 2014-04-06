@@ -206,7 +206,7 @@ Keep in mind: This is a workaround for an issue upstream. It does the trick and 
 ####  Message
 
 ```
-E0079:  You have exceeded the pools configured CC warning threshold. Please initiate a transfer! 
+E0079:  You have exceeded the pools configured COINS warning threshold. Please initiate a transfer! 
 ```
 
 #### Explanation
