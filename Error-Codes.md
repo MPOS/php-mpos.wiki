@@ -10,6 +10,7 @@ Here is an overview of the most common error codes and possible fixes.
 * [E0015](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0015-potential-double-payout-detected)
 * [E0062](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0062-block-has-no-share_id-not-running-payouts)
 * [E0078](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0078-rpc-method-did-not-return-200-ok)
+* [E0079](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0079-wallet-does-not-cover-payout)
 * [E0081](https://github.com/MPOS/php-mpos/wiki/Error-Codes#wiki-e0081-failed-to-insert-new-block-into-database)
 
 ## `E0001` Out of Order Share detection
@@ -37,25 +38,6 @@ This is not a fatal error yet unless the shares ID column rolled over. `findbloc
 If a rollover is found, the fix is to run an update on the blocks table to mark all blocks with valid `share_id` fields to a `share_id` of `1`. That way the cron will skip the `E0001` detection and continue to run with the rolled over share_ids. The round boundaries might be wrong, so a possible solution would be to assign a share manually with the highest non-rolled over share_id. That way the round should be calculated properly.
 
 There is no way for MPOS to auto-fix rolled over shares table since it would remove the ability for this and other error detection systems.
-
-## `E0079` Wallet does not cover payout
-
-####  Message
-
-```
-E0079:  You have exceeded the pools configured CC warning threshold. Please initiate a transfer! 
-```
-
-#### Explanation
-
-Wallet does not have required funds to meet payout demands when cronjob is run.
-
-#### Fix
-
-*Insure the wallet "" is your main wallet receiving the funds from stratum-mining.
-*Check Wallet Information in Admin panel to insure that the wallet funds are there and its reading from daemon.
-*Confirm that there isnt something strange going on with payment settings
-*Check that the users credits are not abnormal or extremely large.
 
 ## `E0002` Upstream shares not found
 
@@ -218,6 +200,25 @@ This is caused by the RPC service not accepting the `sendtoaddress` call for a p
 **Workaround**: Please check your coind transactions for the payout that you can find in the payouts logfile. You can use the supplied `scripts/validate_payouts.php` script to find any missing records in your `coind`. Please double check those, the script is not 100% perfect and may sometimes not pick up a transaction when it should. If you are missing that users payout that caused the error, manually trigger a `sendtoaddress` call from the wallet to pay them out, then force a cron run to restart the payout process.
 
 Keep in mind: This is a workaround for an issue upstream. It does the trick and protects pool operators from double payouts.
+
+## `E0079` Wallet does not cover payout
+
+####  Message
+
+```
+E0079:  You have exceeded the pools configured CC warning threshold. Please initiate a transfer! 
+```
+
+#### Explanation
+
+Wallet does not have required funds to meet payout demands when cronjob is run.
+
+#### Fix
+
+*Insure the wallet "" is your main wallet receiving the funds from stratum-mining.
+*Check Wallet Information in Admin panel to insure that the wallet funds are there and its reading from daemon.
+*Confirm that there isnt something strange going on with payment settings
+*Check that the users credits are not abnormal or extremely large.
 
 ## `E0081` Failed to insert new block into database
 
