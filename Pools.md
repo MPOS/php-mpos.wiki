@@ -15,7 +15,7 @@ Lifeforce.info is powered by MPOS.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| http://emc2.lifeforce.info | Einsteinium  | 500 mh/s | 400 | |
+| http://emc2.lifeforce.info | Einsteinium  | 500 mh/s | 400 | PROP + VARDIFF + 0.5% Fee |
 | -------- | ---- | ------------: | -----------------: | ----- |
  
 IRC : #lifeforce
