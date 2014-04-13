@@ -67,6 +67,7 @@ cd litecoin/src
 # Compile litecoind
 make -f makefile.unix USE_UPNP=-
 # Strip debug symbols to reduce size
+strip litecoind
 # Copy to system path
 sudo cp litecoind /usr/bin
 ```
