@@ -2,10 +2,8 @@
 
 When I started developing MPOS I wanted to make sure that pool operators have complete freedom over the template used on the front end. I could say this was the main reason, but to be honest: I am really bad with web design. Since I am unable to work on projects that combine PHP and HTML code, I used an old framework of mine that is using Smarty Templates. It turned out to work really well when migrating the old mmcfe theme over, I decided to stick with it.
 
-Adding your own custom templates to MPOS is pretty easy and can be done in two ways: file based templates or SQL based templates.
-
 # File based templates
-Creating your own template, or just copying the original one and customize it, is pretty straight forward:
+Creating your own template, or just copying the original one and customise it, is pretty straight forward:
 
 1. Create folders for your template in `site_assets` and `templates`
 2. Create a master template file
@@ -37,14 +35,6 @@ It is now time to add the theme and make any required modifications to each page
 
 # Finish
 You can visit the site and switch to the new theme using the theme dropdown in the admin settings panel. To view any errors it is recommended to enable PHP errors or view the apache2 or nginx error logs
-
-# SQL based templates
-
-Even though supported via GUI, these should only be used for very minor changes in templates. We have had issues in the past with templates not being parsed properly when read from the database. Changing a few lines here and there won't break anything, but for real template work you should consider using the file based template method!
-
-Thanks to a very active community member, MPOS is now supporting SQL based templates! You can simply change default templates supplied by MPOS through the administration panel. The file based version is displayed in the bottom text area and can be copied into the custom template box.
-
-Ensure you activate your SQL template before closing the page. It will not change unless you activated your new content!
 
 # Summary
 
