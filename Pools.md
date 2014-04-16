@@ -84,6 +84,15 @@ AllPoolz.com is powered by MPOS.
 | http://mnt.allpoolz.com | MintCoin | var | var | |
 | http://sun.allpoolz.com | SunCoin | var | var | |
 
+### [Suremine.com](http://www.suremine.com)
+
+Suremine: we run a secure enterprise grade mining pool for crypto currencies, powered by MPOS.
+
+| Pool URL | Coin | Notes |
+| -------- | ---- | -----------------: |
+| https://pot.suremine.com | PotCoin  | Secured Servers, DDOS Protection, 24/7 Support |
+| https://rdd.suremine.com | ReddCoin  | Secured Servers, DDOS Protection, 24/7 Support |
+| https://vtc.suremine.com | VertCoin  | Secured Servers, DDOS Protection, 24/7 Support |
 
 ### pool.shillingcoins.org
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
