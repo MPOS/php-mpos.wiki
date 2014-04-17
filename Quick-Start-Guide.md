@@ -516,7 +516,7 @@ sudo vi /etc/fstab
 
 Add the following line to the end of the file
 
-/swapfile1 swap swap defaults 0 0
+/swapfile swap swap defaults 0 0
 ```
 
 Remember to set VMware to bridge your adapter so that your server will show up on the local network.
