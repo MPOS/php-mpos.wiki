@@ -217,7 +217,7 @@ Small Time Miners are running various stratum only pools for different coins.
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://magic.port-x.de/ | LTC | 0.5 Mhs | 2 | Prop |
 
-### Coinz
+### Coinz.pw
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
