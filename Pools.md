@@ -414,3 +414,15 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 | Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
 | -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
 | http://ltc.jellymine.com | Litecoin | Var   | Var| PROP + VARDIFF + 1% Fee  |
+
+### [SuchPool](http://www.suchpool.pw)
+Big Pool Cluster, Load balanced NOMP stratums with Vardiff, specialized in X11 coins
+
+| Pool URL                         | Coin  | Notes |
+| -------------------------------- | ----- | ----- |
+| http://dark.suchpool.pw       | Darkcoin | Prop 1% fee |
+| http://hiro.suchpool.pw       | Hirocoin | Prop 1% fee |
+| http://lgc.suchpool.pw       | Logicoin | Prop 1% fee |
+| http://myriad.suchpool.pw       | Myriadcoin | Prop 1% fee |
+.. and a lot more! Multipools in development.
+
