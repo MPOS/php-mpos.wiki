@@ -43,7 +43,7 @@ These steps are all performed in the folder which contains CHANGELOG.md.
 
 #### Clean Install
 
-A direct clone on the next branch can perform this by calling:
+A direct clone on the master branch can perform this by calling:
 
 ```
 git reset --hard HEAD
@@ -55,7 +55,7 @@ This will destroy all local file changes. However new files created, such as a c
 
 #### Upgrade
 
-A direct clone on the next branch can perform this by calling:
+A direct clone on the master branch can perform this by calling:
 
 ```
 git stash
@@ -65,7 +65,7 @@ git pull
 This saves any local changes made into the local stash then pulls and applies upgrades similar to a clean install. However if the update is found to be faulty, the previous version of the files can be restored by calling:
 
 ```
-git stash pop
+git stash apply
 ```
 
 #### SQL Upgrades
