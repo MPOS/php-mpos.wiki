@@ -9,6 +9,17 @@ tested it on various coins.
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 
+### [bitpool.in](http://bitpool.in)
+
+Bitpool.in is powered by MPOS.
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| stratum+tcp://ltc.bitpool.in:3333 | LiteCoin  | var | var | |
+| -------- | ---- | ------------: | -----------------: | ----- |
+Bitpool is a growing Pool with 0.01% fees and will support other coins in the near future. 
+IRC : #bitpool_ltc
+
 ### [lifeforce.info](http://lifeforce.info)
 
 Lifeforce.info is powered by MPOS.
