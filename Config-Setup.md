@@ -315,6 +315,19 @@ block_bonus  =  0
 **block_bonus**
 * This bonus is paid by the pool operator, not from the block!
 
+#### Pool Bonus
+
+Payout a general bonus to all your miners. By default, this is based on their payouts and will pay out an additional percentage to their income. This will be covered from your liquid assets! As a payout time, you can either chose payout or block. Block will payout the same percentage based on the block value to all miners! So setting this to 1% on a 50 block reward pays 5 coins per user from your liquid assets! Payout based bonuses only pay a bonus total to the block values percentage.
+
+
+Default Values:
+
+```
+pool_bonus       =  0  
+pool_bonus_type  =  payout
+```
+
+
 #### Payout System
 
 This will modify some templates and activate the appropriate crons. Only ONE payout system at a time is supported!
