@@ -46,7 +46,24 @@ sudo apt-get install git
 sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev mysql-server
 ```
 
+I have organized all the dependencies you will need here at the beginning of the guide, so that they may be put out of the way right away.
+
+For python-stratum
+```
+sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
+sudo easy_install -U distribute
+```
+
+For MPOS:
+
+```
+sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json libapache2-mod-php5
+sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
+```
+
 # Litecoind
+
+**Note: Litecoin is only used as an example, as it should guarantee a working MPOS, please, replace litecoind with the coin of your choice.**
 
 ## Download
 
@@ -73,6 +90,8 @@ sudo cp litecoind /usr/bin
 ```
 
 # Test Network
+
+**Again, this is not necessary for a real MPOS pool. Testing MPOS on the testnet of your coin is suggested**
 
 Now that we have a working executable we can fetch the testnet for Litecoin from Github:
 
@@ -188,6 +207,8 @@ That covers the download. Lets go ahead and prepare the software!
 ## Installation
 
 We need to install `litecoin_scrypt` and `stratum`:
+
+**NOTE: A new stratum has been created, named NOMP, if you would like to use this instead of stratum-mining, please follow [this link](https://github.com/zone117x/node-open-mining-portal/wiki/Setting-up-NOMP-for-MPOS-usage). Either one will work**
 
 ```
 cd stratum-mining
