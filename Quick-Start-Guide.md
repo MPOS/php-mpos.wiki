@@ -182,6 +182,8 @@ You should now be mining!
 
 Stratum Mining is a software which supports all PoW and PoS coins including Litecoin, Bitcoin, PPcoin and Novacoin.This is rather easy to implement so here a quick start guide if you wish to try it out. `MPOS` does support stratum, For VARDIFF support MPOS must be set to match the initial pool target in the `stratum-mining` config file. 
 
+**NOTE: A new stratum has been created, named NOMP, if you would like to use this instead of stratum-mining, please follow [this link](https://github.com/zone117x/node-open-mining-portal/wiki/Setting-up-NOMP-for-MPOS-usage). Either one will work. NOMP supports x11, quark, scrypt, sha, and more. NOMP is written in node.js**
+
 ## Requirements
 
 First we need to install some packages required to run `stratum-mining`:
@@ -208,7 +210,7 @@ That covers the download. Lets go ahead and prepare the software!
 
 We need to install `litecoin_scrypt` and `stratum`:
 
-**NOTE: A new stratum has been created, named NOMP, if you would like to use this instead of stratum-mining, please follow [this link](https://github.com/zone117x/node-open-mining-portal/wiki/Setting-up-NOMP-for-MPOS-usage). Either one will work**
+
 
 ```
 cd stratum-mining
