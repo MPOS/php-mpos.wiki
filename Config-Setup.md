@@ -30,7 +30,7 @@ The *_PATH defines are now located in bootstrap.php, in the includes folder.
 
 #### Algorithm
 
-Underlying coin algorithm that you are mining on. Set this to whatever your coin needs, sha256d or scrypt.
+Underlying coin algorithm that you are mining on. Set this to whatever your coin needs, sha256d, scrypt, scryptn or x11.
 
 Default Values:
 
@@ -39,7 +39,10 @@ algorithm    =    'scrypt'
 ```
 
 **algorithm**
-* SHA coins like Bitcoin or Scrypt based coins like Litecoin
+* sha256d: Bitcoin and similar ones.
+* scrypt: Litecoin and most of the all-coins.
+* scryptn: Vertcoin and similar ones.
+* x11: Darkcoin and similar ones.
 
 #### Getbalance API Calls
 
