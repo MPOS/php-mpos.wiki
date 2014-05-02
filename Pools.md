@@ -12,13 +12,12 @@ then.
 
 ### [fastminer.org](http://fastminer.cloudapp.net)
 
-Bitpool.in is powered by MPOS.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
 | stratum+tcp://fastminer.cloudapp.net:3333 | Isracoin | var | var | |
 | -------- | ---- | ------------: | -----------------: | ----- |
-Fastminer is a growing Pool with 0.00% fees and will support other coins in the near future. 
+Fastminer is a Windows Azure Cloud Hosted Mining Pool, more coins in the near future. 
 
 ### [fastminer.org](http://fastminer.cloudapp.net)
 
