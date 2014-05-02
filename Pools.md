@@ -18,10 +18,9 @@ then.
 | stratum+tcp://fastminer.cloudapp.net:3333 | Isracoin | var | var | |
 | -------- | ---- | ------------: | -----------------: | ----- |
 Fastminer is a Windows Azure Cloud Hosted Mining Pool, more coins in the near future. 
-
-### [fastminer.org](http://fastminer.cloudapp.net)
-
 Fastminer.org is powered by MPOS.
+
+### [bitpool.in](http://bitpoo.in)
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
