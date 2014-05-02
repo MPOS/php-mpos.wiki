@@ -8,10 +8,21 @@ tested it on various coins.
 
 These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
+then.
 
-### [bitpool.in](http://bitpool.in)
+### [fastminer.org](http://fastminer.cloudapp.net)
 
 Bitpool.in is powered by MPOS.
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| stratum+tcp://fastminer.cloudapp.net:3333 | Isracoin | var | var | |
+| -------- | ---- | ------------: | -----------------: | ----- |
+Fastminer is a growing Pool with 0.00% fees and will support other coins in the near future. 
+
+### [fastminer.org](http://fastminer.cloudapp.net)
+
+Fastminer.org is powered by MPOS.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
