@@ -15,8 +15,8 @@ then.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://doge.hashrate.eu:3004 | Dogecoin | var | var | |
-| stratum+tcp://dark.hashrate.eu:3004 | Darkcoin | var | var | |
+| stratum+tcp://doge.hashrate.eu:3004 | Dogecoin | 30Mhash | var | |
+| stratum+tcp://dark.hashrate.eu:3004 | Darkcoin | 100Mhash | var | |
 Dedicated server
 backend -NOMP, stratum-mining
 
