@@ -10,6 +10,17 @@ These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 then.
 
+### [hashrate.eu](http://hashrate.eu)
+
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| stratum+tcp://doge.hashrate.eu:3004 | Dogecoin | var | var | |
+| stratum+tcp://dark.hashrate.eu:3004 | Darkcoin | var | var | |
+Dedicated server
+backend -NOMP, stratum-mining
+
+
 ### [fastminer.org](http://fastminer.cloudapp.net)
 
 
