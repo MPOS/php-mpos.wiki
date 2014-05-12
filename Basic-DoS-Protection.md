@@ -56,7 +56,7 @@ _I'll try to be really brief when i explain what they do, That guide was already
 
 There's "a-lot" going here, So i will sum it up by saying, We are dropping packets from lame script kiddies, and anything else that isn't complete or compliant. No self respecting firewall should be lacking these rules by default (Yet they all are) This _should protect_ you from lame flood attacks, well at least the ones not launched by "professionals"
 
-## Rule 3: Come In Or Go away, Don't Knock On My Door.
+## Rule 4: Come In Or Go away, Don't Knock On My Door.
 
 `sudo iptables -N PORT_SCANNING`
 
@@ -66,20 +66,20 @@ There's "a-lot" going here, So i will sum it up by saying, We are dropping packe
 
 We create a new chain to monitor PORT SCANNING attempts, And then DROP them all on their head if they flood us. You may want to also create a log file, But we won't do that because theirs quota considerations you need to make.
 
-## Rule 4: For You LAND Lovers Argghh!(Local Area Network Denial)
+## Rule 5: For You LAND Lovers Argghh!(Local Area Network Denial)
 
 `sudo iptables -A INPUT -s YOURSERVERIP/32 -j DROP`
 
 This one isn't a copy and paste.
 This will protect you from Spoofed IP's pretending to be you, Although this should be caught already by the above rules its better to be safe then DoS'd
 
-## Rule 5: Ho-Ho-Ho, Wait.. Its Not Christmas.. (XMAS Packets)
+## Rule 6: Ho-Ho-Ho, Wait.. Its Not Christmas.. (XMAS Packets)
 
 `sudo iptables -A INPUT -p tcp --tcp-flags ALL FIN,PSH,URG -j DROP`
 
 Basically, A really cool and easy way to kill a server, Is send a whole heap of packets at it with every single option, To avoid DoSing ourselves, We first specify we want to check all flags and then we make exceptions for the options that are "Mandatory" and then drop anything else we deem suspect.
 
-## Rule 6: OMG The Servers Seeing Blue (Smurf Attacks)
+## Rule 7: OMG The Servers Seeing Blue (Smurf Attacks)
 
 `sudo iptables -A INPUT -p icmp -m limit --limit 2/second --limit-burst 2 -j ACCEPT`
 
@@ -91,7 +91,7 @@ You also have the option of specifying _what types_ of ICMP packets you want to 
 First, Go read about what ICMP is. Then scratch your head about its legitimate existence.
 Anyway, What this rule does is limits the requests to what is still a a pretty high level of 1 every 2 seconds. You don't want your server to be spammed with these.
 
-## Rule 7: The More Advanced SYN Filter (Mod of top rule)
+## Rule 8: The More Advanced SYN Filter (Mod of top rule)
 
 Open, So you managed to get around the malformed packet filter, Good for you.
 
@@ -102,7 +102,7 @@ If you already added the rule at the top you need to run this before you add the
 
 `sudo iptables -D INPUT -p tcp --dport 80 -m state --state NEW -m limit --limit 50/minute --limit-burst 200 -j ACCEPT`
 
-## Rule 8: NO UDP EXCEPT DNS - UDP CAN GO CLIMB A TREE
+## Rule 9: NO UDP EXCEPT DNS - UDP CAN GO CLIMB A TREE
 
 `sudo iptables -A INPUT -p udp --sport 53 -j ACCEPT`                                 
 `sudo iptables -A INPUT -p udp --dport 53 -j ACCEPT`                                   
