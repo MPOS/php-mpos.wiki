@@ -207,7 +207,7 @@ max  = 250
 **max**
 * Maximum amount a user can request automatic payout for
 
-#### Manual Payout Threshold
+#### Minimum Manual Payout Threshold
 
 These value defines the min manual payout that can be entered by a user.
 
@@ -215,6 +215,16 @@ Default Values:
 
 ```
 1
+```
+
+#### Maxmimum Manual Payout Threshold
+
+These value defines the min max payout that can be entered by a user.
+
+Default Values:
+
+```
+20000
 ```
 
 #### Donation Thresholds
