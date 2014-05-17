@@ -217,7 +217,7 @@ Default Values:
 1
 ```
 
-#### Maxmimum Manual Payout Threshold
+#### Maximum Coins per Payout
 
 These value defines the max payout that can be entered by a user. This should be set to
 the value, Coin Daemon can handle as max for one Transaction to a single user.
