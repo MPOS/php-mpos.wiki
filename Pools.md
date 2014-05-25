@@ -10,6 +10,10 @@ These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 then.
 
+
+### [multicoinpool.net](http://multicoinpool.net)
+
+
 ### [hashrate.eu](http://hashrate.eu)
 
 
