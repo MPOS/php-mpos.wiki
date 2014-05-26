@@ -343,14 +343,14 @@ sudo mysql -p mpos < sql/000_base_structure.sql
 First, give proper permissions to our compiled templates and caching folder. This example shows the procedure in *Ubuntu*, other distributions may vary (*apache* in *CentOS*, *httpd* in others). Ensure to give the service user access that will be executing the scripts!
 
 ```
-sudo chown -R www-data public/templates/compile public/templates/cache logs
+sudo chown -R www-data templates/compile templates/cache logs
 ```
 
 ### Main Configuration
 We need to configure the project to work on our newly installed server:
 
 ```
-sudo cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
+sudo cp include/config/global.inc.dist.php include/config/global.inc.php
 ```
 
 Now edit the configuration file and adjust the settings to match your database and litecoin RPC Client:
@@ -515,8 +515,8 @@ cd MPOS
 sudo git checkout master
 mysql -u -p -e "create database mpos"
 mysql -u -p mpos < sql/000_base_structure.sql
-sudo chown -R www-data public/templates/compile public/templates/cache
-sudo cp public/include/config/global.inc.dist.php public/include/config/global.inc.php
+sudo chown -R www-data templates/compile templates/cache
+sudo cp include/config/global.inc.dist.php include/config/global.inc.php
 ```
 # Helpful Hints
 
