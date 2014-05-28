@@ -12,6 +12,10 @@ This is used in the version check to ensure you run the latest version of the co
 
 Unless disabled will perform a simple check on your config and display the results for logged in admins.
 
+#### Check for valid Wallet Address
+
+Enables/Disables Registration with Wallet Address
+
 #### Defines & salts
 
 Debug is the debug level to run the application at, 0 for disabled - 5 for most verbose.
