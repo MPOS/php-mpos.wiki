@@ -666,65 +666,6 @@ By default, we will use the security settings from the dist config
 
 If you want to apply your own settings you should create a new copy of the security dist config without the 'dist,' as it will override the values automatically.
 
-#### Strict Mode
-
-Extra security options that can help protect against a few different types of attacks.
-
-Default Values:
-
-```
-strict                           =  true
-strict__https_only               =  false
-strict__mysql_filter             =  true
-strict__verify_client            =  true
-strict__verify_client_ip         =  true
-strict__verify_client_useragent  =  true
-strict__verify_client_sessionid  =  true
-strict__verify_client_fails      =  0
-strict__verify_server            =  false
-strict__bind_protocol            =  'https'
-strict__bind_host                =  ''
-strict__bind_port                =  443
-```
-
-#### Explanations
-
-**strict**
-* Whether or not to use strict mode
-
-**__https_only**
-* Requires/pushes to https
-
-**__mysql_filter**
-* Uses a mysqli shim to use php filters on all incoming data
-
-**__verify_client**
-* Verifies the client using specified settings
-
-**__verify_client_ip**
-* If the client request suddenly switches IP, trigger a failure**
-
-**__verify_client_useragent**
-* If the client request suddenly switches Useragent, trigger a failure
-
-**__verify_client_sessionid**
-* If the client request suddenly switches SessionID, trigger a failure
-
-**__verify_client_fails**
-* Maximum number of client-side inconsistencies to accept before revoking sessions
-
-**__verify_server**
-* Verifies the server is valid for this request
-
-**__bind_protocol**
-* Server validate protocol; http or https
-
-**__bind_host**
-* Server validate host; ie. your domain or subdomain
-
-**__bind_port**
-* Server validate port; 80 / 443 / something else
-
 #### Memcache Rate Limiting
 
 Because bots/angry users can just fire away at pages or f5 us to death, we can attempt to rate limit requests using Nemcache.
