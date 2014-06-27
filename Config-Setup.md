@@ -181,7 +181,7 @@ coinchoose.com
 cryptsy.com
   url       =  `http://pubapi.cryptsy.com`
   currency  =  `BTC`
-  target    =  `/api.php?method=marketdata`
+  target    =  `/api.php?method=singlemarketdata&marketid={MARKET_ID}`
 
 cryptorush.in
   url       =  `https://cryptorush.in`
