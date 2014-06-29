@@ -483,7 +483,7 @@ cd ~
 sudo apt-get update
 sudo apt-get dist-upgrade
 sudo apt-get install git
-sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev
+sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev mysql-server
 git clone git://github.com/litecoin-project/litecoin.git
 cd litecoin/src
 make -f makefile.unix USE_UPNP=-
