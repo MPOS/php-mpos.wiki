@@ -257,12 +257,12 @@ Small Time Miners are running various stratum only pools for different coins.
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://asc.coinz.pw | Asiccoin | 1-50GH/s | 1-10 workers | Prop |
-| http://bet.coinz.pw | Betacoin | 1-30GH/s | 1-10 workers | Prop |
-| http://ffc.coinz.pw | Fireflycoin | 1-15GH/s | 1-10 workers | Prop |
+| http://ffc.coinz.pw | Fireflycoin | 1-250GH/s | 1-10 workers | Prop |
 | http://fst.coinz.pw | Fastcoin | 1-5MH/s | 1-10 workers | Prop |
 | http://xjo.coinz.pw | Joulecoin | 1-40GH/s | 1-10 workers | Prop |
+| http://spc.coinz.pw | Savecoin | 1-10GH/s | 1-10 workers | Prop |
 | http://sxc.coinz.pw | Sexcoin | 5-10MH/s | 1-10 workers | Prop |
-| http://tea.coinz.pw | Teacoin | 1-10GH/s | 1-10 workers | Prop |
+| http://tak.coinz.pw | Takcoin | 1-250GH/s | 1-10 workers | Prop |
 | http://tgc.coinz.pw | Tigercoin | 1-400GH/s | 1-10 workers | Prop |
 | http://wdc.coinz.pw | Worldcoin | 1-10MH/s | 1-10 workers | Prop |
 | http://zet.coinz.pw | Zetacoin | 500-3000GH/s | 35-45 workers | Prop |
