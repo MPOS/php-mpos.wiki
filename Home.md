@@ -5,6 +5,12 @@ PHP-MPOS is a complex set of interlinking files and programs that create a custo
 You may also want to check out the NOMP project: https://github.com/zone117x/node-open-mining-portal
 It's an entire pool software written in Node.js that may also fit your needs.
 
+#### Getting Started
+
+Getting started is easy. Just follow the guide below if you're new to MPOS. From there, you'll be able to launch your own mining pool in a snap.
+
+* [Quick Start Guide](https://github.com/TheSerapher/php-mpos/wiki/Quick-Start-Guide)
+
 #### General Documentation
 
 * [API Reference](https://github.com/TheSerapher/php-mpos/wiki/API-Reference)
