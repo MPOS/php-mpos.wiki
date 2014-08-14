@@ -78,7 +78,7 @@ Clears up your tables, sends IDLE worker notifications and updates the coin pric
 
 # Sample configuration
 
-This is a sample configuration for a pool. It will disable mailing events through cron and ensure that we are not running into cron-conflicts between multiple MPOS instances by adding the subfolder parameter `-d`. Other coins can be called the same way by adding other subfolders where to store the PID files (usually `/tmp/<FOLDER>/*.pid`). To make your own MPOS configuration run your crontab by calling `crontab -e` and pasting the cronjob data you create [here](http://www.generateit.net/cron-job/) at the end of the created file. Once your file is created and saved, you can view your crontab by calling it with the `crontab -l` command.
+This is a sample configuration for a pool. It will disable mailing events through cron and ensure that we are not running into cron-conflicts between multiple MPOS instances by adding the subfolder parameter `-d`. Other coins can be called the same way by adding other subfolders where to store the PID files (usually `/tmp/<FOLDER>/*.pid`). To make your own MPOS configuration run your crontab by calling `crontab -e` and pasting the cronjob data you create [generateit.net](http://www.generateit.net/cron-job/) and [http://crontab-generator.org/](http://crontab-generator.org/) at the end of the created file. Once your file is created and saved, you can view your crontab by calling it with the `crontab -l` command.
 
 Example crontab:
 
