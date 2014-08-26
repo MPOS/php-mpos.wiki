@@ -402,18 +402,27 @@ Now with everything in place and running you can fire up a miner of your choice 
 
 ```
 minerd -o stratum+tcp://<yourserverIP>:3333 -O YourAccount.worker:WorkerPassword -t 1
+
 ```
 
 If all went well you should see this:
 
 ```
+
 minerd -o stratum+tcp://localhost:3333 -O DummyUser.test:test -t 1
+
 [2013-05-22 11:01:20] 1 miner threads started, using 'scrypt' algorithm.
+
 [...]
+
 [2013-05-22 11:01:21] thread 0: 4104 hashes, 6.38 khash/s
+
 [2013-05-22 11:01:34] thread 0: 137208 hashes, 10.85 khash/s
+
 [2013-05-22 11:01:34] accepted: 1/1 (100.00%), 10.85 khash/s (yay!!!)
+
 [2013-05-22 11:01:34] thread 0: 288 hashes, 10.66 khash/s
+
 ```
 
 Please test the same with `cgminer` or a similar tool supporting stratum on port `3333`, the default port opened by the configuration in `stratum-mining`.
@@ -428,6 +437,7 @@ For testing purposes you can also run them from command line:
 
 ```
 cd /var/www/MPOS/cronjobs
+
 ./run-crons.sh
 ```
 
@@ -448,23 +458,41 @@ You are required to secure your server, Using internal and external means. Pasti
 This assumes you will be using port 53 for DNS and you don't want UDP for anything else, And your webserver is serving on port 80, This doesn't restrict services such as SSH or FTP. You want to limit the rate your clients can connect at the door, and not rely solely on a cache to do it.
 
 ```
+
 sudo iptables -A INPUT -p tcp --dport 80 -m state --state NEW -m limit --limit 50/minute --limit-burst 200 -j ACCEPT
+
 sudo iptables -A INPUT -m state --state RELATED,ESTABLISHED -m limit --limit 50/second --limit-burst 50 -j ACCEPT
+
 sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN,RST,PSH,ACK,URG NONE -j DROP
+
 sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,SYN FIN,SYN -j DROP
+
 sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags SYN,RST SYN,RST -j DROP
+
 sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,RST FIN,RST -j DROP
+
 sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags FIN,ACK FIN -j DROP
+
 sudo iptables -A INPUT -i eth0 -p tcp -m tcp --tcp-flags ACK,URG URG -j DROP
+
 sudo iptables -A PORT_SCANNING -p tcp --tcp-flags SYN,ACK,FIN,RST RST -m limit --limit 1/s -j RETURN
+
 sudo iptables -A PORT-SCANNING j DROP
+
 sudo iptables -A INPUT -p icmp -m limit --limit 2/second --limit-burst 2 -j ACCEPT
+
 sudo iptables -A INPUT -p tcp --tcp-flags ALL FIN,PSH,URG -j DROP
+
 sudo iptables -A INPUT -p udp --sport 53 -j ACCEPT
+
 sudo iptables -A INPUT -p udp --dport 53 -j ACCEPT
+
 sudo iptables -A OUTPUT -p udp --sport 53 -j ACCEPT
+
 sudo iptables -A OUTPUT -p udp --dport 53 -j ACCEPT
+
 sudo iptables -A INPUT -p udp -j DROP                                
+
 sudo iptables -A OUTPUT -p udp -j DROP
 ```
 
@@ -480,45 +508,85 @@ Follow these instructions to perform this entire setup, minus the file configura
 
 ```
 cd ~
+
 sudo apt-get update
+
 sudo apt-get dist-upgrade
+
 sudo apt-get install git
+
 sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev mysql-server
+
 git clone git://github.com/litecoin-project/litecoin.git
+
 cd litecoin/src
+
 make -f makefile.unix USE_UPNP=-
+
 sudo cp litecoind /usr/bin
+
 cd ~
+
 git clone git://github.com/xrobau/litecoin-testnet-box.git
+
 cd litecoin-testnet-box
+
 cd ~
+
 sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson
+
 easy_install -U distribute
+
 git clone https://github.com/Tydus/litecoin_scrypt.git
+
 git clone https://github.com/ahmedbodi/stratum-mining.git
+
 git clone https://github.com/ahmedbodi/stratum.git
+
 cd stratum-mining
+
 git submodule init
+
 git submodule update
+
 cd externals/litecoin_scrypt
+
 sudo python setup.py install
+
 cd ~
+
 cd stratum-mining/externals/stratum
+
 sudo python setup.py install
+
 cd ~
+
 cp stratum-mining/conf/config_sample.py stratum-mining/conf/config.py
+
 sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl
+
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
+
 cd ..
+
 cd ..
+
 cd var/www
+
 sudo git clone git://github.com/MPOS/php-mpos.git MPOS
+
 cd MPOS
+
 sudo git checkout master
+
 mysql -u -p -e "create database mpos"
+
 mysql -u -p mpos < sql/000_base_structure.sql
+
 sudo chown -R www-data templates/compile templates/cache
+
 sudo cp include/config/global.inc.dist.php include/config/global.inc.php
+
 ```
 # Helpful Hints
 
@@ -528,15 +596,20 @@ Or you can create a pagefile if more RAM is not available by using these command
 
 ```
 sudo dd if=/dev/zero of=/swapfile bs=1024 count=2048k
+
 sudo mkswap /swapfile
+
 sudo chown root:root /swapfile
+
 sudo chmod 0600 /swapfile
+
 sudo swapon /swapfile
 ```
 
 This is temporary unless you add the file to your fstab.
 
 ```
+
 sudo vi /etc/fstab
 
 Add the following line to the end of the file
@@ -552,11 +625,17 @@ If easy_install doesn't work then run these additional lines first.
 
 ```
 cd ~
+
 sudo rm /usr/bin/easy_install*
+
 sudo rm /usr/local/bin/easy_install*
+
 curl -O http://python-distribute.org/distribute_setup.py
+
 sudo python distribute_setup.py
+
 sudo rm distribute_setup.py
+
 ```
 
 This will compile and install two libraries that are required to run `stratum-mining`. If running the git commands does not pull the git subfiles the first time, try deleting the stratum-mining folder and downloading it again.
