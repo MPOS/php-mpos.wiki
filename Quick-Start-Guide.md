@@ -184,6 +184,8 @@ Stratum Mining is a software which supports all PoW and PoS coins including Lite
 
 **NOTE: A new stratum has been created, named NOMP, if you would like to use this instead of stratum-mining, please follow [this link](https://github.com/zone117x/node-open-mining-portal/wiki/Setting-up-NOMP-for-MPOS-usage). Either one will work. NOMP supports x11, quark, scrypt, sha, and more. NOMP is written in node.js**
 
+**NOTE2: Yet another stratum server alternative called [CoiniumServ](https://github.com/CoiniumServ/CoiniumServ/) exists which can run on any platform (Windows, Linux and MacOS) and supports [many algorithms](https://github.com/CoiniumServ/CoiniumServ#hashing-algorithms). Check project's documentation wiki for [setup & configuration guides](https://github.com/CoiniumServ/CoiniumServ/wiki).
+
 ## Requirements
 
 First we need to install some packages required to run `stratum-mining`:
