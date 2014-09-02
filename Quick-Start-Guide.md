@@ -178,13 +178,18 @@ cgminer.exe --scrypt -o http://yourip:19334 -u -p
 You should now be mining!
 
 
-# Stratum Mining
+# Stratum Mining Server Software
 
+There exists many stratum mining server software alternatives which you have to choose one from and configure MPOS to work with;
+
+**Stratum Mining**
 Stratum Mining is a software which supports all PoW and PoS coins including Litecoin, Bitcoin, PPcoin and Novacoin.This is rather easy to implement so here a quick start guide if you wish to try it out. `MPOS` does support stratum, For VARDIFF support MPOS must be set to match the initial pool target in the `stratum-mining` config file. 
 
-**NOTE: A new stratum has been created, named NOMP, if you would like to use this instead of stratum-mining, please follow [this link](https://github.com/zone117x/node-open-mining-portal/wiki/Setting-up-NOMP-for-MPOS-usage). Either one will work. NOMP supports x11, quark, scrypt, sha, and more. NOMP is written in node.js**
+**NOMP**
+NOTE: A new stratum has been created, named NOMP, if you would like to use this instead of stratum-mining, please follow [this link](https://github.com/zone117x/node-open-mining-portal/wiki/Setting-up-NOMP-for-MPOS-usage). Either one will work. NOMP supports x11, quark, scrypt, sha, and more. NOMP is written in node.js
 
-**NOTE2: Yet another stratum server alternative called [CoiniumServ](https://github.com/CoiniumServ/CoiniumServ/) exists which can run on any platform (Windows, Linux and MacOS) and supports [many algorithms](https://github.com/CoiniumServ/CoiniumServ#hashing-algorithms). Check project's documentation wiki for [setup & configuration guides](https://github.com/CoiniumServ/CoiniumServ/wiki).
+**CoiniumServ**
+NOTE2: Yet another stratum server alternative called [CoiniumServ](https://github.com/CoiniumServ/CoiniumServ/) exists which can run on any platform (Windows, Linux and MacOS) and supports [many algorithms](https://github.com/CoiniumServ/CoiniumServ#hashing-algorithms). Check project's documentation wiki for [setup & configuration guides](https://github.com/CoiniumServ/CoiniumServ/wiki).
 
 ## Requirements
 
