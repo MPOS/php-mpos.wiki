@@ -183,6 +183,7 @@ You should now be mining!
 There exists many stratum mining server software alternatives which you have to choose one from and configure MPOS to work with;
 
 **Stratum Mining**
+
 Stratum Mining is a software which supports all PoW and PoS coins including Litecoin, Bitcoin, PPcoin and Novacoin.This is rather easy to implement so here a quick start guide if you wish to try it out. `MPOS` does support stratum, For VARDIFF support MPOS must be set to match the initial pool target in the `stratum-mining` config file. 
 
 **NOMP**
