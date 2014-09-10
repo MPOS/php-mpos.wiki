@@ -25,7 +25,7 @@ Dedicated server
 backend -NOMP, stratum-mining
 
 
-### [fastminer.org](http://fastminer.cloudapp.net)
+### [fastminer.org](http://fastminer.org)
 
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
