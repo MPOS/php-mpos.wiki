@@ -11,6 +11,9 @@ as of this writing and may have changed since then.
 then.
 
 
+### [pool.bitquark.info](http://pool.bitquark.info)
+
+
 ### [multicoinpool.net](http://multicoinpool.net)
 
 
