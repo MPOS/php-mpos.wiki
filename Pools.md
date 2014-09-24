@@ -12,7 +12,10 @@ then.
 
 
 ### [pool.bitquark.info](http://pool.bitquark.info)
-
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | -----------------: | ----- |
+| stratum+tcp://stratum.bitquark.info:6010 | BitQuark | 40Mhash | var | |
+*Dedicated server
 
 ### [multicoinpool.net](http://multicoinpool.net)
 
