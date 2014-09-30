@@ -263,16 +263,14 @@ Small Time Miners are running various stratum only pools for different coins.
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://asc.coinz.pw | Asiccoin (ASC) | 1-1000GH/s | 1-10 workers | Prop |
-| http://ffc.coinz.pw | Fireflycoin (FFC) | 1-250GH/s | 1-10 workers | Prop |
-| http://fst.coinz.pw | Fastcoin (FST) | 1-5MH/s | 1-10 workers | Prop |
-| http://frc.coinz.pw | Freicoin (FRC) | 1-40GH/s | 1-10 workers | Prop |
-| http://ifc.coinz.pw | Infinitecoin (IFC) | 1-5MH/s | 1-10 workers | Prop |
-| http://xjo.coinz.pw | Joulecoin (XJO) | 1-40GH/s | 1-10 workers | Prop |
-| http://ppc.coinz.pw | Peercoin (PPC) | 500-2000GH/s | 1-10 workers | Prop |
-| http://sxc.coinz.pw | Sexcoin (SXC) | 5-20MH/s | 1-10 workers | Prop |
+| http://ffc.coinz.pw | Fireflycoin (FFC) | 1-1000GH/s | 1-10 workers | Prop |
+| http://fst.coinz.pw | Fastcoin (FST) | 1-100MH/s | 1-10 workers | Prop |
+| http://frc.coinz.pw | Freicoin (FRC) | 1-250GH/s | 1-10 workers | Prop |
+| http://xjo.coinz.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers | Prop |
+| http://ppc.coinz.pw | Peercoin (PPC) | 1-1000GH/s | 1-10 workers | Prop |
+| http://sxc.coinz.pw | Sexcoin (SXC) | 1-100MH/s | 1-10 workers | Prop |
 | http://tak.coinz.pw | Takcoin (TAK) | 1-1000GH/s | 1-10 workers | Prop |
-| http://tgc.coinz.pw | Tigercoin (TGC) | 1-400GH/s | 1-10 workers | Prop |
-| http://wdc.coinz.pw | Worldcoin (WDC) | 1-10MH/s | 1-10 workers | Prop |
+| http://tgc.coinz.pw | Tigercoin (TGC) | 1-500GH/s | 1-10 workers | Prop |
 | http://zet.coinz.pw | Zetacoin (ZET) | 200-3000GH/s | 20-40 workers | Prop |
 
 ### ckoeber
