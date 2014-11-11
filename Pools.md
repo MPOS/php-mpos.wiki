@@ -452,13 +452,6 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 | -------------------------------- | ----- | ----- |
 | https://doge.themineshaft.org       | Dogecoin | PROP + VARDIFF + 2.0% fee |
 
-### [JellyMine](http://ltc.jellymine.com "JellyMine")
-
-| Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
-| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
-| http://ltc.jellymine.com | Litecoin | Var   | Var| PROP + VARDIFF + 1% Fee  |
-| http://drk.jellymine.com | Darkcoin | Var   | Var| PROP + VARDIFF + 1% Fee  |
-
 ### [SuchPool.pw](http://www.suchpool.pw)
 Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP Stratums with Vardiff.
 
