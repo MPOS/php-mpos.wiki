@@ -19,6 +19,10 @@ then.
 
 ### [multicoinpool.net](http://multicoinpool.net)
 
+### [SuchPool.pw](http://www.suchpool.pw)
+Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP Stratums with Vardiff.
+
+Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise-grade monitoring, full datacenter access 24/7. We are well known for our great X11 pools and our customized single account MPOS.
 
 ### [hashrate.eu](http://hashrate.eu)
 
@@ -451,23 +455,3 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 | Pool URL                         | Coin  | Notes |
 | -------------------------------- | ----- | ----- |
 | https://doge.themineshaft.org       | Dogecoin | PROP + VARDIFF + 2.0% fee |
-
-### [SuchPool.pw](http://www.suchpool.pw)
-Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP Stratums with Vardiff.
-
-Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise-grade monitoring, full datacenter access 24/7. We are well known for our great X11 pools.
-
-| Pool URL                         | Coin  | Notes |
-| -------------------------------- | ----- | ----- |
-| http://dark.suchpool.pw       | Darkcoin | Prop 1% fee |
-| http://hiro.suchpool.pw       | Hirocoin | Prop 1% fee |
-| http://qbc.suchpool.pw       | Quebecoin | Prop 1% fee |
-| http://lgc.suchpool.pw       | Logicoin | Prop 1% fee |
-| http://myriad.suchpool.pw       | Myriadcoin | Prop 1% fee |
-| http://maza.suchpool.pw       | Mazacoin | Prop 1% fee |
-| http://saturn.suchpool.pw       | Saturncoin | Prop 1% fee |
-| http://ruby.suchpool.pw       | Rubycoin | Prop 1% fee |
-| http://flappy.suchpool.pw       | Flappycoin | Prop 1% fee |
-| http://pot.suchpool.pw       | Potcoin | Prop 1% fee |
-
-And more. We are currently working on our multipools that we should get going soon. 
