@@ -11,10 +11,10 @@ as of this writing and may have changed since then.
 then.
 
 
-### [pool.bitquark.info](http://pool.bitquark.info)
+### [WeMineBTQ.com](http://www.weminebtq.com)
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://stratum.bitquark.info:6010 | BitQuark | 40Mhash | var |
+| stratum+tcp://stratum.weminebtq.com:6010 | BitQuark | 50Mhash | var |
 *Dedicated server
 
 ### [multicoinpool.net](http://multicoinpool.net)
