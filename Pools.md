@@ -262,22 +262,14 @@ Small Time Miners are running various stratum only pools for different coins.
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://magic.port-x.de/ | LTC | 0.5 Mhs | 2 | Prop |
 
-### Coinz.pw
+### thecoin.pw
 
-Coinz.pw is a trusted mining pool provider of SHA256 and scrypt coins, all pools have a low 1% fee and payout using the proportional payout method.
+thecoin.pw is a trusted mining pool provider of SHA256 coins, all pools have a low 1% fee and payout using the proportional payout method.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| https://asc.coinz.pw | Asiccoin (ASC) | 1-1000GH/s | 1-10 workers | SSL Enhanced |
-| https://ffc.coinz.pw | Fireflycoin (FFC) | 1-1000GH/s | 1-10 workers | SSL Enhanced |
-| http://fst.coinz.pw | Fastcoin (FST) | 1-100MH/s | 1-10 workers |  |
-| http://frc.coinz.pw | Freicoin (FRC) | 1-250GH/s | 1-10 workers |  |
-| http://xjo.coinz.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers |  |
-| http://ppc.coinz.pw | Peercoin (PPC) | 1-1000GH/s | 1-10 workers |  |
-| https://sxc.coinz.pw | Sexcoin (SXC) | 1-100MH/s | 1-10 workers | SSL Enhanced |
-| http://tak.coinz.pw | Takcoin (TAK) | 1-1000GH/s | 1-10 workers |  |
-| http://tgc.coinz.pw | Tigercoin (TGC) | 1-500GH/s | 1-10 workers |  |
-| https://zet.coinz.pw | Zetacoin (ZET) | 200-3000GH/s | 20-40 workers | SSL Enhanced |
+| http://xjo.thecoin.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers |  |
+| http://zet.thecoin.pw | Zetacoin (ZET) | 1-1000GH/s | 1-10 workers |  |
 
 ### ckoeber
 
