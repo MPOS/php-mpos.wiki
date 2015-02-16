@@ -268,6 +268,7 @@ thecoin.pw is a trusted mining pool provider of SHA256 coins, all pools have a l
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
+| http://dem.thecoin.pw | eMark (DEM) | 1-1000GH/s | 1-10 workers |  |
 | http://xjo.thecoin.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers |  |
 | http://zet.thecoin.pw | Zetacoin (ZET) | 1-1000GH/s | 1-10 workers |  |
 
