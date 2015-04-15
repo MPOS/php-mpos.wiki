@@ -2,7 +2,7 @@ Pools running MPOS
 ==================
 
 If you are not sure if you want to use `MPOS` on your own pool,
-maybe this list will push you over the edge of decision making. Some
+maybe this list will push you over the edge of making a decision. Some
 small and large pools are already running on it and have succesfully
 tested it on various coins.
 
@@ -10,49 +10,20 @@ These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 then.
 
-
 ### [WeMineBTQ.com](http://www.weminebtq.com)
+
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
 | -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://stratum.weminebtq.com:6010 | BitQuark | 50Mhash | var |
+| stratum+tcp://stratum.weminebtq.com:6010 | BitQuark | 70 Mhash | 15 |
 *Dedicated server
 
 ### [multicoinpool.net](http://multicoinpool.net)
 
 ### [SuchPool.pw](http://www.suchpool.pw)
+
 Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP Stratums with Vardiff.
 
 Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise-grade monitoring, full datacenter access 24/7. We are well known for our great X11 pools and our customized single account MPOS.
-
-### [hashrate.eu](http://hashrate.eu)
-
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://doge.hashrate.eu:3004 | Dogecoin | 30Mhash | var | |
-| stratum+tcp://dark.hashrate.eu:3004 | Darkcoin | 100Mhash | var | |
-Dedicated server
-backend -NOMP, stratum-mining
-
-
-### [fastminer.org](http://fastminer.org)
-
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://fastminer.cloudapp.net:3333 | Isracoin | var | var | |
-
-Fastminer is a Windows Azure Cloud Hosted Mining Pool, more coins in the near future. 
-Fastminer.org is powered by MPOS.
-
-### [bitpool.in](http://bitpoo.in)
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://ltc.bitpool.in:3333 | LiteCoin  | var | var | |
-| -------- | ---- | ------------: | -----------------: | ----- |
-Bitpool is a growing Pool with 0.01% fees and will support other coins in the near future. 
-IRC : #bitpool_ltc
 
 ### [lifeforce.info](http://lifeforce.info)
 
@@ -62,148 +33,12 @@ Lifeforce.info is powered by MPOS.
 | -------- | ---- | ------------: | -----------------: | ----- |
 | http://emc2.lifeforce.info | Einsteinium  | 500 mh/s | 400 | PROP + VARDIFF + 0.5% Fee |
 | -------- | ---- | ------------: | -----------------: | ----- |
- 
-IRC : #lifeforce
-
-
-
-### [teamdoge.com](http://teamdoge.com)
-
-Teamdoge.com is powered by MPOS.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| stratum+tcp://stratum.teamdoge.com | DogeCoin  | 750 mh/s | 1500 | |
-| -------- | ---- | ------------: | -----------------: | ----- |
-Teamdoge is a mid sized Pool with 0 fees and very friendly shibes on board. 
-IRC : #teamdoge
-
-
-### [Nimblecoin.us](https://doge.nimblecoin.us/ "Nimblecoin.us")
-
-[Nimblecoin.us](https://doge.nimblecoin.us/ "Nimblecoin.us") - Great design, great usability, active development of portal, and awesome community (#nimblecoin on freenode.net)
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| https://doge.nimblecoin.us | DogeCoin | 145MH | 250 | Beautiful design, Beta promotion 1% more doge per miner! | 
-
-### AwesomeHash.com
-
-AwesomeHash.com - Dedicated admins, hilarious irc crowd (#awesomehash on freenode.net), much doge
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| http://awesomehash.com | DogeCoin | var | var | Great IRC Community & Bots, Low fees, much doge| 
-
-### CrypTo.Co.In
-
-Few pools propulsed by PHP-MPOS.
-
-| Pool URL | Coin | Avg. Hashrate | Notes |
-| -------- | ---- | ------------: | ----- |
-| http://pool.spaincoin.fr | SpainCoin | 5MH/s | 0% fee prop pool, secured server, support |
-| http://pool.auroracoin.fr | AuroraCoin | 100MH/s | 0% fee prop pool, secured server, support |
-
-### doge.AXPool.net
-
-doge.AXPool.net - new dogecoin pool, based on MPOS.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| http://doge.axpool.net | Dogecoin | 25MH/s | 5 | Cloud server, friendly support |
-
-### Wow, Much Pool
-
-Wow, Much Pool is using MPOS with a growing number of miners.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| http://www.wowmuchpool.com | Dogecoin | 30Mhps | 60 | Donates towards MPOS development |
-
-### Allpoolz.com
-
-AllPoolz.com is powered by MPOS.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| http://mnt.allpoolz.com | MintCoin | var | var | |
-| http://sun.allpoolz.com | SunCoin | var | var | |
-
-### [Suremine.com](http://www.suremine.com)
-
-Suremine: we run a secure enterprise grade mining pool for crypto currencies, powered by MPOS.
-
-| Pool URL | Coin | Notes |
-| -------- | ---- | -----------------: |
-| https://pot.suremine.com | PotCoin  | Secured Servers, DDOS Protection, 24/7 Support |
-| https://rdd.suremine.com | ReddCoin  | Secured Servers, DDOS Protection, 24/7 Support |
-| https://vtc.suremine.com | VertCoin  | Secured Servers, DDOS Protection, 24/7 Support |
 
 ### pool.shillingcoins.org
+
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | -----------------: | ----- |
 | http://pool.shillingcoins.org | Shillingcoin | var | var | |
-
-### vias79
-
-Vias is using MPOS with a small group of people to mine various coins.
-They have succesfully mined blocks on each of those pools listed.
-All pools are running on Stratum only.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | -----------------: | ----- |
-| http://sbc.nordicminers.eu | Stablecoin | n/a | n/a | |
-
-### LiteSaber & Warhawk
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------- | ------------------: | ----- |
-| https://coinhuntr.com | Litecoin | 950 MHash | 1500 | Custom Frontend, Prop, SmartDiff |
-| https://doge.coinhuntr.com | Dogecoin | 130 MHash | 175 | Custom Frontend, PPLNS, SmartDiff |
-| http://VertSquad.com | Vertcoin | n/a | n/a | Custom Frontend, Just Launched! |
-
-### Obigal
-
-Small Time Miners are running various stratum only pools for different coins.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | ------------------- | ----- |
-| http://flo.smalltimeminer.com | Florincoin | 5 - 6 MHash | n/a | |
-| http://alf.smalltimeminer.com | Alphacoin | 2 - 4 MHash | n/a | |
-| http://cgb.smalltimeminer.com | Cryptobullion | 2 - 4 MHash | n/a | PoS/PoW type coin 
-
-### Feeleep75
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | ------------------: | ----- |
-| http://yacp.coinmine.pl | YaCoin | 19 MHash | n/a | |
-
-### Sheinsha's [Minar.cc Mining Pools](http://www.minar.cc/ "Minar.cc")
-
-[Minar.cc ](http://www.minar.cc/ "Minar.cc") is a multi-coin mining pool dedicated exclusively to altcoins. Many are added every week as new altcoins are launched.
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | ------------------: | ----- |
-| http://phs.minar.cc | PhilosopherStone Coin | 90 MHash  |  85 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
-| http://dmd.minar.cc | Diamond Coin | 50 MHash  |  50 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
-| http://cgb.minar.cc | CryptogenicBullion | 20 MHash  |  30 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
-| http://cin.minar.cc | Cinnamon Coin | 8 MHash | 40 | PPLNS+VARDIFF, PoS/PoW Scrypt coin |
-| http://crc.minar.cc | CraftCoin | 5 MHash | 30 | PPLNS+VARDIFF, PoW Scrypt coin |
-
-### mculp / chunky pools
-
-| Pool URL                         | Coin  | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------------------------------- | ----- | ------------: | ------------------: | ----- |
-| https://pool.chunky.ms/doge       | Dogecoin | 100 Mhs  | 400 workers          | 0% PROP + SSL + Custom Layout  |
-| https://pool.chunky.ms/rpc       | RonPaulCoin | 40 Mhs  | 100 workers          | 0% PROP + SSL + Custom Layout  |
-| https://pool.chunky.ms/pot       | Potcoin | 50 Mhs  | 100 workers          | 0% PROP + SSL + Custom Layout  |
-| https://pool.chunky.ms/kdc       | Klondikecoin | 20 Mhs  | 40 workers          | 0% PROP + SSL + Custom Layout  |
-
-### IainKay & Nushor
-
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------- | ------------------: | ----- |
-| http://ltc.nushor.net | Litecoin | 130 MHash | 300 | Succesfully migrated from `mmcfe` |
 
 ### ZC
 
@@ -215,9 +50,7 @@ Small Time Miners are running various stratum only pools for different coins.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| http://ftc.nut2pools.com | Feathercoin | 45-50Mhs | 25 workers | New style, PPLNS |
 | http://wdc.nut2pools.com | Worldcoin | 3.5 Mhs | 3 workers | New style, PPLNS |
-| http://pxc.nut2pools.com | Phenixcoin | 0 | 0 | New style | PPLNS |
 
 ### ahmedbodi
 
@@ -225,8 +58,6 @@ Small Time Miners are running various stratum only pools for different coins.
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://dgc.cryptopools.com | 400mh | 300 | PPS |
 | http://arg.cryptopools.com | 35MH | 5 | 0% Fee PPS|
-| http://mineworks.scharmbeck.com | 162MH | 196 | PROP |
-| http://hbn.cryptopools.com | 1 | 4MH | PROP 
 
 ### Neozonz
 
