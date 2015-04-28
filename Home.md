@@ -26,6 +26,7 @@ Getting started is easy. Just follow the guide below if you're new to MPOS. From
 
 #### Specific PHP-MPOS Setup Guides
 
+* [Single Sign On (SSO)](https://github.com/MPOS/php-mpos/wiki/Single-Sign-On)
 * [Custom Templates](https://github.com/TheSerapher/php-mpos/wiki/Custom-Templates)
 * [E-Mail Setup](https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#wiki-e-mail)
 * [Multiple Installations on Single Host](https://github.com/MPOS/php-mpos/wiki/Multiple-Pools-on-Single-Host)
