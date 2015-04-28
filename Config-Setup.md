@@ -61,7 +61,7 @@ $config['getbalancewithunconfirmed'] = true;
 
 #### Database Configuration
 
-A MySQL database backend is required for MPOS. Creating a database is covered in the [Quick Start Guide] (https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#wiki-database-setup). Additionally a base database structure is available for importation in the /sql folder by the name of `000_base_structures`. Future updates to the database are provided in individual table files. nsure the database structure is imported!
+A MySQL database backend is required for MPOS. Creating a database is covered in the [Quick Start Guide] (https://github.com/MPOS/php-mpos/wiki/Quick-Start-Guide#wiki-database-setup). Additionally a base database structure is available in `sql/000_base_structure.sql`. If a database update is required, MPOS will disable the cronjobs and notify the admins of the website via popup notification. Please run the `upgrade/run_upgrades.php` script to migrate your database to the latest version.
 
 Default Values:
 
@@ -90,6 +90,9 @@ port
 
 **name**
 * name of the database used for the project, needs to match the name of the database created
+
+**shared**
+* this is a special variable that will allow advanced users to setup a Single Sign On setup for MPOS
 
 #### Local Wallet RPC
 
