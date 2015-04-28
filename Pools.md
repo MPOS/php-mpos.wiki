@@ -101,6 +101,7 @@ thecoin.pw is a trusted mining pool provider of SHA256 coins, all pools have a l
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://acoin.thecoin.pw | Acoin (ACOIN) | 1-1000GH/s | 1-10 workers |  |
 | http://tit.thecoin.pw | Titcoin (TIT) | 1-1000GH/s | 1-10 workers |  |
+| http://zet.thecoin.pw | Zetacoin (ZET) | 1-1000GH/s | 1-10 workers |  |
 
 ### ckoeber
 
