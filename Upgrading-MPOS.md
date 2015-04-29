@@ -41,7 +41,22 @@ Just set `$config['skip_config_tests'] = true;` to `$config['skip_config_tests']
 
 These steps are all performed in the folder which contains CHANGELOG.md.
 
-#### Clean Install
+#### Tagged Releases
+
+If you cloned from the repository and switched to a tag (e.g. `git checkout v1.0.3`) during the installation (which you should do), you can run a rather save upgrade following these simple steps:
+
+```
+# Fetch latest master including new tags
+git pull origin master
+# Checkout the latest version, see previous pulled tags for latest tag
+git checkout vX.Y.Z
+# Upgrade SQL if upgrade are available
+./upgrade/run_upgrades.php
+```
+
+If your checkout of the new tag fails, that probably means you have edited some files locally that are part of the repository and they can not be merged cleanly. In that case, either stash (see further down below) or reset your working directory, then try the checkout again.
+
+#### Master Clone, discarding changes
 
 A direct clone on the master branch can perform this by calling:
 
@@ -53,9 +68,9 @@ git pull
 
 This will destroy all local file changes. However new files created, such as a copy of the config file, will be left alone.
 
-#### Upgrade
+#### Upgrade, keeping local changes and re-applying them
 
-A direct clone on the master branch can perform this by calling:
+A direct clone on the master branch (or before trying to switch tags) can perform this by calling:
 
 ```
 git stash
