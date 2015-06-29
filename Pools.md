@@ -65,7 +65,7 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 
 ### thecoin.pw
 
-thecoin.pw is a trusted mining pool provider of SHA256 coins, all pools have a low 1% fee and payout using the proportional payout method.
+TheCoin.pw is a trusted mining pool provider of SHA256/Scrypt coins, all mining pools have a 0% fee and payout using the proportional payout method.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
