@@ -4,7 +4,7 @@ With MPOS version 1.0.2 a few new variables were added to allow single sign on (
 
 # How it works
 
-The newly added variables `$config['db']['shared']['accounts']`, `$config['db']['shared']['workers']` and `$config['db']['shared']['news']` control where MPOS reads the information for users, workers and news. By default, it will access the database name configured in `$config['db']['name']`. If you plan to use a shared accounts database, just create a new empty database and import your accounts table to it. Then set the `$config['db']['shared']['accounts']` variable to point at the database name that has the accounts table in it. Same works for Workers and News. Make sure you set your cookie domain properly so all sites access the same session cookie (e.g. `pool1.example.tld`, `pool2.example.tld` will use `.example.tld` as the cookie domain).
+The newly added variables `$config['db']['shared']['accounts']`, `$config['db']['shared']['workers']` and `$config['db']['shared']['news']` control where MPOS reads the information for users, workers and news. By default, it will access the database name configured in `$config['db']['name']`. If you plan to use a shared accounts database, just create a new empty database and import your accounts and coin_addresses tables to it. Then set the `$config['db']['shared']['accounts']` variable to point at the database name that has the accounts table in it. Same works for Workers and News. Make sure you set your cookie domain properly so all sites access the same session cookie (e.g. `pool1.example.tld`, `pool2.example.tld` will use `.example.tld` as the cookie domain).
 
 # MPOS Setup
 
