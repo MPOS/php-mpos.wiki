@@ -65,15 +65,23 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 
 ### thecoin.pw
 
-TheCoin.pw is a trusted mining pool provider of SHA256/Scrypt coins, all mining pools have a 0% fee and payout using the proportional payout method.
+TheCoin.pw is a trusted mining pool provider of cryptocurrencies, all mining pools have a 0% pool fee and payout using the proportional payout method.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://acoin.thecoin.pw | Acoin (ACOIN) | 1-1000GH/s | 1-10 workers |  |
+| http://bcx.thecoin.pw | Battlecoin (BCX) | 1-1000GH/s | 1-10 workers |  |
+| http://ffc.thecoin.pw | Fireflycoin (FFC) | 1-1000GH/s | 1-10 workers |  |
+| http://ham.thecoin.pw | Hamradiocoin (HAM) | 1-1000GH/s | 1-10 workers |  |
+| http://xjo.thecoin.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers |  |
+| http://mzc.thecoin.pw | Mazacoin (MZC) | 1-1000GH/s | 1-10 workers |  |
+| http://pot.thecoin.pw | Potcoin (POT) | 1-1000GH/s | 1-10 workers |  |
+| http://ppc.thecoin.pw | Peercoin (PPC) | 1-1000GH/s | 1-10 workers |  |
+| http://sxc.thecoin.pw | Sexcoin (SXC) | 1-1000GH/s | 1-10 workers |  |
+| http://tak.thecoin.pw | Takcoin (TAK) | 1-1000GH/s | 1-10 workers |  |
 | http://tit.thecoin.pw | Titcoin (TIT) | 1-1000GH/s | 1-10 workers |  |
-| http://zet.thecoin.pw | Zetacoin (ZET) | 1-1000GH/s | 1-10 workers |  |
-
-
+| http://unit.thecoin.pw | UniversalCurrency (UNIT) | 1-1000GH/s | 1-10 workers |  |
+| http://zet.thecoin.pw | Zetacoin (ZET) | 1-4000GH/s | 1-10 workers |  |
 
 ### CryptoCult Pools (@educatedwarrior)
 
