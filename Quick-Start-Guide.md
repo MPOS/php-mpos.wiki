@@ -43,7 +43,7 @@ In order to get started install some basic tools. Other tools will be installed 
 
 ```
 sudo apt-get install git
-sudo apt-get install build-essential libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev mysql-server
+sudo apt-get install build-essential autoconf libtool libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev mysql-server
 ```
 
 I have organized all the dependencies you will need here at the beginning of the guide, so that they may be put out of the way right away.
@@ -76,13 +76,13 @@ git clone git://github.com/litecoin-project/litecoin.git
 
 ## Compile
 
-With the source downloaded and all dependencies installed we can now try to compile `litecoind`:
+With the source downloaded and all dependencies installed we can now try to compile `litecoind`. Ubuntu Trusty 12.04 uses Berkeley DB 5.1 so we may need the `--with-incompatible-bdb` switch:
 ```
 # Change to src folder
 cd ~
-cd litecoin/src
-# Compile litecoind
-make -f makefile.unix USE_UPNP=-
+./autogen
+./configure --with-incompatible-bdb
+make
 # Strip debug symbols to reduce size
 strip litecoind
 # Copy to system path
