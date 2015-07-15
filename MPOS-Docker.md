@@ -51,6 +51,9 @@ Or build your own with the Git repo and docker repo
         eg: docker exec -it 013ca0ec7315 /bin/bash
 
 If you have any issues please post them [HERE](https://github.com/nrpatten/mpos-docker/issues) only.
+
 Please do not post them in the MPOS issue tracker.
+
 **NOTE:** this is a side project and proof of concept i do not watch the mpos-docker repo for issues.
+
 If you don't want to use git's issue tracker you can chat on freenode on #mpos-docker
