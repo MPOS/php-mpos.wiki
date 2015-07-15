@@ -54,6 +54,6 @@ If you have any issues please post them [HERE](https://github.com/nrpatten/mpos-
 
 Please do not post them in the MPOS issue tracker.
 
-**NOTE:** this is a side project and proof of concept i do not watch the mpos-docker repo for issues.
+**NOTE:** this is a side project and proof of concept i do not watch the mpos-docker repo for issues. But if i see any i will get to them.
 
 If you don't want to use git's issue tracker you can chat on freenode on #mpos-docker
