@@ -43,3 +43,7 @@ Getting started is easy. Just follow the guide below if you're new to MPOS. From
 #### Pools running on MPOS
 
 * [Pools](https://github.com/TheSerapher/php-mpos/wiki/Pools)
+
+#### MPOS Docker testing container
+
+* [mpos-docker](https://github.com/MPOS/php-mpos/wiki/MPOS-Docker)
