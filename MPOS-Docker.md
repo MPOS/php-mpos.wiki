@@ -6,6 +6,8 @@ First you will need a currant version of docker installed and configured on your
 
 You can get the install information from [Form this link](https://docs.docker.com/)
 
+Docker information and helpful hints [Please read here](https://github.com/wsargent/docker-cheat-sheet)
+
 MPOS Docker Testing Container.
 
 **Please note all data will be lost if you destroy this container**
