@@ -84,9 +84,11 @@ cd ~
 ./configure --with-incompatible-bdb
 make
 # Strip debug symbols to reduce size
-strip litecoind
-# Copy to system path
-sudo cp litecoind /usr/bin
+strip src/litecoin{d,-cli}
+# As root, copy binaries to system path
+cp src/litecoin{d,-cli} /usr/bin
+chmod 700 /usr/bin/litecoin{d,-cli}
+chown litecoin.litecoin /usr/bin/litecoin{d,-cli}
 ```
 
 # Test Network
