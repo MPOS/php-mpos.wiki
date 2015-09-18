@@ -42,8 +42,8 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| http://dgc.cryptopools.com | 400mh | 300 | PPS |
-| http://arg.cryptopools.com | 35MH | 5 | 0% Fee PPS|
+| http://dgc.cryptopools.com | Digitalcoin | 400mh | 300 | PPS |
+| http://arg.cryptopools.com | Argentum | 35MH | 5 | 0% Fee PPS|
 
 
 ### CaptainAK
