@@ -67,22 +67,22 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 
 TheCoin.pw is a trusted mining pool provider of cryptocurrencies, all mining pools have a 0% pool fee and payout using the proportional payout method.
 
-| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
-| -------- | ---- | ------------: | ------------------: | ----- |
-| http://acoin.thecoin.pw | Acoin (ACOIN) | 1-1000GH/s | 1-10 workers |  |
-| http://asc.thecoin.pw | Asiccoin (ASC) | 1-1000GH/s | 1-10 workers |  |
-| http://dgc.thecoin.pw | Digitalcoin (DGC) | 1-1000GH/s | 1-10 workers |  |
-| http://eac.thecoin.pw | Earthcoin (EAC) | 1-10MH/s | 1-10 workers |  |
-| http://fst.thecoin.pw | Fastcoin (FST) | 1-10MH/s | 1-10 workers |  |
-| http://ffc.thecoin.pw | Fireflycoin (FFC) | 1-1000GH/s | 1-10 workers |  |
-| http://ham.thecoin.pw | Hamradiocoin (HAM) | 1-1000GH/s | 1-10 workers |  |
-| http://xjo.thecoin.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers |  |
-| http://mzc.thecoin.pw | Mazacoin (MZC) | 1-1000GH/s | 1-10 workers |  |
-| http://ppc.thecoin.pw | Peercoin (PPC) | 1-1000GH/s | 1-10 workers |  |
-| http://sxc.thecoin.pw | Sexcoin (SXC) | 1-10MH/s | 1-10 workers |  |
-| http://tak.thecoin.pw | Takcoin (TAK) | 1-1000GH/s | 1-10 workers |  |
-| http://tit.thecoin.pw | Titcoin (TIT) | 1-1000GH/s | 1-10 workers |  |
-| http://zet.thecoin.pw | Zetacoin (ZET) | 1-4000GH/s | 1-10 workers |  |
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
+| -------- | ---- | ------------: | ------------------: |
+| http://acoin.thecoin.pw | Acoin (ACOIN) | 1-1000GH/s | 1-10 workers |
+| http://asc.thecoin.pw | Asiccoin (ASC) | 1-1000GH/s | 1-10 workers |
+| http://dgc.thecoin.pw | Digitalcoin (DGC) | 1-1000GH/s | 1-10 workers |
+| http://eac.thecoin.pw | Earthcoin (EAC) | 1-10MH/s | 1-10 workers |
+| http://fst.thecoin.pw | Fastcoin (FST) | 1-10MH/s | 1-10 workers |
+| http://ffc.thecoin.pw | Fireflycoin (FFC) | 1-1000GH/s | 1-10 workers |
+| http://ham.thecoin.pw | Hamradiocoin (HAM) | 1-1000GH/s | 1-10 workers |
+| http://xjo.thecoin.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers |
+| http://mzc.thecoin.pw | Mazacoin (MZC) | 1-1000GH/s | 1-10 workers |
+| http://ppc.thecoin.pw | Peercoin (PPC) | 1-1000GH/s | 1-10 workers |
+| http://sxc.thecoin.pw | Sexcoin (SXC) | 1-10MH/s | 1-10 workers |
+| http://tak.thecoin.pw | Takcoin (TAK) | 1-1000GH/s | 1-10 workers |
+| http://tit.thecoin.pw | Titcoin (TIT) | 1-1000GH/s | 1-10 workers |
+| http://zet.thecoin.pw | Zetacoin (ZET) | 1-4000GH/s | 1-10 workers |
 
 ### CryptoCult Pools (@educatedwarrior)
 
