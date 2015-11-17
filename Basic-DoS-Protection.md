@@ -16,4 +16,4 @@ Then you need to Google how to configure these programs.
 
 # Basic DoS Protection With IPTables.
 
-Interactive Firewall Installation: [SecureIT.sh](https://gist.github.com/SamuelNZ/9889818)
+Interactive Firewall Installation: [SecureIPTables](https://github.com/SamuelNZ/SecureIPT)
