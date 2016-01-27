@@ -189,7 +189,12 @@ cryptsy.com
 cryptorush.in
   url       =  `https://cryptorush.in`
   currency  =  `BTC`
-  target    =  `/api.php?get=market&m=YOUR_COIN&b=TARGET_COIN&key=YOUR_API_KEY&id=YOUR_ID`
+  target    =  `/api.php?get=market&m={YOUR_COIN}&b={TARGET_COIN}&key={YOUR_API_KEY}&id={YOUR_ID}`
+
+cryptopia.co.nz
+  url       =  `https://www.cryptopia.co.nz`
+  currenty  =  `BTC`
+  target    =  `/api/GetMarket/{MARKET_ID}`
 
 mintpal.com
   url       =  `https://api.mintpal.com`
