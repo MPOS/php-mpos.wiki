@@ -126,11 +126,12 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 
 | Pool URL                         | Coin  | Notes |
 | -------------------------------- | ----- | ----- |
-| stratum+tcp://opencode.hu:5032   | Dogecoin | PROP VARDIFF |
+| http://dogecoin.opencode.hu      | Dogecoin | PROP VARDIFF |
 
 
 ### [[litecoin.opencode.hu](http://litecoin.opencode.hu))
 
 | Pool URL                         | Coin  | Notes |
 | -------------------------------- | ----- | ----- |
-| stratum+tcp://opencode.hu:4032   | Litecoin | PROP VARDIFF |
+| http://litecoin.opencode.hu      | Litecoin | PROP VARDIFF |
+
