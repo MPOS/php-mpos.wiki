@@ -124,9 +124,11 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 
 ### [[pools.opencode.hu](http://pools.opencode.hu))
 
-| Pool URL                         
-| ------------------------
-| http://pools.opencode.hu      
+| Pool URL                         | Coin      |           Notes          |
+| -------------------------------- | --------- | ------------------------ |
+| http://pools.opencode.hu         | Multicoin | PROP + VARDIFF + 2% Fee  |
+
+   
 
 
 
