@@ -122,7 +122,7 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 | https://doge.1coinpool.com       | Dogecoin | PROP VARDIFF SSL 0.0% fee : Optional Donation|
 
 
-### (http://pools.opencode.hu)
+### [POOLS.OPENCODE.HU](http://pools.opencode.hu)
 
 | Pool URL                         | Coin      |           Notes          |
 | -------------------------------- | --------- | ------------------------ |
