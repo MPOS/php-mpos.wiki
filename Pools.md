@@ -128,8 +128,33 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 | -------------------------------- | --------- | ------------------------ |
 | http://pools.opencode.hu         | Multicoin | PROP + VARDIFF + 2% Fee  |
 
+### TheCoin.pw
    
+TheCoin.pw is a trusted mining pool provider of cryptocurrencies, all mining pools have a 0% pool fee and payout using the proportional payout method.
 
-
-
-
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
+| -------- | ---- | ------------: | ------------------: |
+| http://acoin.thecoin.pw | Acoin (ACOIN) | 1-1000GH/s | 1-10 workers |
+| http://asc.thecoin.pw | Asiccoin (ASC) | 1-1000GH/s | 1-10 workers |
+| http://csc.thecoin.pw | Casinocoin (CSC) | 1-400MH/s | 1-25 workers |
+| http://cnc.thecoin.pw | CHNcoin (CNC) | 1-400MH/s | 1-25 workers |
+| http://crw.thecoin.pw | Crowncoin (CRW) | 1-1000GH/s | 1-10 workers |
+| http://dgb.thecoin.pw | DigiByte (DGB) | 1-6000GH/s | 35-60 workers |
+| http://dgc.thecoin.pw | Digitalcoin (DGC) | 1-1000GH/s | 1-10 workers |
+| http://note.thecoin.pw | DNotes (NOTE) | 1-400MH/s | 1-25 workers |
+| http://fst.thecoin.pw | Fastcoin (FST) | 1-400MH/s | 1-25 workers |
+| http://ffc.thecoin.pw | Fireflycoin (FFC) | 1-1000GH/s | 1-10 workers |
+| http://flo.thecoin.pw | Florincoin (FLO) | 1-50MH/s | 1-10 workers |
+| http://gld.thecoin.pw | Goldcoin (GLD) | 1-400MH/s | 1-25 workers |
+| http://xjo.thecoin.pw | Joulecoin (XJO) | 1-1000GH/s | 1-10 workers |
+| http://mzc.thecoin.pw | Mazacoin (MZC) | 1-1000GH/s | 1-10 workers |
+| http://mec.thecoin.pw | Megacoin (MEC) | 1-50MH/s | 1-10 workers |
+| http://myr.thecoin.pw | Myriadcoin (MYR) | 1-1000GH/s | 1-10 workers |
+| http://sxc.thecoin.pw | Sexcoin (SXC) | 1-10MH/s | 1-10 workers |
+| http://swing.thecoin.pw | Swingcoin (SWING) | 1-1000GH/s | 1-10 workers |
+| http://tgc.thecoin.pw | Tigercoin (TGC) | 1-1000GH/s | 1-10 workers |
+| http://tit.thecoin.pw | Titcoin (TIT) | 1-1000GH/s | 1-10 workers |
+| http://unit.thecoin.pw | UniversalCurrency (UNIT) | 1-1000GH/s | 1-10 workers |
+| http://xvg.thecoin.pw | Verge (XVG) | 1-10MH/s | 1-10 workers |
+| http://wbb.thecoin.pw | WildBeastBitcoin (WBB) | 1-50MH/s | 1-10 workers |
+| http://zet.thecoin.pw | Zetacoin (ZET) | 1-4000GH/s | 1-10 workers |
