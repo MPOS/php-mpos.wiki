@@ -128,7 +128,7 @@ We are actively developing Applications in the Dogecoin Space. This pool is a wa
 | -------------------------------- | --------- | ------------------------ |
 | http://pools.opencode.hu         | Multicoin | PROP + VARDIFF + 2% Fee  |
 
-### TheCoin.pw
+### [TheCoin.pw](http://thecoin.pw "TheCoin.pw")
    
 TheCoin.pw is a trusted mining pool provider of cryptocurrencies, all mining pools have a 0% pool fee and payout using the proportional payout method.
 
