@@ -26,6 +26,10 @@ A short name for the service that is being monitored (e.g. `stratum`, `www` etc.
 
 This field can be freely used and will be ignored on the status page. You can add a more descriptive name for internal usage (e.g. if you have many different sites on the same account).
 
+### Full Name
+
+For reference, this is how a full monitoring working could be named: `us.stratum.worker`, `eu.www.bitcoin`.
+
 ## API Keys
 
 For each monitor that should be available in MPOS you will have to create a monitoring API key. This can be done under `My Settings`, `Monitor-Specific API Keys`. Create a key for each monitoring ID.
