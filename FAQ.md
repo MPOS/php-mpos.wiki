@@ -4,6 +4,17 @@ A quick FAQ of things we have encountered so far. If you have a question that yo
 
 Mining Portal Open Source
 
+## Is MySQL 5.7+ Supported?
+
+Yes and no. When I wrote MPOS my queries were not the best, with the newest version a new restriction was added that will cause some queries using `GROUP BY` to fail. They were fuzzy at best and worked all the time, but with the new version MySQL rejects them. Since I have no time to go through MPOS and fix all queries affected, here a quick workaround for your database server:
+
+```
+mysql> set global sql_mode='STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_AUTO_CREATE_USER,NO_ENGINE_SUBSTITUTION';
+```
+
+This setting is lost so either make it permanent via you `my.cnf` or re-run the query to reactivate this option.
+
+
 ## How do I add some custom JavaScript code?
 
 You can edit the `templates/mmcFE/global/header.tpl` file to add your own custom JavaScript code. Either by using the smarty `{literal}` flag so JS code is not parsed by smarty or including your own HTML template. See [Smarty Literal](http://www.smarty.net/docs/en/language.function.literal.tpl) and [Smarty Include](http://www.smarty.net/docs/en/language.function.include.tpl). Question taken from [Issue 493](https://github.com/TheSerapher/php-mpos/issues/493).
