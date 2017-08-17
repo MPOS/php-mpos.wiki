@@ -14,7 +14,7 @@
 
 ## Logging
 
-All crons have _logging to console_ disabled. Instead, a logfile is created for each cron under the `cronjobs/logs` directory in **MPOS**. If you are having issues with crons (you can see their status on the Admin Panel -> Monitoring page) this is the best place to check for additional information. If you wish to enabled debug mode, modify `shared.inc.php` and replace `KLogger::INFO` with `KLogger::DEBUG`. Ensure to disable this option again when you are done, logfile will grow rather large with it enabled!
+All crons have _logging to console_ disabled. Instead, a logfile is created for each cron under the `logs` directory in **MPOS**. If you are having issues with crons (you can see their status on the Admin Panel -> Monitoring page) this is the best place to check for additional information. If you wish to enabled debug mode, modify `shared.inc.php` and replace `KLogger::INFO` with `KLogger::DEBUG`. Ensure to disable this option again when you are done, logfile will grow rather large with it enabled!
 
 #### Log Rotation
 
