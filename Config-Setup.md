@@ -200,6 +200,11 @@ mintpal.com
   url       =  `https://api.mintpal.com`
   currency  =  `BTC`
   target    =  `/market/stats/LTC/BTC`
+
+bittrex.com
+  url       =  `https://bittrex.com`
+  currency  =  `BTC`
+  target    =  `/api/v1.1/public/getticker?market=BTC-{YOUR_COIN}`
 ```
 
 #### Automatic Payout Thresholds
