@@ -127,7 +127,17 @@ For each block that is going to be paid out, a new value is stored in the settin
 
 #### Fix
 
-If a payout failed in mid-run, first check for previous errors. If the block has not been confirmed yet, a potentially fix would be to delete all transactions related to this block and try to re-run it. If the block did confirm and has already paid out to users, all that can be done is to mark it as accounted. The last block being paid out can be found in the settings table under `last_accounted_block_id`. That block is probably not marked as accounted. Change the flag.
+If a payout failed in mid-run, first check for previous errors. If the block has not been confirmed yet, a potentially fix would be to delete all transactions related to this block and try to re-run it. If the block did confirm and has already paid out to users, all that can be done is to mark it as accounted. The last block being paid out can be found in the settings table under `last_accounted_block_id`. That block is probably not marked as accounted. To rectify this change the `accounted` column flag in the `blocks` table for the block identified by the number from `last_accounted_block_id`.
+
+For example:
+
+    SELECT * FROM settings WHERE name='last_accounted_block_id';
+    +-------------------------+--------+
+    | name                    | value  |
+    +-------------------------+--------+
+    | last_accounted_block_id | 318204 |
+    +-------------------------+--------+
+    UPDATE BLOCKS SET accounted=1 WHERE id=318204;
 
 If users did not get paid out, the cron will not be able to recover if shares have been deleted already.
 
