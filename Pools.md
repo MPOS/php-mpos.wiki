@@ -158,3 +158,9 @@ TheCoin.pw is a trusted mining pool provider of cryptocurrencies, all mining poo
 | http://xvg.thecoin.pw | Verge (XVG) | 1-10MH/s | 1-10 workers |
 | http://wbb.thecoin.pw | WildBeastBitcoin (WBB) | 1-50MH/s | 1-10 workers |
 | http://zet.thecoin.pw | Zetacoin (ZET) | 1-4000GH/s | 1-10 workers |
+
+### [Coin-Mining](https://coin-mining.ch)
+
+| Pool URL                         | Coin      |           Notes          |
+| -------------------------------- | --------- | ------------------------ |
+| https://gmc.coin-mining.ch       | GAME      | PPLNS + VARDIFF + 0.5% Fee  |
