@@ -13,7 +13,7 @@ then.
 ### [WeMineBTQ.com](http://www.weminebtq.com)
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
-| -------- | ---- | ------------: | -----------------: | ----- |
+| -------- | ---- | ------------: | -----------------: |
 | stratum+tcp://stratum.weminebtq.com:6010 | BitQuark | 70 Mhash | 15 |
 *Dedicated server
 
