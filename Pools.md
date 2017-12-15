@@ -17,10 +17,6 @@ then.
 | stratum+tcp://stratum.weminebtq.com:6010 | BitQuark | 70 Mhash | 15 |
 *Dedicated server
 
-### [multicoinpool.net](http://multicoinpool.net)
-
-### [SuchPool.pw](http://www.suchpool.pw)
-
 Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP Stratums with Vardiff.
 
 Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise-grade monitoring, full datacenter access 24/7. We are well known for our great X11 pools and our customized single account MPOS.
