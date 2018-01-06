@@ -21,12 +21,17 @@ Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP
 
 Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise-grade monitoring, full datacenter access 24/7. We are well known for our great X11 pools and our customized single account MPOS.
 
+### Brasil Pool
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | ------------------: | ----- |
+| http://mineiroscoins.com.br | ZEC | ???? | 80 | Custom Template |
 
 ### ZC
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| https://ltc.hashfaster.com | LTC | 70 MHash | 80 | Custom Template |
+| https://ltc.hashfaster.com | LTC | 70 MHash | 80 | Native Template |
 
 ### nutnut
 
