@@ -25,13 +25,13 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| http://mineiroscoins.com.br | ZEC | ???? | 80 | Custom Template |
+| http://mineiroscoins.com.br | ZEC | ???? | 80 | Native Template |
 
 ### ZC
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
 | -------- | ---- | ------------: | ------------------: | ----- |
-| https://ltc.hashfaster.com | LTC | 70 MHash | 80 | Native Template |
+| https://ltc.hashfaster.com | LTC | 70 MHash | 80 | Custom Template |
 
 ### nutnut
 
