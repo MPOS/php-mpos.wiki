@@ -14,7 +14,7 @@ then.
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
 | -------- | ---- | ------------: | -----------------: |
-| stratum+tcp://stratum.weminebtq.com:6010 | BitQuark | 70 Mhash | 15 |
+| stratum+tcp://stratum.weminebtq.com:6010 | BitQuark | 300 Ghash | 15 |
 *Dedicated server
 
 Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP Stratums with Vardiff.
