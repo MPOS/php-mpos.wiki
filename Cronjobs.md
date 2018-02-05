@@ -88,3 +88,8 @@ MAILTO=""
 * * * * * /var/www/MPOS/cronjobs/run-payout.sh -d LTC
 * * * * * /var/www/MPOS/cronjobs/run-maintenance.sh -d LTC
 ```
+
+**(Below applicable for development branch)**
+If the cron stuck for some reasons and didn't end properly (i.e., unexpected shutdown of the process), the database remains marked as the cron is active so the same job will not run in its next execution. In this case you will need to run the cron manually with `-f` option to ignore the active flag and make it finish properly. This is for the system safety.
+
+If you are lazy you can use `-t` option to ignore the active flag created before than the time (in second) you specified to re-run it over the stale job. For example, `-t 3600` ignores the active flag before than one hour. However, you should **use this with extreme caucion**. It is basically a force cron with a timeout so you may miss the opportunity of manual intervention for database/wallet inconsistency. ⚠️**There's possibility of double payment if you use the flag for `run-payout` or `run-maintenance`**. Please use it with accepting the risk and don't use if you don't understand what you do.
