@@ -655,4 +655,4 @@ This will compile and install two libraries that are required to run `stratum-mi
 To remove the slightly annoying "Could not reliably determine server name" warning message when restarting apache, just insert this line of code into the /etc/apache2/httpd.conf file:
 ```
 ServerName yourservername
-```
+```  ikikeee
