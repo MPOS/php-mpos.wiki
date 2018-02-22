@@ -673,6 +673,15 @@ max    =  10.0
 **max**
 * Float, maximum system load
 
+**If you have your MySQL on a different server and/or use Master/Slave setup:**
+
+Setup a simple apache+php service on the database server, and put the file scripts/loadavg.php on the documentroot.
+
+Check the config file for the following parameters:
+```
+$config['system']['load']['remote'] = false;
+$config['system']['load']['remote_url'] = "http://sqlhost/loadavg.php";
+```
 ## Security Configuration Options
 
 By default, we will use the security settings from the dist config
