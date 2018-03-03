@@ -27,7 +27,7 @@ This table lists all methods and their arguments available.
 | `getpoolstatus` | none | Fetch overall pool status, only user token is required | Y | N |
 | `gettimesincelastblock` | none | Get time since last block found (seconds) | Y | N |
 | `gettopcontributors` | none | Fetch top contributors data | Y | N |
-| `getuserbalance` | `id` | Fetch a users balance | Y | Y |
+| `getuserbalance` | `id` | Fetch a users balance | Y | B |
 | `getuserhashrate` | `id` | Fetch a users hash rate | Y | B |
 | `getusersharerate` | `id` | Fetch a users share rate | Y | B |
 | `getuserstatus` | `id` | Fetch a users overall status, both id and username work for `id`. If not admin, will fetch current users status. | Y | B |
