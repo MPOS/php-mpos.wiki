@@ -13,7 +13,7 @@ then.
 ### [GoldenNoncePool.com](http://www.goldennoncepool.com)
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
 | -------- | ---- | ------------: | -----------------: |
-| http://pool.goldennoncepool.com | Bitcoin | N/A | N/A |
+| https://goldennoncepool.com | Bitcoin | N/A | N/A |
 
 ### [WeMineBTQ.com](http://www.weminebtq.com)
 
