@@ -10,11 +10,7 @@ These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 then.
 
-### Straya pool NAH Pool
-### Stratum Pool for strayacoin in the Australia 
-| Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
-| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
-| http://strayapool.net.au/ | Strayacoin NAH | 5,592.540 MH/s| 23 Workers | Custom Template + PPS + VARDIFF + 0 Fees |
+
 
 ### [GoldenNoncePool.com](http://www.goldennoncepool.com)
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
@@ -31,6 +27,12 @@ then.
 Big pool cluster, MPOS/NOMP hybrid setup, Totally redundeant, Load balanced NOMP Stratums with Vardiff.
 
 Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise-grade monitoring, full datacenter access 24/7. We are well known for our great X11 pools and our customized single account MPOS.
+
+### Straya pool NAH Pool
+### Stratum Pool for strayacoin in the Australia 
+| Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
+| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
+| http://strayapool.net.au/ | Strayacoin NAH | 5,592.540 MH/s| 23 Workers | Custom Template + PPS + VARDIFF + 0 Fees |
 
 ### Brasil Pool
 
