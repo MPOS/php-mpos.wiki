@@ -75,6 +75,12 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 | -------- | ---- | ------------: | ------------------: | ----- |
 | http://nrb.cryptoculture.net | Noirbits | 50 Mhs | 60 workers | PROP + VARDIFF + 2% Fee |
 
+### straya pool NAH Pool
+### Stratum Pool for strayacoin in the Australia 
+| Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
+| -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
+| http://strayapool.net.au/ | Strayacoin NAH | 5,592.540 MH/s| 23 Workers | Custom Template + PPS + VARDIFF + 0 Fees |
+
 ### Multicoin
 ### The first multi-coin environment using MPOS as a frontend.
 
