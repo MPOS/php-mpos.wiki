@@ -326,6 +326,7 @@ cd /var/www
 sudo git clone git://github.com/MPOS/php-mpos.git MPOS
 cd MPOS
 sudo git checkout master
+php composer.phar install
 ```
 
 ## Mailserver Setup
@@ -588,6 +589,8 @@ cd var/www
 sudo git clone git://github.com/MPOS/php-mpos.git MPOS
 
 cd MPOS
+
+php composer.phar install
 
 sudo git checkout master
 
