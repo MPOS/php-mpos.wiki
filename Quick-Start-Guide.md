@@ -311,7 +311,7 @@ sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json l
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
 
-Note: PHP7 will require an additional package called `php-dom` for Composer to work.
+Note: PHP7 will require an additional package called `php-dom` for Composer to work. You may also receive a warning that `zip` is missing, the run `apt-get install php-zip zip` as well.
 
 Also, please download and check out the security warnings and errors triggered by phpsecinfo and fix those before attempting to run MPOS: http://phpsec.org/projects/phpsecinfo/
 
