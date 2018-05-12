@@ -304,12 +304,14 @@ Add The Result To The Stratum Pool_Target
 
 ## Requirements
 
-We need to install some additional software to ensure `MPOS` will work as expected. This is a sample for Debian based systems:
+We need to install some additional software to ensure `MPOS` will work as expected. This is a sample for Debian based systems and PHP 5, please adjust your packages if you are using a more recent PHP version:
 
 ```
-sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json libapache2-mod-php5
+sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json libapache2-mod-php5 php5-xml
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
+
+Note: PHP7 will require an additional package called `php-dom` for Composer to work.
 
 Also, please download and check out the security warnings and errors triggered by phpsecinfo and fix those before attempting to run MPOS: http://phpsec.org/projects/phpsecinfo/
 
