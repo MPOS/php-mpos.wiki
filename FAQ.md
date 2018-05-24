@@ -14,6 +14,7 @@ mysql> set global sql_mode='STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERR
 
 This setting is lost so either make it permanent via you `my.cnf` or re-run the query to reactivate this option.
 
+If you are running MPOS > 1.1.0 you will have a notification in your Admin Setup page. This will lead you do this FAQ entry so run that query if you are on MySQL 5.7 to fix the issue.
 
 ## How do I add some custom JavaScript code?
 
