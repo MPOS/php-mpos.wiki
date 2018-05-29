@@ -28,7 +28,7 @@ When you decide to use `MPOS` please be so kind and leave the footer intact. You
 
 # OS Setup
 
-My base system used in this guide is **Ubuntu Server 12.04 LTS**. During setup I kept most defaults and installed the OpenSSH (for easier access) and LAMP Server groups during software selection. Other software and tools required will be mentioned in this guide.
+My base system used in this guide is **Ubuntu Server 16.10 LTS**. During setup I kept most defaults and installed the OpenSSH (for easier access) and LAMP Server groups during software selection. Other software and tools required will be mentioned in this guide.
 
 Update your server:
 
@@ -43,25 +43,53 @@ In order to get started install some basic tools. Other tools will be installed 
 
 ```
 sudo apt-get install git
-sudo apt-get install build-essential autoconf libtool libboost-all-dev libcurl4-openssl-dev libdb5.1-dev libdb5.1++-dev mysql-server
+sudo apt-get install build-essential libcurl4-openssl-dev libdb5.3-dev libdb5.3++-dev mysql-server
 ```
 
 I have organized all the dependencies you will need here at the beginning of the guide, so that they may be put out of the way right away.
 
-For python-stratum
+**For NOMP stratum**
+
+Install Redis Server following [these instructions](https://redis.io/topics/quickstart).
+```
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
+**For python-stratum**
 ```
 sudo apt-get install python-twisted python-mysqldb python-dev python-setuptools python-memcache python-simplejson python-pylibmc
 sudo easy_install -U distribute
 ```
 
-For MPOS:
+**For MPOS:**
 
 ```
-sudo apt-get install memcached php5-memcached php5-mysqlnd php5-curl php5-json libapache2-mod-php5
+sudo apt-get install memcached php-memcached php7.0-mysqlnd php7.0-curl php7.0-json php7.0-curl libapache2-mod-php7.0
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
 
 # Litecoind
+
+```
+sudo apt-get install libtool autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils python3
+sudo apt-get install libboost-system-dev libboost-filesystem-dev libboost-chrono-dev libboost-program-options-dev libboost-test-dev libboost-thread-dev
+# Alternative for boost:
+sudo apt-get install libboost-all-dev
+```
+
+Because of Bitcoin, the crypto world just loves to use BerkeleyDB 4.8 - it is available from the archive
+
+```
+wget http://download.oracle.com/berkeley-db/db-4.8.30.zip
+unzip db-4.8.30.zip
+cd db-4.8.30
+cd build_unix/
+../dist/configure --prefix=/usr/local --enable-cxx
+make
+make install
+cd ..
+```
 
 **Note: Litecoin is only used as an example, as it should guarantee a working MPOS, please, replace litecoind with the coin of your choice.**
 
@@ -76,19 +104,16 @@ git clone git://github.com/litecoin-project/litecoin.git
 
 ## Compile
 
-With the source downloaded and all dependencies installed we can now try to compile `litecoind`. Ubuntu Trusty 12.04 uses Berkeley DB 5.1 so we may need the `--with-incompatible-bdb` switch:
+With that all set up we can compile and install:
 ```
-# Change to src folder
+# Change to litecoin folder
 cd ~
-./autogen
+cd litecoin
+./autogen.sh
 ./configure --with-incompatible-bdb
 make
-# Strip debug symbols to reduce size
-strip src/litecoin{d,-cli}
-# As root, copy binaries to system path
-cp src/litecoin{d,-cli} /usr/bin
-chmod 700 /usr/bin/litecoin{d,-cli}
-chown litecoin.litecoin /usr/bin/litecoin{d,-cli}
+make check
+make install
 ```
 
 # Test Network
