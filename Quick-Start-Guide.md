@@ -66,6 +66,7 @@ sudo easy_install -U distribute
 
 ```
 sudo apt-get install memcached php-memcached php7.0-mysqlnd php7.0-curl php7.0-json php7.0-curl libapache2-mod-php7.0
+sudo apt-get install php-mbstring php-dom
 sudo apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
 ```
 
