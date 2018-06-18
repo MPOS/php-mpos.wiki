@@ -1,0 +1,1 @@
+* - installation of Redis requires TCL 8.5 or newer [TCL Download Page](https://www.activestate.com/activetcl/downloads)
