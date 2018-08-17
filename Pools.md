@@ -10,7 +10,10 @@ These tables represent their users pools. Be aware that all values are
 as of this writing and may have changed since then.
 then.
 
-
+### [Alpha-mining.fr](http://poolltc.alpha-mining.fr)
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
+| -------- | ---- | ------------: | -----------------: |
+| http://poolltc.alpha-mining.fr | Litecoin | N/A | N/A |
 
 ### [GoldenNoncePool.com](http://www.goldennoncepool.com)
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers |
