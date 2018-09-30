@@ -37,6 +37,12 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 | -------------------------------- | -------- | ------------- | ------------------: | ------------------------- |
 | http://strayapool.net.au/ | Strayacoin NAH | 5,592.540 MH/s| 23 Workers | Custom Template + PPS + VARDIFF + 0 Fees |
 
+### Belgiun Pool
+
+| Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
+| -------- | ---- | ------------: | ------------------: | ----- |
+| http://dime-pool.com | DIME | ???? | 10 | Native Template |
+
 ### Brasil Pool
 
 | Pool URL | Coin | Avg. Hashrate | Avg. Active Workers | Notes |
