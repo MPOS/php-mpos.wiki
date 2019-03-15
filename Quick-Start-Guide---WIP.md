@@ -1,0 +1,1 @@
+This is a placeholder for anyone willing to add more information to install MPOS and related software in a newer operating System (Ubuntu 18.04 / 16.04). Feel free to join the discussion in: https://github.com/MPOS/php-mpos/issues/2777
