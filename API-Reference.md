@@ -3,7 +3,8 @@
 PHP-MPOS supports some API methods to fetch information in JSON format. This list reflects the current state of the API. All methods used are called via:
 
 ```
-http://https://myrgrs.suprnova.cc/index.php?page=api&action=getuserstatus&api_ky=34cc60f555a7c5a89b1cceffc3f92629169e3114a9abc52074810e1987715b91&id=194810
+http://<serverURL>/index.php?page=api&action=<method>&api_key=<user_api_key>[&<argument>=<value>]
+```
 
 This table lists all methods and their arguments available.
 
