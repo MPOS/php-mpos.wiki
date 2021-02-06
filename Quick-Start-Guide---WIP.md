@@ -7,78 +7,78 @@ Setup SWAP
 
 I am setting up a 4GB swap, which may be overkill but it’s the most common swap sized used in most guides so ill keep it at that.
 
-  `  dd if=/dev/zero of=/mnt/myswap.swap bs=1M count=4000`
-    `mkswap /mnt/myswap.swap`
-    `swapon /mnt/myswap.swap`
+`dd if=/dev/zero of=/mnt/myswap.swap bs=1M count=4000`
+`mkswap /mnt/myswap.swap`
+`swapon /mnt/myswap.swap`
 
 Now let’s add it into fstab so it’ll activate at boot.
 
-nano /etc/fstab
+`nano /etc/fstab`
 
 Add the following line at the end of the file.
 
-/mnt/myswap.swap none swap sw 0 0
+`/mnt/myswap.swap none swap sw 0 0`
 
-Ctrl+O to save, and Ctrl+X to exit the nano editor.
+`Ctrl+O` to save, and `Ctrl+X` to exit the nano editor.
 
 Now your swap is setup, you can modify the size in the future if you need more or less.
 
-All these Actions are also downloadeable in Script 1
+All these Actions are also downloadable in Script 1
 activating the script can be done by the following commands:
 
-chmod +x Pool-install-Batch1-Root
-./Pool-install-Batch1-Root
+`chmod +x Pool-install-Batch1-Root`
+`./Pool-install-Batch1-Root`
 
 -Install Required Packages
 
-apt-get -y install git
-apt-get -y install libboost-all-dev build-essential libcurl4-openssl-dev libdb5.3-dev libdb5.3++-dev mysql-server
+`apt-get -y install git`
+`apt-get -y install libboost-all-dev build-essential libcurl4-openssl-dev libdb5.3-dev libdb5.3++-dev mysql-server`
 
 Set a MySQL Root Password (different from your Ubuntu root pass!)
 Install Required Packages for Mining Portal Open Source (MPOS)
 
-apt-add-repository ppa:ondrej/php
-apt-get update
-apt-get -y install php7.0
-apt-get -y install memcached php-memcached php7.0-mysqlnd php7.0-curl php7.0-json php7.0-curl libapache2-mod-php7.0
-apt-get -y install php7.0-mbstring php-zip zip php7.0-dom
+`apt-add-repository ppa:ondrej/php`
+`apt-get update`
+`apt-get -y install php7.0`
+`apt-get -y install memcached php-memcached php7.0-mysqlnd php7.0-curl php7.0-json php7.0-curl libapache2-mod-php7.0`
+`apt-get -y install php7.0-mbstring php-zip zip php7.0-dom`
 
 Let’s get Apache Web Server Going:
 
-apache2ctl -k stop; sleep 2; sudo apache2ctl -k start
+`apache2ctl -k stop; sleep 2; sudo apache2ctl -k start`
 
 You will get a message stating it could not reliably determine your servers domain name, don’t worry about this right now. The web server is still running, just go to your server’s ip (http://youserverip) in chrome
 
-All these Actions are also downloadeable in Script 2
+All these Actions are also downloadable in Script 2
 Activating the script can be done by the following commands:
 
-chmod +x Pool-install-Batch2-Root
-./Pool-install-Batch2-Root
+`chmod +x Pool-install-Batch2-Root`
+`./Pool-install-Batch2-Root`
 Install Required Packages for NOMP Stratum
 
-curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash –
-apt-get -y install nodejs
-apt-get -y install npm
-npm install forever -g
-apt-add-repository ppa:chris-lea/redis-server
-apt-get update
-apt-get -y install redis-server
+`curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash –`
+`apt-get -y install nodejs`
+`apt-get -y install npm`
+`npm install forever -g`
+`apt-add-repository ppa:chris-lea/redis-server`
+`apt-get update`
+`apt-get -y install redis-server`
 
-All these Actions are also downloadeable in Script 3
+All these Actions are also downloadable in Script 3
 Activating the script can be done by the following commands:
 
-chmod +x Pool-install-Batch3-Root
-./Pool-install-Batch3-Root
+`chmod +x Pool-install-Batch3-Root`
+`./Pool-install-Batch3-Root`
 Setup Webmin
 
 Webmin is a GUI interface for managing your server.
 
-nano /etc/apt/sources.list
+`nano /etc/apt/sources.list`
 
 Press the Down Arrow on your keyboard to reach the end, and add these two lines below:
 
-    deb http://download.webmin.com/download/repository sarge contrib
-    deb http://webmin.mirror.somersettechsolutions.co.uk/repository sarge contrib
+`    deb http://download.webmin.com/download/repository sarge contrib`
+    `deb http://webmin.mirror.somersettechsolutions.co.uk/repository sarge contrib`
 
 Press Ctrl+O to save, and exit the nano editor with CTRL+X
 
