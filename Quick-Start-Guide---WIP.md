@@ -1,15 +1,15 @@
 Update Ubuntu
 
-    apt-get update
-    apt-get dist-upgrade
+`apt-get update`
+`apt-get dist-upgrade`
 
 Setup SWAP
 
 I am setting up a 4GB swap, which may be overkill but it’s the most common swap sized used in most guides so ill keep it at that.
 
-    dd if=/dev/zero of=/mnt/myswap.swap bs=1M count=4000
-    mkswap /mnt/myswap.swap
-    swapon /mnt/myswap.swap
+  `  dd if=/dev/zero of=/mnt/myswap.swap bs=1M count=4000`
+    `mkswap /mnt/myswap.swap`
+    `swapon /mnt/myswap.swap`
 
 Now let’s add it into fstab so it’ll activate at boot.
 
