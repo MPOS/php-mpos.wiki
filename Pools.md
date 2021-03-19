@@ -131,7 +131,7 @@ Stable and proven pools hosted in Canada. Professionnal mining staff, enterprise
 
 ### [DOGE LIVE NETWORK STATISTICS](http://doge.cryptoharvester.eu/networkstatistics "DOGE LIVE NETWORK STATISTICS")
 
-.
+
 ### Marscoin pool
 
 | Pool URL                         | Coin     | Avg. Hashrate | Avg. Active Workers |          Notes            |
