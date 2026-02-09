@@ -1,5 +1,3 @@
-[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
-
 ## Finding Help
 
 If you run into issues (even though this project is unmaintained) you can check with the community in this Telegram channel: https://t.me/php_mpos
